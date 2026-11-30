@@ -11,6 +11,8 @@ I am a final-year PhD candidate at Wuhan University, supervised by [Sheng Rao](h
 
 I use this website to collect research notes, organize the topics I am studying, and record some of the ideas and discoveries that appear along the way.
 
+**Latest preprint.** [Invariance of plurigenera under the good Zariski decomposition assumption](https://arxiv.org/abs/2611.36175), joint with Sheng Rao.
+
 ## Research Interests
 
 Currently, I mainly work on:
