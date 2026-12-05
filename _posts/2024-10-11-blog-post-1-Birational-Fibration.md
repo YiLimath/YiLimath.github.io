@@ -1,5 +1,5 @@
 ---
-title: 'Fibration and Foliation in Algebraic Geometry'
+title: 'Fibrations and Foliations in Algebraic Geometry'
 date: 2026-07-03
 permalink: /posts/2026/07/Fibration-in-Birational-Geometry/
 tags:
@@ -18,13 +18,15 @@ This part of the notes is based on [Fibrations in Algebraic Geometry and Applica
 
 > We try to construct fibrations for which the fibers are simpler than the total space, reducing in principle the study to phenomena on the base.
 
-Note-I.0 The General Machine for fibration *(in preparation)*
+Note-I.0 A General Framework for Fibrations *(in preparation)*
 
 [Note-I.1 Iitaka Fibrations with Applications](https://yilimath.github.io/files/Birational/Fibration/Iitaka.pdf) [upd 7.5]
 
 [Note-I.2 Albanese Map with Applications](https://yilimath.github.io/files/Birational/Fibration/Albanese.pdf) [upd 10.10]
 
 [Note-I.3 MRC Fibrations with Applications](https://yilimath.github.io/files/Birational/Fibration/MRC.pdf) [upd 10.19]
+
+I taught the preceding three topics in my short course [*A Tale of Three Fibrations*](/talks/2026-Summer-School/). The [combined notes](/files/Birational/Fibration/merged.pdf) are also available.
 
 Note-I.4 Nef Reduction with Applications *(in preparation)*
 
@@ -35,7 +37,7 @@ Note-I.5 Algebraic Reduction with Applications *(in preparation)*
 ## Part II. Fibrations from the Minimal Model Program
 
 
-Note-II.1 Fano type morphism as Outputs of the MMP *(in preparation)*
+Note-II.1 Fano Type Morphisms as Outputs of the MMP *(in preparation)*
 
 Note-II.2 Fano Fibrations (Mori Fiber Spaces) *(in preparation)*
 
@@ -45,7 +47,7 @@ Note-II.4 Canonical bundle formulas *(in preparation)*
 
 
 ---
-## Part III. Foliation in Algebraic Geometry
+## Part III. Foliations in Algebraic Geometry
 
 Note-III.1 Campana–Păun's Algebraic Criterion for Foliations and Cao–Păun's Generalization *(in preparation)*
 
@@ -53,9 +55,14 @@ Note-III.2 Algebraically Integrable Foliations: From Foliations to Fibrations *(
 
 
 ---
+## Part IV. Positivity of Direct Images
+
+See [Part V of my notes on metric methods](/posts/2026/05/Metric-Method/#part-v-positivity-of-direct-images) for the direct-image results used in Part VI below.
+
+---
 ## Part V. Beauville–Bogomolov–Yau Decomposition
 
-In this part of the notes, I summarize recent developments on the Beauville–Bogomolov decomposition for singular (klt) Calabi–Yau varieties, in both the projective and the Kähler settings. The major reference of my note is [Beauville-Bogomolov decomposition for klt varieties](https://arxiv.org/abs/2509.10053) by Henri Guenancia.
+In this part of the notes, I summarize recent developments on the Beauville–Bogomolov decomposition for singular (klt) Calabi–Yau varieties, in both the projective and the Kähler settings. My main reference is [Beauville-Bogomolov decomposition for klt varieties](https://arxiv.org/abs/2509.10053) by Henri Guenancia.
 
 Note-V.1 Local Triviality of the Albanese Fibration *(in preparation)*
 
@@ -71,13 +78,13 @@ Note-V.5 Proof of the Beauville–Bogomolov–Yau Decomposition (Kähler klt Pai
 ---
 ## Part VI. Structure Theorems for Projective/Kähler Varieties with Nef Anti-canonical Bundle
 
-In this part of the notes, I summarize classification results for projective/Kähler varieties with nef anti-canonical bundle. This is where the whole machinery of the series comes together: the MRC and Albanese fibrations (Part I), positivity of direct images (Part III), splitting of the tangent sheaf, and the BBY decomposition (Part V). The main references for this part are [DPS 94](https://mathscinet.ams.org/mathscinet/article?mr=1257325), [DPS 01](https://mathscinet.ams.org/mathscinet/article?mr=1875649), [CCM21](https://content.algebraicgeometry.nl/2021-4/2021-4-013.pdf), [Wang22](https://link.springer.com/article/10.1007/s00208-021-02275-7), [MW25](https://link.springer.com/article/10.1007/s00208-024-02934-5), [MW25](https://ems.press/journals/jems/articles/14299169), [MWWZ25](https://arxiv.org/pdf/2506.23218).
+In this part of the notes, I summarize classification results for projective/Kähler varieties with nef anti-canonical bundle. This is where the whole machinery of the series comes together: the MRC and Albanese fibrations (Part I), positivity of direct images (Part IV), splitting of the tangent sheaf, and the BBY decomposition (Part V). The main references for this part are [DPS 94](https://eref.uni-bayreuth.de/id/eprint/59615/), [DPS 01](https://arxiv.org/abs/math/0006205), [CCM21](https://content.algebraicgeometry.nl/2021-4/2021-4-013.pdf), [Wang22](https://link.springer.com/article/10.1007/s00208-021-02275-7), [Matsumura–Wu](https://link.springer.com/article/10.1007/s00208-024-02934-5), [Matsumura–Wang](https://ems.press/journals/jems/articles/14299169), [MWWZ25](https://arxiv.org/pdf/2506.23218).
 
 [Note-VI.0 Overview](https://yilimath.github.io/files/Birational/Fibration/OverviewNefAnticanonical.pdf) [4.3]
 
 Note-VI.1 Numerical Flatness Criteria *(in preparation)*
 
-Note-VI.2 Positivities of the Direct Images *(in preparation)*
+Note-VI.2 Positivity of Direct Images *(in preparation)*
 
 Note-VI.3 Birational Geometry of the MRC/Albanese Fibration *(in preparation)*
 

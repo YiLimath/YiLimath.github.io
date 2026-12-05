@@ -8,7 +8,7 @@ tags:
 ---
 
 
-The aim of this series of notes is to study the classical paper [BCHM](https://www.ams.org/journals/jams/2010-23-02/S0894-0347-09-00649-3/S0894-0347-09-00649-3.pdf) in detail. We aim to complete the proof of the main theorem and summarize some important applications of BCHM. We do not strictly follow the structure of the original paper; instead, we divide the material into several thematic topics, including the existence of flips, existence of minimal models, termination problems, the non-vanishing conjecture, and the finite generation problem.
+The aim of this series of notes is to study the [paper of Birkar, Cascini, Hacon, and McKernan (BCHM)](https://arxiv.org/abs/math/0610203) in detail. We aim to work through the proof of the main theorem and summarize some important applications of BCHM. We do not strictly follow the structure of the original paper; instead, we divide the material into several thematic topics, including the existence of flips, existence of minimal models, termination problems, the non-vanishing conjecture, and the finite generation problem.
 
 
 
@@ -23,7 +23,7 @@ Note-2: A Brief Introduction to Zariski Decomposition *(in preparation)*
 
 Note-3: Base Locus, Stable Base Locus, Diminished Base Locus, and Augmented Base Locus *(in preparation)*
 
-Note-4: KLT, LC singularities and Geometry of the Non-klt Locus *(in preparation)*
+Note-4: klt and lc Singularities and the Geometry of the Non-klt Locus *(in preparation)*
 
 Note-5: Non-nef Locus (Numerical Base Locus), Non-Kähler Locus *(in preparation)*
 
@@ -38,7 +38,7 @@ Note-II.2 Positivity in Families and Base Point Freeness *(in preparation)*
 
 Note-II.3 Cone and contraction theorems *(in preparation)*
 
-Note-II.4 Mori's bend and break *(in preparation)*
+Note-II.4 Mori's bend-and-break *(in preparation)*
 
 
 
@@ -135,11 +135,13 @@ Note-5: Semi-log Modification *(in preparation)*
 
 Note-1: Cone theorem for analytic varieties *(in preparation)*
 
-Note-2: From algebraic bchm to analytic bchm *(in preparation)*
+Note-2: From Algebraic BCHM to Analytic BCHM *(in preparation)*
 
 
 ---
 ## Part X. Non-vanishing and Abundance
+
+[Seminar notes on the non-vanishing theorems of Shokurov and BCHM](/files/Birational/BCHM/NonVanishing.pdf)
 
 Note-X.1: Miyaoka's Proof of Abundance for Threefolds *(in preparation)*
 

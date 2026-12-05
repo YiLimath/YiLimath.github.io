@@ -1,5 +1,5 @@
 ---
-title: 'Moishezon Morphism Seminar Note'
+title: 'Seminar Notes on Moishezon Morphisms'
 date: 2026-01-01
 permalink: /posts/2025/07/Moishezon-Morphism/
 tags:
@@ -8,15 +8,13 @@ tags:
 ---
 
 
-The purpose of this series of notes is to discuss the recent paper [Moishezon morphism](https://www.intlpress.com/site/pub/pages/journals/items/pamq/content/vols/0018/0004/a011/index.php?mode=ns) by Professor Kollár in detail. Let us first briefly answer the question WHY Moishezon?
-> First, Moishezon spaces have more functorial behavior (compared with projective varieties), as we
-will see in my notes. Secondly, from almost any projective variety we can construct a Moishezon
-space via bimeromorphic modification, making Moishezon spaces versatile in birational geometry.
-Thirdly, by Artin’s fundamental theorem, the category of Moishezon spaces appears naturally in
+The purpose of this series of notes is to discuss the paper [*Moishezon morphisms*](https://arxiv.org/abs/2102.02614) by János Kollár in detail. Why study Moishezon spaces?
+> First, the Moishezon property is preserved under bimeromorphic modifications. A modification of a projective variety can lose projectivity and still be Moishezon.
+Artin’s algebraization theorem also explains why Moishezon spaces appear naturally in
 moduli theory. Another compelling reason to consider the Moishezon category is that it allows cut-and-paste operations similar to those we can perform in topology.
 
 
-Here is the outline:
+I taught the first five topics in my [July 2025 short course on Moishezon spaces and morphisms](/talks/Moishezon-Morphism/). Here is the outline:
 
 [1. Basic Properties of Moishezon Varieties and Moishezon Morphisms](https://yilimath.github.io/files/Birational/Moishezon/Moishezon1.pdf) [update 7.4]
 

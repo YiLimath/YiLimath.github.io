@@ -1,5 +1,5 @@
 ---
-title: 'Birational Geometry Notes: Around Moduli theory'
+title: 'Birational Geometry Notes: Around Moduli Theory'
 date: 2025-09-01
 permalink: /posts/2025/09/Moduli/
 tags:
@@ -8,7 +8,7 @@ tags:
 ---
 
 In this part of the notes, we focus on the properties of moduli spaces. The guiding philosophy behind moduli theory is that  
-> The moduli of a geometric object completely determine the object itself. In birational geometry, one of the central themes is that the geometry of a variety is largely governed by the curves and divisors it contains.
+> A moduli problem asks how geometric objects vary in families and when two such objects are isomorphic. In birational geometry, one of the central themes is that the geometry of a variety is largely governed by the curves and divisors it contains.
 
 
 
@@ -51,7 +51,7 @@ Note-1: Singularities on Moduli Spaces *(in preparation)*
 ---
 ## Part D. Moduli of Curves and Surfaces
 
-1. Construction of Teichmüller Space and Teichmüller Theorem *(in preparation)*
+1. Construction of Teichmüller Space and Teichmüller's Theorem *(in preparation)*
 
 2. Moduli Space of Smooth Curves and Stable Curves *(in preparation)*
 
@@ -64,7 +64,7 @@ Note-1: Singularities on Moduli Spaces *(in preparation)*
 ---
 ## Part E. Hodge Theory and Moduli
 
-0. Gauss–Manin Connection, Griffiths Transversality, and Griffiths Curvature Formula *(in preparation)*
+0. Gauss–Manin Connection, Griffiths Transversality, and Griffiths' Curvature Formula *(in preparation)*
 
 1. Local Torelli and Global Torelli *(in preparation)*
 
@@ -72,7 +72,7 @@ Note-1: Singularities on Moduli Spaces *(in preparation)*
 
 3. Moduli Space of K3 Surfaces *(in preparation)*
 
-4. Moduli Space of Abelian Varieties (ppav) *(in preparation)*
+4. Moduli Space of Principally Polarized Abelian Varieties *(in preparation)*
 
 5. Calabi–Yau Moduli and Hyperbolicity *(in preparation)*
 
@@ -91,7 +91,7 @@ Note-1: Singularities on Moduli Spaces *(in preparation)*
 
 2. Applications of Chow Varieties in Boundedness Problems *(in preparation)*
 
-3. Applications of Douady Space/Barlet Chow Cycle Space in Analytic Deformation Problems *(in preparation)*
+3. Applications of Douady Spaces and Barlet Cycle Spaces in Analytic Deformation Problems *(in preparation)*
 
 
 
@@ -128,10 +128,10 @@ In this part, we discuss further aspects of moduli of Abelian varieties and K3 s
 
 
 ---
-## Part L. Fourier-Mukai Transform
+## Part L. Fourier–Mukai Transforms
 
 
 1. A Brief Introduction to D-modules *(in preparation)*
 
-2. A Brief Introduction to Fourier–Mukai Transform *(in preparation)*
+2. A Brief Introduction to Fourier–Mukai Transforms *(in preparation)*
 

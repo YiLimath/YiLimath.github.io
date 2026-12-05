@@ -1,5 +1,5 @@
 ---
-title: 'My PhD Thesis Project: Kähler minimal model program'
+title: 'My PhD Thesis Project: The Kähler Minimal Model Program'
 date: 2026-09-24
 permalink: /posts/2026/04/Kahler-MMP/
 tags:
@@ -11,7 +11,7 @@ The aim of these notes is to introduce the minimal model program for Kähler var
 
 ----
 
-## Part I. My PhD Thesis on Kähler minimal model program
+## Part I. My PhD Thesis on the Kähler Minimal Model Program
 
 [My PhD Dissertation Defense Slides: The Kähler Minimal Model Program and Its Applications to Deformation Problems](https://yilimath.github.io/files/Birational/KahlerMMP/DefenseSlide.pdf)
 
@@ -33,7 +33,7 @@ The notes are intended for readers familiar with complex manifolds and Kähler g
 
 [Note-1 Currents and Lelong Numbers](/files/Birational/KahlerMMP/LeLongNumber.pdf)
 
-[Note-2 Positivities and Cones](/files/Birational/KahlerMMP/Positivities.pdf)
+[Note-2 Positivity and Cones](/files/Birational/KahlerMMP/Positivities.pdf)
 
 [Note-3 Transcendental Volume Function](/files/Birational/KahlerMMP/Volume.pdf)
 

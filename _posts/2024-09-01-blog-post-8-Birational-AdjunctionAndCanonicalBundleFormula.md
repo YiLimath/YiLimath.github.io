@@ -1,5 +1,5 @@
 ---
-title: 'Birational Geometry Note: Adjunction Theory'
+title: 'Birational Geometry Notes: Adjunction Theory'
 date: 2025-06-01
 permalink: /posts/2025/05/Adjunction-Theory/
 tags:
@@ -9,7 +9,7 @@ tags:
 
 The aim of this note is to introduce adjunction theory in birational geometry. Among the various techniques in birational geometry, adjunction theory is one of the most powerful tools. It allows us to relate the geometry—particularly the singularities—of an ambient variety to those of suitable subvarieties.
 
-A useful summary can be found in [Anti-pluricanonical Systems on Fano Varieties, Chapter 3](https://annals.math.princeton.edu/2019/190-2/p01). This note is based on that paper, and our goal is to provide a more detailed introduction to adjunction theory.
+A useful summary can be found in [Section 3 of Birkar's *Anti-pluricanonical systems on Fano varieties*](https://annals.math.princeton.edu/2019/190-2/p01). This note is based on that paper, and our goal is to provide a more detailed introduction to adjunction theory.
 
 
 ## Part I. Canonical Bundle Formula
@@ -26,7 +26,7 @@ For detailed information, see my reading notes:
 
 7. Canonical Bundle Formula for Generalized Kähler Pairs *(in preparation)*
 
-8. o-minimality Approach to the b-semiampleness Conjecture *(in preparation)*
+8. An o-minimal Approach to the b-semiampleness Conjecture *(in preparation)*
 
 
 ----

@@ -29,7 +29,7 @@ Follow this sequence while working on the same proof project.
 
 ## What counts as success?
 
-An intervention should either close a mathematical gap the direct run could not close, or produce an equally sound result with less measured token use, time, repeated search, or human correction. Include preparation, retries, and added mathematical hints in the comparison. More agents or more elaborate records are not achievements by themselves.
+An intervention should either close a mathematical gap the direct run could not close, or produce an equally sound result with fewer tokens, less time, fewer repeated searches, or fewer corrections from a human reviewer. Include preparation, retries, and added mathematical hints in the comparison. More agents or more elaborate records are not achievements by themselves.
 
 For the final project, apply the workflow to a proof or proposed extension from your own research. Submit the actual argument, a precise account of remaining gaps, and a comparison with your baseline. A substantive partial result or a decisive obstruction can be valuable; an untested plan is insufficient.
 

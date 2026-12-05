@@ -1,5 +1,5 @@
 ---
-title: 'Metric method in Birational Geometry'
+title: 'Metric Methods in Birational Geometry'
 date: 2026-09-22
 permalink: /posts/2026/05/Metric-Method/
 tags:
@@ -41,7 +41,7 @@ Note-II.2 The Optimal Constant: Błocki, Guan–Zhou, and Berndtsson–Lempert *
 ---
 ## Part III. Bergman Kernel, Narasimhan–Simha, and Hodge Metrics
 
-Part II produces sections. To produce a metric one needs a construction that is canonical in the family, and there are three standard ones. The first two are $L^2$ constructions, on the relative canonical bundle and then on its higher powers; the third comes from Hodge theory and is the one whose positivity was understood first.
+Part II produces sections. To produce a metric one needs a construction that is canonical in the family, and there are three standard ones. The first uses the $L^2$ norm on canonical forms, and the second uses the $L^{2/m}$ integral on $m$-canonical forms; the third comes from Hodge theory and is the one whose positivity was understood first.
 
 Note-III.1 The Bergman Kernel Metric and Berndtsson's Positivity Theorem *(in preparation)*
 
@@ -55,7 +55,7 @@ Note-III.4 Comparison of the Three Constructions and Their Curvature Properties 
 ---
 ## Part IV. Extension of Pluricanonical Forms and Invariance of Plurigenera
 
-The first genuine use of Ohsawa–Takegoshi: sections of $mK_X$ on a fibre or a divisor extend to the ambient space.
+For a smooth projective family over a disk, Păun iterates the Ohsawa–Takegoshi theorem to extend pluricanonical forms from the central fibre.
 
 [Note-IV.1 Păun's Analytic Proof of Invariance of Plurigenera](https://yilimath.github.io/files/Birational/MetricMethod/InvarPluri.pdf) [upd 5.11]
 
@@ -81,7 +81,7 @@ Note-V.4 The Iitaka Conjecture: Subadditivity of Kodaira Dimension *(in preparat
 ---
 ## Part VI. Metric Methods in the Canonical Bundle Formula
 
-The canonical bundle formula splits $K_X$ along a fibration into a discriminant part and a moduli part, and the moduli part is the hard one. Positivity of direct images from Part V gives it directly, without variation of Hodge structure.
+For an lc-trivial fibration $f\colon (X,B)\to Y$, the canonical bundle formula expresses $K_X+B$ as the pullback, up to $\mathbb{Q}$-linear equivalence, of $K_Y+B_Y+M_Y$. Here $B_Y$ is the discriminant divisor and $M_Y$ is the moduli part. The metric approach uses the positivity of direct images from Part V to study $M_Y$.
 
 Note-VI.1 Hacon–Păun's Metric Method for the Canonical Bundle Formula *(in preparation)*
 
@@ -95,7 +95,7 @@ The algebraic development of the canonical bundle formula, subadjunction, and in
 ---
 ## Part VII. Effective Birationality and Boundedness
 
-Now the estimates are used quantitatively. The constants in Parts I and II become explicit bounds on the multiple of $K_X$ that gives a birational map, and boundedness of the family follows from that bound together with a lower bound on volume.
+Now the estimates are used quantitatively. For smooth projective varieties of general type in fixed dimension, a uniform birational pluricanonical map and an upper bound on the canonical volume give birational boundedness: the volume bound controls the degree of the pluricanonical image.
 
 Note-VII.1 Cutting Log Canonical Centers and the Theorem of Angehrn and Siu *(in preparation)*
 
@@ -111,7 +111,7 @@ Note-VII.5 Birational Boundedness for Varieties of General Type *(in preparation
 ---
 ## Part VIII. Non-vanishing, Abundance, and Finite Generation
 
-The deepest applications, and the ones still open. The difficulty is uniform across them: one needs a section of $mK_X$ with no divisor available to extend from, so the metric has to be produced first and the section extracted from it afterwards. We set up the numerical framework, then take non-vanishing, abundance, and finite generation in that order, since each is used in the next.
+Non-vanishing and abundance remain open in general. For smooth projective varieties, finite generation of the canonical ring is known. The difficulty is uniform across them: one needs a section of $mK_X$ with no divisor available to extend from, so the metric has to be produced first and the section extracted from it afterwards. We set up the numerical framework, then take non-vanishing, abundance, and finite generation in that order, since each is used in the next.
 
 Note-VIII.1 Numerical Dimension, Nakayama's $\sigma$-Decomposition, and the Shape of the Abundance Conjecture *(in preparation)*
 
