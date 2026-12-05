@@ -14,11 +14,11 @@ Suppose we ask for a theorem about all compact Kähler manifolds, but the formal
 
 This is why checking the proof and checking the meaning of the statement are separate tasks. The official [Lean proof validation guide](https://lean-lang.org/doc/reference/latest/ValidatingProofs/) explains what Lean's checks establish and how to inspect assumptions.
 
-**Evidence status.** The worked exercises below illustrate the distinction. They are not evidence that our system can formalize an arbitrary research theorem or replace mathematical review.
+**Evidence status.** The worked exercises below illustrate the distinction. They are not evidence that a reasoning system can formalize an arbitrary research theorem or replace mathematical review.
 
 **Minimal design.** Freeze the intended mathematical statement, encode it, and check both the encoded proof and the match between the two statements. A real example is Ferreira and Rempe, [arXiv:2405.12165v3, p. 9, authors' AI statement](https://arxiv.org/pdf/2405.12165v3#page=9): they report using Codex for Lean formalization and another AI agent to inspect statement fidelity; identified mathematical gaps were resolved by the authors. This is a documented workflow, not a controlled comparison of architectures.
 
-For our negative result on automatically generating structured theorem expressions, see [experiment 7](/posts/2026/12/Agent-System/experiments/#7-can-we-represent-a-theorem-in-a-formal-structure-automatically).
+For a negative pilot result on automatically generating structured theorem expressions, see [experiment 7](/posts/2026/12/Agent-System/experiments/#7-can-we-represent-a-theorem-in-a-formal-structure-automatically).
 
 
 Use [the minimal-surface uniqueness workshop](/posts/2026/08/agent-system/birational-proof-workshop/) and its source packet. If the necessary geometric library is unavailable, encode only the abstract two-sign implication: coefficientwise nonnegativity of D and -D implies D = 0. State the finite index set and coefficient function explicitly. Keep the geometric negativity applications and descent as imported, unformalized obligations.

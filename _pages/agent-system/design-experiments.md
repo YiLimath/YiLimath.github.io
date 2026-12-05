@@ -7,7 +7,7 @@ full_page_reading: true
 
 [Return to the series](/posts/2026/12/Agent-System/)
 
-This is a notebook of experiments conducted while designing a mathematical research system. Each experiment starts with a practical question. Some are controlled comparisons; others are retrospective inspections of historical records. They should not be interpreted in the same way.
+This is a notebook of small experiments on general mathematical reasoning methods. Each experiment starts with a practical question. Some are controlled comparisons; others are retrospective inspections of historical records. They should not be interpreted in the same way.
 
 ## 1. Should a system keep working on the same problem?
 
@@ -17,7 +17,7 @@ On the other hand, continuing a dead end indefinitely is wasteful. We need to di
 
 **Design.** Keep a research record for each problem: the exact target, established claims, supporting evidence, unresolved steps, tried methods and reasons for abandoning them. A stopped program should be recoverable. A source-search failure should not be treated as a mathematical disproof.
 
-This idea is related to Alan Bundy's [Proof Planning](https://cdn.aaai.org/AIPS/1996/AIPS96-033.pdf), in particular the use of methods and critics to reason about proof attempts, and Doyle's [A Truth Maintenance System](https://dspace.mit.edu/entities/publication/5377b306-4ecc-4687-b1f5-78cbb4a0543a), which represents reasons for conclusions. These are conceptual precedents, not empirical evidence for our implementation.
+This idea is related to Alan Bundy's [Proof Planning](https://cdn.aaai.org/AIPS/1996/AIPS96-033.pdf), in particular the use of methods and critics to reason about proof attempts, and Doyle's [A Truth Maintenance System](https://dspace.mit.edu/entities/publication/5377b306-4ecc-4687-b1f5-78cbb4a0543a), which represents reasons for conclusions. These are conceptual precedents, not empirical evidence for the proposed method.
 
 **Experiment (November 27, 2026).** A read-only audit selected 163 completed checkpoints with identifiable source notes. Consecutive checkpoints associated with the same source were grouped as episodes.
 
@@ -116,15 +116,15 @@ A separate experiment used 101 existing theorem cards to test whether searching 
 
 The previous experiments isolate particular failure modes. They do not yet show that a complete research architecture outperforms a capable standalone agent. A separate exploratory run on a known-result task produced equally correct answers from the direct and structured approaches; strict isolation and matching of compute were unavailable, so that run is not a decisive benchmark.
 
-Our next comparison is designed as follows.
+A more informative whole-system comparison would be designed as follows.
 
 - Freeze unfamiliar mathematical problems, source materials, and a common grading rubric before running either system.
-- Compare a strong standalone agent allowed to reason and revise with the actual structured system, using the same model and source access.
+- Compare a strong standalone agent allowed to reason and revise with a structured workflow, using the same model and source access.
 - Match time and attempted-call budgets, counting internal reviews, retries and synthesis. Only claim equal token or compute budgets if telemetry supports it.
 - Grade anonymized mathematical outputs against the exact target. Accept valid alternative proofs and distinguish correct solutions, partial progress, invalid arguments and honest abstention.
 - Report the paired outcomes and actual resource use, including uncertainty and failures. Do not claim novelty without a separate literature audit.
 
-At the time of writing, the controlled whole-system comparison has not been completed; isolation has not yet been verified. It would be misleading to publish a win rate before both arms have run under comparable conditions.
+These preliminary experiments do not establish a controlled whole-system win rate. Such a claim requires an isolated and matched comparison.
 
 ## 6. Should we ask for extra assumptions whenever a proof is difficult?
 
@@ -171,11 +171,11 @@ We replayed three historical crowded research packets under the same limit of te
 
 On three additional, less-crowded historical theorem families, all three methods retained 13/13 target groups. These small retrospective controls do not establish general retrieval superiority or a causal effect on proof success.
 
-**Design decision.** Rather than replace the ranking method outright, permit a bounded list of explicitly selected, source-checked claims to survive into the next research packet. An offline test suite passed, and the next live packet contained all four requested arguments without exceeding its existing limit. This verifies the retrieval mechanism, not that it solves harder mathematics.
+**Design decision.** A simple next experiment is to compare ordinary ranking against preserving selected complete arguments under the same information limit. The retrospective result measures recovery of earlier arguments, not whether a system solves harder mathematics.
 
 ## A note on reproducibility
 
-These are preliminary internal engineering experiments, not peer-reviewed results. The dated local reports retain input packets, design choices, outputs and available measurements. The public article reports aggregate observations without reproducing unpublished mathematical research notes. The next step for external reproducibility is to release appropriately scoped, anonymized test packets, frozen protocols, raw outputs and scoring scripts where permitted. The public source references below establish the underlying concepts or dataset, not the experimental measurements above.
+These are preliminary internal engineering experiments, not peer-reviewed results. The results are reported in aggregate, without unpublished research questions, implementation details, or private records. External reproducibility would require independently shareable test materials and scoring procedures. The public source references below establish the underlying concepts or dataset, not the experimental measurements above.
 
 ## References
 
