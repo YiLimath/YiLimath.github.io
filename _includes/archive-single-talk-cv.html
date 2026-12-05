@@ -21,7 +21,7 @@
     {% endif %}
   </h3>
   {% if post.date %}
-    <p class="cv-entry__meta">{{ post.date | date: '%B %d, %Y' }}</p>
+    <p class="cv-entry__meta">{% if post.date_precision == 'month' %}{{ post.date | date: '%B %Y' }}{% else %}{{ post.date | date: '%B %-d, %Y' }}{% endif %}</p>
   {% endif %}
   {% if post.venue %}
     <p class="cv-entry__detail">{{ post.type }} at {{ post.venue }}{% if post.location %}, {{ post.location }}{% endif %}</p>

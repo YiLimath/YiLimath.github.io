@@ -1,7 +1,7 @@
 ---
 title: "Invariance of plurigenera under the good Zariski decomposition assumption"
 collection: publications
-excerpt: 'We prove that all plurigenera are constant in a smooth family of compact Kähler manifolds over a disk, assuming the existence of good divisorial Zariski decompositions. Under this assumption, we show that the minimal model program for a compact Kähler manifold with pseudo-effective canonical class terminates with a good minimal model. We extend the program to the family and apply deformation invariance of plurigenera to the resulting good minimal models.'
+excerpt: 'We prove that the plurigenera are constant in a smooth family of compact Kähler manifolds over a disk under the good divisorial Zariski decomposition assumption. We obtain a good minimal model, extend the minimal model program to the family, and deduce invariance on the original fibers.'
 date: 2026-11-26
 authors: 'Yi Li and Sheng Rao'
 venue: 'arXiv:2611.36175'

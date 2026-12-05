@@ -7,6 +7,20 @@ author_profile: true
 
 {% include base_path %}
 
+<h2>Courses and recitations</h2>
 {% for post in site.teaching reversed %}
-  {% include archive-single.html %}
+  {% if post.type == "Lecturer" or post.type == "Teaching assistant" %}{% include archive-single.html %}{% endif %}
+{% endfor %}
+{% for post in site.talks reversed %}
+  {% if post.type == "Short course" %}{% include archive-single-talk.html %}{% endif %}
+{% endfor %}
+
+<h2>Reading seminar</h2>
+{% for post in site.teaching reversed %}
+  {% if post.type contains "organizer" %}{% include archive-single.html %}{% endif %}
+{% endfor %}
+
+<h2>Notes from courses I attended</h2>
+{% for post in site.teaching reversed %}
+  {% if post.type == "Course notes" %}{% include archive-single.html %}{% endif %}
 {% endfor %}

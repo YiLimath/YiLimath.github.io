@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Talks and Travel"
+title: "Talks, visits, and conferences"
 permalink: /talks/
 author_profile: true
 ---
@@ -11,6 +11,17 @@ author_profile: true
 
 {% endif %}
 
+<h2>Talks and short courses</h2>
 {% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
+  {% if post.type == "Talk" or post.type == "Short course" %}{% include archive-single-talk.html %}{% endif %}
+{% endfor %}
+
+<h2>Research visits</h2>
+{% for post in site.talks reversed %}
+  {% if post.type == "Visit" %}{% include archive-single-talk.html %}{% endif %}
+{% endfor %}
+
+<h2>Conferences and summer schools</h2>
+{% for post in site.talks reversed %}
+  {% unless post.type == "Talk" or post.type == "Short course" or post.type == "Visit" %}{% include archive-single-talk.html %}{% endunless %}
 {% endfor %}

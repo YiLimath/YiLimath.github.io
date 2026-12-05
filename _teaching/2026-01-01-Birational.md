@@ -8,7 +8,7 @@ location: "Wuhan, China"
 permalink: /teaching/2026-Spring-Birational-Geometry
 ---
 
-A public lecture course on birational geometry, recorded and released online.
+I recorded a public lecture course on birational geometry, beginning with divisors and birational maps and continuing through linear systems and cones of curves.
 
 1. [Divisors: $\mathbb{Q}$-divisors and $\mathbb{R}$-divisors](https://www.bilibili.com/video/BV1zjcyzVE6u/)
 2. [Rational maps and birational maps](https://www.bilibili.com/video/BV1v5wyzBEwG/)

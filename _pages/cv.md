@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: ""
+title: "Curriculum vitae"
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -25,11 +25,11 @@ Final-year PhD candidate at Wuhan University, working in birational geometry.
 
 <div class="cv-timeline">
   <div class="cv-timeline__item">
-    <div class="cv-timeline__year">2023–2026</div>
+    <div class="cv-timeline__year">2023–present</div>
     <div class="cv-timeline__body">
       <strong>Ph.D. in Pure Mathematics</strong><br>
       Wuhan University. Advisors: Sheng Rao and Christopher D. Hacon.<br>
-      Expected December 2026.
+      Expected degree conferral in May 2027.
     </div>
   </div>
   <div class="cv-timeline__item">
@@ -54,9 +54,9 @@ Final-year PhD candidate at Wuhan University, working in birational geometry.
 
 ## Research Interests
 
-- Kähler minimal model program;
-- Structure of Kähler Calabi–Yau varieties and varieties with nef anticanonical divisors;
-- Boundedness and moduli aspects of birational geometry.
+- The Kähler minimal model program and deformation theory
+- Kähler Calabi–Yau varieties and varieties with nef anticanonical divisors
+- Boundedness and moduli in birational geometry
 
 </section>
 
@@ -74,7 +74,7 @@ Final-year PhD candidate at Wuhan University, working in birational geometry.
 
 <section class="cv-section cv-section--entries" markdown="1">
 
-## Talks and Travel
+## Talks, visits, and conferences
 
 <div class="cv-entry-list">
 {% for post in site.talks reversed %}
@@ -98,7 +98,7 @@ Final-year PhD candidate at Wuhan University, working in birational geometry.
 
 <section class="cv-section" markdown="1">
 
-## Honors, Grants and Awards
+## Honors and awards
 
 <div class="cv-timeline">
   <div class="cv-timeline__item">
