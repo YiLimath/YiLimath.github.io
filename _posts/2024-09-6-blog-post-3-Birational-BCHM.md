@@ -8,7 +8,7 @@ tags:
 ---
 
 
-The aim of this series of notes is to study the [paper of Birkar, Cascini, Hacon, and McKernan (BCHM)](https://arxiv.org/abs/math/0610203) in detail. We aim to work through the proof of the main theorem and summarize some important applications of BCHM. We do not strictly follow the structure of the original paper; instead, we divide the material into several thematic topics, including the existence of flips, existence of minimal models, termination problems, the non-vanishing conjecture, and the finite generation problem.
+The aim of this series of notes is to study the classical [paper of Birkar, Cascini, Hacon, and McKernan (BCHM)](https://arxiv.org/abs/math/0610203) in detail. We aim to work through the proof of the main theorem and summarize some important applications of BCHM. We do not strictly follow the structure of the original paper; instead, we divide the material into several thematic topics, including the existence of flips, existence of minimal models, termination problems, the non-vanishing conjecture, and the finite generation problem.
 
 
 

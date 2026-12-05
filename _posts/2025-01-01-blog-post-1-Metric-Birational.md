@@ -95,7 +95,7 @@ The algebraic development of the canonical bundle formula, subadjunction, and in
 ---
 ## Part VII. Effective Birationality and Boundedness
 
-Now the estimates are used quantitatively. For smooth projective varieties of general type in fixed dimension, a uniform birational pluricanonical map and an upper bound on the canonical volume give birational boundedness: the volume bound controls the degree of the pluricanonical image.
+Now the estimates are used quantitatively. For smooth projective varieties of general type in fixed dimension, there is a uniform multiple of $K_X$ whose linear system defines a birational map. Together with an upper bound on the canonical volume, this gives birational boundedness.
 
 Note-VII.1 Cutting Log Canonical Centers and the Theorem of Angehrn and Siu *(in preparation)*
 
@@ -111,7 +111,7 @@ Note-VII.5 Birational Boundedness for Varieties of General Type *(in preparation
 ---
 ## Part VIII. Non-vanishing, Abundance, and Finite Generation
 
-Non-vanishing and abundance remain open in general. For smooth projective varieties, finite generation of the canonical ring is known. The difficulty is uniform across them: one needs a section of $mK_X$ with no divisor available to extend from, so the metric has to be produced first and the section extracted from it afterwards. We set up the numerical framework, then take non-vanishing, abundance, and finite generation in that order, since each is used in the next.
+Non-vanishing and abundance remain open in general. For smooth projective varieties, finite generation of the canonical ring is known. A difficulty in non-vanishing is to produce a section of $mK_X$ when there is no divisor available to extend from. We set up the numerical framework, then take non-vanishing, abundance, and finite generation in that order, since each is used in the next.
 
 Note-VIII.1 Numerical Dimension, Nakayama's $\sigma$-Decomposition, and the Shape of the Abundance Conjecture *(in preparation)*
 

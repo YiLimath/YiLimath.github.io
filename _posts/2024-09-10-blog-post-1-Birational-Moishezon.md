@@ -9,9 +9,8 @@ tags:
 
 
 The purpose of this series of notes is to discuss the paper [*Moishezon morphisms*](https://arxiv.org/abs/2102.02614) by János Kollár in detail. Why study Moishezon spaces?
-> First, the Moishezon property is preserved under bimeromorphic modifications. A modification of a projective variety can lose projectivity and still be Moishezon.
-Artin’s algebraization theorem also explains why Moishezon spaces appear naturally in
-moduli theory. Another compelling reason to consider the Moishezon category is that it allows cut-and-paste operations similar to those we can perform in topology.
+> First, the Moishezon property is preserved under bimeromorphic modifications. Second, starting from a projective variety, we can construct nonprojective Moishezon spaces by bimeromorphic modification.
+Third, by Artin’s algebraization theorem, Moishezon spaces appear naturally in moduli theory. Another compelling reason to consider the Moishezon category is that it allows cut-and-paste operations similar to those we can perform in topology.
 
 
 I taught the first five topics in my [July 2025 short course on Moishezon spaces and morphisms](/talks/Moishezon-Morphism/). Here is the outline:
