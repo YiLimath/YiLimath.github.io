@@ -8,6 +8,15 @@ classes: agent-system-page
 full_page_reading: true
 ---
 
+## The idea in simple terms
+
+A change of viewpoint is often the central idea of a mathematical proof. But solving an easier problem on a new space does not automatically solve the original problem. If we pass from a singular space to a resolution, for instance, we must prove that the conclusion descends.
+
+**Evidence status.** The geometric worked proof below illustrates this logical requirement. We have not yet measured whether explicitly recording the return step improves proof-solving success. The proposed comparison should test that question directly.
+
+**Minimal design.** Each reduction should record the original target, the easier target, and the implication connecting them. If that implication has not been proved, leave it open even after the easier problem has been solved. For this example, the return step is supported by [Stacks, Lemma 54.16.1](https://stacks.math.columbia.edu/tag/0C5J).
+
+
 The surface uniqueness argument moves from X and Y to a common resolution W. Working on W makes the divisor comparison possible, but the target is still an isomorphism between X and Y. This module closes that return implication explicitly.
 
 Use the [central birational proof](/posts/2026/08/agent-system/birational-proof-workshop/) for the complete setup. The purpose of the workflow is to help an agent finish this specific missing bridge rather than keep generating more calculations on W.

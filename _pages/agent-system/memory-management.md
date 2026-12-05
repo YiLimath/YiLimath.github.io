@@ -7,6 +7,17 @@ classes: agent-system-page
 full_page_reading: true
 ---
 
+## The idea in simple terms
+
+Imagine that we have proved five lemmas, then discover that one uses a false hypothesis. We should withdraw that lemma and any conclusions depending solely on it, but keep the others. A useful memory records reasons, not just conclusions.
+
+**What we know so far.** Historical switching between research problems motivated checkpointing and recovery. This is not yet a controlled test of whether memory improves proof success. See [experiment 1](/posts/2026/12/Agent-System/experiments/#1-should-a-system-keep-working-on-the-same-problem).
+
+**Minimal design.** Save each claim with its proof, the assumptions it uses, and the other claims it requires. When an assumption changes, check the affected claims and keep any independent arguments. A checkpoint should be usable by a new session without reading the entire old conversation.
+
+For a retrospective test of preserving earlier arguments in crowded research packets, see [experiment 8](/posts/2026/12/Agent-System/experiments/#8-can-memory-preserve-a-useful-proof-when-the-research-becomes-long).
+
+
 A long research session is useful only if its valid mathematics can be recovered without repeating the whole investigation. This module uses a genuine change in the surface uniqueness problem to distinguish preserved evidence from an obsolete conclusion.
 
 ## 1. Save the proof state, not the final mood
@@ -21,7 +32,7 @@ Keep the two signed applications separately. Over X, nefness of $K_Y$ supports $
 
 A summary saying “negativity proves uniqueness” loses the exact dependencies. It cannot answer what happens when only one nefness assumption changes. The complete proof is in the [central workshop](/posts/2026/08/agent-system/birational-proof-workshop/); the saved state should point to the actual argument, not replace it with confidence.
 
-Shurui Liu illustrates three kinds of memory with a Danus fact graph from a matroid tangent-class investigation. A worker keeps tentative calculations in its scratch work. Shared project notes record plans, leads, and dead ends. The fact graph holds claims admitted after independent language-model review, together with their arguments and dependencies. In the surface exercise, a tentative sign computation belongs in scratch work, a reminder to attempt the symmetric comparison belongs in the project notes, and the justified inequality is a candidate for the fact graph, with the nefness hypothesis it uses. [Stanford MATH 289, Agents, slide 21](https://web.stanford.edu/class/math289/agents.pdf#page=87) · [Danus paper](https://arxiv.org/abs/2607.06447v2).
+Shurui Liu illustrates three kinds of memory with a Danus fact graph from a matroid tangent-class investigation. A worker keeps tentative calculations in its scratch work. Shared project notes record plans, leads, and dead ends. The fact graph holds claims admitted after independent language-model review, together with their arguments and dependencies. In the surface exercise, a tentative sign computation belongs in scratch work, a reminder to attempt the symmetric comparison belongs in the project notes, and the justified inequality is a candidate for the fact graph, with the nefness hypothesis it uses. [Stanford MATH 289, Agents, slide 21](https://web.stanford.edu/class/math289/agents.pdf#page=87) · [Danus paper](https://arxiv.org/html/2607.06447v2).
 
 ## 2. Withdraw one hypothesis selectively
 
@@ -82,3 +93,5 @@ Measure recovery time, duplicated source inspections, corrections, and proof fid
 Submit the original state, revised state, actual fresh-session output, and resource comparison. The useful achievement is continuity of mathematical work across a change—not merely persistence of files.
 
 [Next: coordinate work](/posts/2026/08/agent-system/multiple-agent-cooperation/) · [Course roadmap](/posts/2026/12/Agent-System/)
+
+See the [experiment notebook](/posts/2026/12/Agent-System/experiments/) for historical checkpoint continuity measurements.

@@ -7,6 +7,17 @@ classes: agent-system-page
 full_page_reading: true
 ---
 
+## The idea in simple terms
+
+Suppose two methods could prove a lemma. Should we try both immediately? If one requires a theorem whose hypotheses have not been verified, perhaps the useful next step is to check those hypotheses first. A proof plan records what must happen before another step becomes valid.
+
+**What we know so far.** Our historical comparison of two scheduling rules found zero disagreements in 92 evaluable rounds. The records contained only one available choice per round, so we cannot say which rule would work better when genuine alternatives exist. See [experiment 3](/posts/2026/12/Agent-System/experiments/#3-can-historical-logs-tell-us-which-proof-method-is-better).
+
+**Minimal design.** List the alternative proof routes, identify the first unresolved step in each, and choose one step whose prerequisites are available. After the attempt, record its result and update the list. A failed search for a reference is not a proof that the method cannot work.
+
+For the paired hypothesis-refinement experiment, see [experiment 6](/posts/2026/12/Agent-System/experiments/#6-should-we-ask-for-extra-assumptions-whenever-a-proof-is-difficult).
+
+
 A proof plan is useful when it selects an achievable next obligation and avoids work that the target does not require. We continue the surface uniqueness problem from Module 1: a given birational map between smooth projective surfaces with nef canonical divisors should extend to an isomorphism.
 
 The task is to choose between two actual proofs, not to generate a long list of strategies. Both complete arguments are in the [central workshop](/posts/2026/08/agent-system/birational-proof-workshop/). Attempt the problem before reading them if you want an informative baseline.
@@ -95,3 +106,5 @@ Preserve unsuccessful actions and source lookups. If the structured run is more 
 Submit the chosen route, its completed argument or exact remaining gap, and the action record. Measure solved obligations and total resources, not the size of the plan.
 
 [Next: use the literature](/posts/2026/08/agent-system/knowledge-retrieval/) · [Course roadmap](/posts/2026/12/Agent-System/)
+
+See the [experiment notebook](/posts/2026/12/Agent-System/experiments/) for the historical subgoal-priority replay and why a log containing only one available assignment cannot identify a ranking advantage.

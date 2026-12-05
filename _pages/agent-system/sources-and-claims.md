@@ -11,7 +11,7 @@ The course is under a substantive source and exercise revision. Its criterion is
 
 The pre-revision snapshot contained 41 public chapter pages; 29 had no direct external source link. This was a citation-coverage check, not a verdict that 29 pages were mathematically false. Many short pattern pages repeated procedural exercises without a source-based research problem. They are now optional reference cards tied to the [minimal-surface uniqueness workshop](/posts/2026/08/agent-system/birational-proof-workshop/), not independent advanced lectures.
 
-The new workshop supplies complete proof routes relative to explicitly imported theorems. Its mathematical exposition has been checked in this editing pass, but it is not a formally verified development. No controlled agent experiment has yet established that the proposed course workflows improve capability or cost. Student runs must supply that evidence.
+The new workshop supplies complete proof routes relative to explicitly imported theorems. Its mathematical exposition has been checked in this editing pass, but it is not a formally verified development. The workshop itself has not been tested in a controlled comparison. Separate component experiments are reported in the experiment notebook; they do not establish whole-system superiority.
 
 ## Mathematical source map
 
@@ -41,7 +41,7 @@ Gulli's, Dibia's, and Lakshmanan–Hapke's books remain optional engineering bac
 
 ## Reported systems are a separate evidence category
 
-[Danus v2](https://arxiv.org/abs/2607.06447v2), abstract, reports fact-graph memory, planning, parallel workers, and claim checking before admission. [Rethlas–Archon v2](https://arxiv.org/abs/2604.03789v2), abstract, reports informal reasoning linked to Lean formalization. These high-level descriptions were checked against the versioned abstracts in this pass. Their experiments and artifacts were not independently reproduced here. Quantitative comparisons or claims of superiority require inspection of the relevant evaluation and matched runs.
+[Danus v2](https://arxiv.org/html/2607.06447v2), Sections 2.1-2.5 describe planning, parallel workers, a shared graph of checked claims, and separate working memory. [Rethlas–Archon v2](https://arxiv.org/abs/2604.03789v2), abstract, reports informal reasoning linked to Lean formalization. The Danus design was checked against its versioned methodology; the Rethlas-Archon description is based on its versioned abstract. Their experiments and artifacts were not independently reproduced here. Quantitative comparisons or claims of superiority require inspection of the relevant evaluation and matched runs.
 
 ## What must still be demonstrated
 
@@ -58,3 +58,7 @@ Gulli's, Dibia's, and Lakshmanan–Hapke's books remain optional engineering bac
 A learned method is valuable when it changes an outcome or its cost. A correct proof supplied in the lesson is a reference answer, not evidence that an agent produced it. A repaired run with a human-supplied key lemma is assisted work, not autonomous discovery. An elementary control is not a benchmark of original research.
 
 [Start the birational proof project](/posts/2026/08/agent-system/birational-proof-workshop/) · [Course roadmap](/posts/2026/12/Agent-System/)
+
+The [experiment notebook](/posts/2026/12/Agent-System/experiments/) now reports preliminary internal measurements on continuity, reviewer architectures, scheduling and retrieval. These do not independently validate the proposed course workflows or establish whole-system superiority.
+
+For a concrete statement-fidelity case study, see Ferreira and Rempe, [arXiv:2405.12165v3, p. 9](https://arxiv.org/pdf/2405.12165v3#page=9). Their disclosure describes distinct formalization and fidelity-review roles; the authors resolved the mathematical gaps found. This supports the distinction between proof checking and statement alignment, not the performance of our proposed implementation.

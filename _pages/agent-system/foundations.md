@@ -7,6 +7,17 @@ classes: agent-system-page
 full_page_reading: true
 ---
 
+## The idea in simple terms
+
+Imagine returning to a proof after a week away. Which is more useful: the full conversation, or a short list of the results already proved and the one step still missing?
+
+A good record distinguishes the theorem we want from the statements we have actually established. For example, equality of two exceptional divisors on a common resolution is progress, but it is not yet an isomorphism of the original surfaces.
+
+**What we know so far.** In a historical audit of 163 checkpoints, 41 of 58 distinct source notes were investigated at most twice. This motivated persistent problem records. It does not show that the new representation improves mathematical success. See [experiment 1](/posts/2026/12/Agent-System/experiments/#1-should-a-system-keep-working-on-the-same-problem).
+
+**Minimal design.** Keep one versioned theorem card, one list of established intermediate statements, and one list of open steps. Each established statement points to an argument and its assumptions. Start with these three things; a database or a complex graph is optional.
+
+
 An agent can produce several correct pages on a common resolution and still fail to prove that the original surfaces are isomorphic. The first design problem is therefore mathematical: represent the target and its outstanding obligations well enough that the next action addresses what is actually missing.
 
 This module uses the [minimal-surface uniqueness problem](/posts/2026/08/agent-system/birational-proof-workshop/). Its aim is to help you recover a stalled proof without restarting the entire investigation. The proposed workflow has a cost; its benefit must be measured against a direct attempt with the same agent and sources.

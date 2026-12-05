@@ -8,6 +8,17 @@ classes: agent-system-page
 full_page_reading: true
 ---
 
+## The idea in simple terms
+
+Which is better: a system that produces one correct new lemma in an hour, or one that completes twenty reasoning rounds without closing any mathematical gap? The round count alone cannot tell us.
+
+A fair test gives both systems the same problem and comparable resources, then checks their mathematical outputs by the same standard.
+
+**What we know so far.** The matched whole-system comparison has been planned, but not completed. We have no defensible win rate against a strong standalone model. See [experiment 5](/posts/2026/12/Agent-System/experiments/#5-how-can-we-test-the-whole-system).
+
+**Minimal design.** Freeze a set of tasks and a scoring rule. Give both systems the same model, source access and comparable total resources. Assess the mathematical outputs without knowing which system produced them. Report solutions, partial results and failures separately; include the cost of all attempts and reviews.
+
+
 The course has two practical success criteria: help an agent complete mathematical work its direct attempt could not complete, or obtain an equally justified result with substantially less measured work. This module defines a comparison that can support those claims without confusing a polished answer with a proof.
 
 ## 1. Fix the mathematical acceptance criterion first
@@ -76,6 +87,8 @@ A single successful comparison is evidence for that episode. Repeated runs are n
 
 Formal admission should be evaluated separately from proof discovery. The [Lean validation guide](https://lean-lang.org/doc/reference/latest/ValidatingProofs/) explains why the encoded statement, dependencies, and checking environment matter. A checked auxiliary declaration is not formal verification of the entire geometric proof.
 
-The comparison procedure here is a course proposal. No collected performance results are supplied by this page. Its purpose is to make it possible to demonstrate—or reject—the practical value of a design on real mathematics.
+The whole-system comparison procedure is a proposal. The preliminary component experiments above are not results of that comparison. Its purpose is to make it possible to demonstrate—or reject—the practical value of a design on real mathematics.
 
 [Course roadmap](/posts/2026/12/Agent-System/) · [Central proof project](/posts/2026/08/agent-system/birational-proof-workshop/)
+
+For actual preliminary engineering measurements and the limits of historical replay, see the [experiment notebook](/posts/2026/12/Agent-System/experiments/). The controlled whole-system evaluation remains unfinished.

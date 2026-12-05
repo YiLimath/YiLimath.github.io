@@ -7,6 +7,15 @@ classes: agent-system-page
 full_page_reading: true
 ---
 
+## The idea in simple terms
+
+Two mathematicians may work independently on different lemmas, but dividing a proof does not guarantee that the pieces fit together. The same applies to language-model agents. More workers can also mean more repeated reading and communication.
+
+**What we know so far.** Our small comparison of a single reviewer and specialist reviewers found that both caught the two planted errors, while the specialist workflow used more recorded tokens. See [experiment 2](/posts/2026/12/Agent-System/experiments/#2-does-adding-more-reviewers-make-a-proof-more-reliable). The next question is where genuinely independent work justifies the extra cost.
+
+**Minimal design.** Start with one strong worker. Only divide work when the subtasks are meaningfully independent and the outputs have a clear way to fit together. Compare the cost and correctness of the combined result with the original single-worker approach.
+
+
 More workers are useful only if they produce mathematical evidence that can be combined, or finish equally sound work at a lower acceptable cost. The surface uniqueness proof offers a concrete comparison: source application and descent checking are distinct obligations, while many steps inside each are tightly dependent.
 
 ## 1. Start with a sequential baseline
@@ -49,9 +58,9 @@ Two conversations can invoke the same wrong theorem or inherit the same omitted 
 
 But fully developing two routes costs more. Use that extra work when it addresses a concrete uncertainty or supports a planned extension, not as a ritual. A source audit and a descent proof may be a more economical division for this task.
 
-[Danus v2](https://arxiv.org/abs/2607.06447v2) reports planning, parallel workers, and fact-graph memory. That description motivates a design question; it does not establish that our particular split outperforms the sequential baseline. The surface mathematics is supported by the sources in the central workshop.
+[Danus v2](https://arxiv.org/html/2607.06447v2) reports planning, parallel workers, and fact-graph memory. That description motivates a design question; it does not establish that our particular split outperforms the sequential baseline. The surface mathematics is supported by the sources in the central workshop.
 
-Danus makes the handoff enforceable through tool permissions. Workers can submit a claim, the coordinator assigns work and can read accepted claims, and a stateless verifier examines submissions before admission. Model that division of authority in the workshop. Give the reviewer the signed calculation, exact lemma, and hypotheses in a fresh session. Give the coordinator the verdict and its scope. If the coordinator sends the descent worker a summary saying both signs are proved, ask which accepted claim supplies the reverse inequality. [Stanford MATH 289, Agents, slide 30](https://web.stanford.edu/class/math289/agents.pdf#page=116) · [Danus paper](https://arxiv.org/abs/2607.06447v2).
+Danus makes the handoff enforceable through tool permissions. Workers can submit a claim, the coordinator assigns work and can read accepted claims, and a stateless verifier examines submissions before admission. Model that division of authority in the workshop. Give the reviewer the signed calculation, exact lemma, and hypotheses in a fresh session. Give the coordinator the verdict and its scope. If the coordinator sends the descent worker a summary saying both signs are proved, ask which accepted claim supplies the reverse inequality. [Stanford MATH 289, Agents, slide 30](https://web.stanford.edu/class/math289/agents.pdf#page=116) · [Danus paper](https://arxiv.org/html/2607.06447v2).
 
 ## 6. Compare total effort and elapsed time
 
@@ -64,3 +73,5 @@ Count every worker, retries, failed routes, merge corrections, and human hints. 
 **Deliverable:** the sequential attempt, divided attempts, actual merge, resulting proof, and resource comparison. Choosing one worker is a successful design decision when the extra division does not help.
 
 [Next: evaluate the system](/posts/2026/08/agent-system/evaluation-monitoring/) · [Course roadmap](/posts/2026/12/Agent-System/)
+
+See the [experiment notebook](/posts/2026/12/Agent-System/experiments/) for a small controlled comparison of reviewer architectures.

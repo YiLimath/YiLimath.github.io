@@ -8,6 +8,15 @@ classes: agent-system-page
 full_page_reading: true
 ---
 
+## The idea in simple terms
+
+Imagine searching for a theorem about compact Kähler spaces and finding a beautiful theorem about projective varieties. The words match, but the hypotheses may not. Finding a citation and proving that we can apply it are different tasks.
+
+**What we know so far.** In an internal search test on 1,223 PDFs, stricter theorem-label detection removed about 6.3% of candidate labels and preserved all 22 selected source anchors. The number of target queries finding the anchor in the first ten results rose from 18 to 19. This small test measures retrieval, not mathematical correctness. See [experiment 4](/posts/2026/12/Agent-System/experiments/#4-can-a-knowledge-system-find-the-right-mathematical-statement).
+
+**Minimal design.** For every important citation, store the exact theorem number, version, statement and the conditions needed in the intended application. Record separately whether those conditions have been verified. Search results are candidates, not evidence of a completed argument.
+
+
 A relevant theorem can be correctly quoted and incorrectly applied. In the surface uniqueness proof, the critical retrieval task is not “find something about negativity.” It is to find a version whose hypotheses support the exact signed divisor and morphism in the argument.
 
 This module turns that distinction into a source-based proof task. The [central workshop](/posts/2026/08/agent-system/birational-proof-workshop/) supplies the full target and proof; here we focus on the applications that make the comparison legitimate.
@@ -99,3 +108,5 @@ Compare this intervention with the direct attempt using the same available sourc
 A successful submission contains usable mathematics: two sound negativity applications and one sound descent application. The workflow proposals are not themselves established by these mathematical references; their usefulness must be observed in the run.
 
 [Next: preserve the return implication](/posts/2026/08/agent-system/reasoning/) · [Course roadmap](/posts/2026/12/Agent-System/)
+
+See the [experiment notebook](/posts/2026/12/Agent-System/experiments/) for the PDF statement-label screening experiment and the comparison of target-only and step-based retrieval.

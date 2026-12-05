@@ -8,6 +8,15 @@ classes: agent-system-page
 full_page_reading: true
 ---
 
+## The idea in simple terms
+
+A reviewer should answer two questions: is the argument valid, and is it an argument for the theorem we actually asked for? A correct proof after adding an extra assumption is useful partial progress, not a complete solution.
+
+**What we know so far.** One reviewer and a three-call specialist workflow both detected two deliberately introduced errors in the same small test. The specialist workflow used about 2.5 times as many recorded tokens, including session context. The comparison did not establish an advantage for the more complex design. See [experiment 2](/posts/2026/12/Agent-System/experiments/#2-does-adding-more-reviewers-make-a-proof-more-reliable).
+
+**Minimal design.** Give a reviewer the exact target and the complete proposed argument. Ask it to mark the first unsupported inference, explain what follows instead, and retain valid partial results with their assumptions. A second language model gives another assessment, not a certificate of correctness.
+
+
 Review should change a mathematical decision: preserve a valid argument, locate the inference blocking completion, or reject an unsupported conclusion. We use the surface uniqueness proof to make those outcomes inspectable. An approval label alone adds no proof.
 
 ## 1. Freeze the actual statement and attempt
@@ -67,3 +76,5 @@ Measure both invalid acceptance and unnecessary rejection of valid work. Count r
 **Submit:** the exact attempts, localized findings, repaired steps, and scoped conclusions. The valuable outcome is a proof completed or corrected at an acceptable cost. The informal review protocol remains a proposal until its behavior is observed.
 
 [Next: formalization](/posts/2026/08/agent-system/lean-formalization/) · [Course roadmap](/posts/2026/12/Agent-System/)
+
+See the [experiment notebook](/posts/2026/12/Agent-System/experiments/) for the single-reviewer versus specialist-reviewer comparison, including the deliberately altered geometric claims and measured costs.
