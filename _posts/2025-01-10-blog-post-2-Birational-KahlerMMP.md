@@ -61,6 +61,8 @@ The notes are intended for readers familiar with complex manifolds and Kähler g
 
 [Supplement B: BDPP and the Positivity-to-Curves Principle](/files/Birational/KahlerMMP/BDPPBase.pdf)
 
+One particularly striking result is [Wenhao Ou’s characterization of uniruled compact Kähler manifolds](https://arxiv.org/abs/2501.18088). Even when the manifold is nonprojective, failure of pseudo-effectivity of its canonical bundle is enough to produce a rational curve through a general point. I discuss the idea of the proof in [Note 7, §2](/files/Birational/KahlerMMP/Rationalcurve.pdf#page=2).
+
 ### In progress
 
 - Note-3 Transcendental Volume Function
@@ -69,3 +71,4 @@ The notes are intended for readers familiar with complex manifolds and Kähler g
 - Note-15 Abundance for Kähler Threefolds
 - Note-16 Applications of the Kähler MMP (planned chapter)
 - Note-19 Preservation of the Kähler Condition
+- Lecture notes: *Ou’s Proof of the BDPP Theorem for Compact Kähler Manifolds*
