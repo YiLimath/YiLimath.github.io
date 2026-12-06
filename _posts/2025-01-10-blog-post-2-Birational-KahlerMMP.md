@@ -47,13 +47,9 @@ The notes are intended for readers familiar with complex manifolds and Kähler g
 
 [Note-10 Projectivity and Kählerness Criteria](/files/Birational/KahlerMMP/ProjKahlerCriteria.pdf)
 
-[Note-13 Finite Generation in the Kähler Setting](/files/Birational/KahlerMMP/FinieGeneration.pdf)
-
 [Note-14 Canonical Bundle Formulas and Subadjunction](/files/Birational/KahlerMMP/CanonicalBundleFormula.pdf)
 
 [Note-17 The Kähler Threefold and Fourfold MMP](/files/Birational/KahlerMMP/Kahler4foldMMP.pdf)
-
-[Note-18 Termination Problems](/files/Birational/KahlerMMP/Termination.pdf)
 
 [Note-20 Uniruled Kähler Manifolds and the MRC Fibration](/files/Birational/KahlerMMP/UniruledKahler.pdf)
 
@@ -68,7 +64,9 @@ One particularly striking result is [Wenhao Ou’s characterization of uniruled 
 - Note-3 Transcendental Volume Function
 - Note-11 Transcendental Base Point Freeness
 - Note-12 Existence of Minimal Models
+- Note-13 Finite Generation in the Kähler Setting
 - Note-15 Abundance for Kähler Threefolds
 - Note-16 Applications of the Kähler MMP (planned chapter)
+- Note-18 Termination Problems
 - Note-19 Preservation of the Kähler Condition
 - Lecture notes: *Ou’s Proof of the BDPP Theorem for Compact Kähler Manifolds*
