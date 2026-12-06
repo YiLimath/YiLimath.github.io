@@ -50,6 +50,6 @@ The notes are intended for readers familiar with complex manifolds and Kähler g
 - Note-20 Uniruled Kähler Manifolds and the MRC Fibration *(in progress)*
 - Supplement A: Tools from Kähler Geometry to Projective Morphisms *(in progress)*
 - Supplement B: BDPP and the Positivity-to-Curves Principle *(in progress)*
-- Lecture notes: *Ou’s Proof of the BDPP Theorem for Compact Kähler Manifolds* *(in progress)*
+- Lecture notes: [*Ou’s Proof of the BDPP Theorem for Compact Kähler Manifolds*](/files/Birational/KahlerMMP/BDPPKahler.pdf) *(in progress)*
 
 One particularly striking result is [Wenhao Ou’s characterization of uniruled compact Kähler manifolds](https://arxiv.org/abs/2501.18088). Even when the manifold is nonprojective, failure of pseudo-effectivity of its canonical bundle is enough to produce a rational curve through a general point.
