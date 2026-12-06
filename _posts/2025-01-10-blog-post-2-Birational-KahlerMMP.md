@@ -30,7 +30,7 @@ The notes are intended for readers familiar with complex manifolds and Kähler g
 - [Note-0 An Overview of the Kähler Minimal Model Program](/files/Birational/KahlerMMP/Overview.pdf) · [Video](https://www.youtube.com/watch?v=JhD0l1nEHX8&t=25s)
 - Note-1 Currents and Lelong Numbers *(in progress)*
 - [Note-2 Positivity and Cones](/files/Birational/KahlerMMP/Positivities.pdf)
-- Note-3 Transcendental Volume Function *(in progress)*
+- [Note-3 Transcendental Volume Function](/files/Birational/KahlerMMP/Volume.pdf) *(in progress)*
 - Note-4 Boucksom’s Divisorial Zariski Decomposition *(in progress)*
 - Note-5 Generalized Kähler Pairs *(in progress)*
 - Note-6 Analytic BCHM for Projective Morphisms *(in progress)*
