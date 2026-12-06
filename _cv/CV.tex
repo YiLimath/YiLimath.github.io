@@ -1,11 +1,11 @@
 % =====================================================================
 % cv.tex — Curriculum Vitae, Yi Li
-% Public website CV. Compile with pdflatex and place the PDF in files/CV.pdf.
+% Public curriculum vitae
 % Self-contained: no external .sty needed.
 % =====================================================================
 \documentclass[11pt]{article}
 
-\usepackage[margin=0.82in]{geometry}
+\usepackage[margin=1in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{amsmath,amssymb}
@@ -28,7 +28,7 @@
 % --- section styling: small caps with a rule -------------------------
 \titleformat{\section}
   {\normalfont\large\scshape}{}{0pt}{}[\vspace{-0.7em}\rule{\textwidth}{0.4pt}]
-\titlespacing*{\section}{0pt}{1.0em}{0.5em}
+\titlespacing*{\section}{0pt}{1.4em}{0.7em}
 
 \setlist[itemize]{leftmargin=1.2em, itemsep=0.25em, topsep=0.3em}
 \newcommand{\entry}[2]{\noindent\textbf{#1}\hfill #2\\}
@@ -56,13 +56,12 @@
 % =====================================================================
 \noindent
 Birational geometry. In particular:
-\vspace{-0.3em}
+\vspace{1em}
 \begin{itemize}
   \item the K\"ahler minimal model program and its applications to deformation
         problems;
-  \item the structure of K\"ahler Calabi--Yau varieties and varieties with nef
-        anti-canonical divisors;
-  \item boundedness and moduli aspects of birational geometry.
+  \item boundedness and moduli aspects of birational geometry;
+  \item rational curves on K\"ahler varieties.
 \end{itemize}
 
 % =====================================================================
@@ -73,24 +72,16 @@ Birational geometry. In particular:
 \vspace{-0.3em}
 \begin{itemize}
   \item Advisors: Sheng Rao (Wuhan University) and Christopher D.\ Hacon (University of Utah).
-  \item Dissertation: \emph{The K\"ahler Minimal Model Program and Its Applications to
-        Deformation Problems}.
+  \item Dissertation: \href{https://yilimath.github.io/files/Thesis/Yi-Li-PhD-thesis-English.pdf}{\emph{The K\"ahler Minimal Model Program and Its Applications to
+        Deformation Problems}}.
 \end{itemize}
 
 \medskip
-\entry{M.Eng., Artificial Intelligence and Automation}{Sept.\ 2019 -- June 2022}
-\vspace{-0.3em}
+\noindent\textbf{Huazhong University of Science and Technology}
 \begin{itemize}
-  \item Huazhong University of Science and Technology, Wuhan.
-  \item Thesis on reduced-order modelling of distributed-parameter systems via sparse optimization.
-\end{itemize}
-
-\medskip
-\entry{B.Eng., Artificial Intelligence and Automation}{Sept.\ 2015 -- June 2019}
-\vspace{-0.3em}
-\begin{itemize}
-  \item Huazhong University of Science and Technology, Wuhan.
-        Interdisciplinary Innovation Class.
+  \item M.Eng. and B.Eng., Artificial Intelligence and Automation \hfill Sept.\ 2015 -- June 2022
+  
+  Ranked in the top ten of the major.
 \end{itemize}
 
 % =====================================================================
@@ -101,7 +92,7 @@ Birational geometry. In particular:
 
 \item With Sheng Rao,
     \emph{Invariance of plurigenera under the good Zariski decomposition assumption}.
-    \href{https://arxiv.org/abs/2611.36175}{arXiv:2611.36175}.
+    \newline\href{https://arxiv.org/abs/2611.36175}{arXiv:2611.36175}.
 
 \item With Jiawei Feng and Sheng Rao,
     \emph{Aspects of deformation invariance of plurigenera of K\"ahler varieties}.
@@ -112,41 +103,87 @@ Birational geometry. In particular:
         with projective central fiber}.
         \href{https://arxiv.org/abs/2602.04158}{arXiv:2602.04158}. To appear in \emph{Mathematische Annalen}.
 
+
   \item With Christopher D.\ Hacon and Lingyao Xie,
         \emph{Fujiki class $\mathcal{C}$ varieties and a K\"ahler criterion}.
         \href{https://arxiv.org/abs/2608.20588}{arXiv:2608.20588}.
+
 
   \item With Xiuting Li, Zuogong Yue and Ye Yuan,
         \emph{Invariance-informed reduced-order sparse modeling of partial differential
         equations with DCA-$\ell_{1-2}$ algorithm}.
         Proceedings of the 34th Chinese Control and Decision Conference (CCDC), 2022.
+        \href{https://doi.org/10.1109/CCDC55256.2022.10033478}{DOI: 10.1109/CCDC55256.2022.10033478}.
 
 \end{enumerate}
 
 % =====================================================================
+\section{Work in Progress}
+% =====================================================================
+\begin{itemize}
+  \item Nakayama's question on bounded volume growth for transcendental classes;
+  \item Analyticity of volume superlevel sets.
+\end{itemize}
+
+% =====================================================================
 \section{Expository Writing}
 % =====================================================================
-\noindent
-\href{https://yilimath.github.io/posts/2026/04/Kahler-MMP/}{Notes on the K\"ahler minimal model program},
-including positivity, rational curves, and contraction theorems. Other notes cover
-Moishezon morphisms and the Iitaka conjecture for bases of maximal Albanese dimension.
-
-\newpage
-\section{Teaching}
 \begin{itemize}
-  \item \href{https://yilimath.github.io/files/Birational/Fibration/merged.pdf}{\textbf{A Tale of Three Fibrations}} (Summer School on Complex Geometry, Enshi, July 2026). I taught a short course on the Iitaka fibration, the Albanese map, and the maximally rationally connected fibration.
-  \item \href{https://yilimath.github.io/files/Birational/Moishezon/Merged.pdf}{\textbf{Moishezon spaces and morphisms}} (Tianyuan Mathematical Center, July 2025). I taught a five-lecture short course and wrote the accompanying notes.
-  \item \textbf{Birational geometry} (online course, spring 2026). I recorded lectures on divisors, birational maps, linear systems, and cones of curves.
-  \item \textbf{Complex analysis and complex geometry} (Wuhan University, spring 2025). Teaching assistant for Professor Huijun Fan.
-  \item \textbf{Complex geometry} (Wuhan University, 2024). Teaching assistant for Professor Sheng Rao.
-  \item \textbf{Complex algebraic geometry reading seminar} (Wuhan University, 2025--present). I organize a seminar on the K\"ahler minimal model program and analytic methods in birational geometry.
+  \item \href{https://yilimath.github.io/files/Birational/Fibration/merged.pdf}{\emph{A Tale of Three Fibrations}}.
+        Short-course notes, Summer School on Complex Geometry, Enshi, 2026.
+  \item \href{https://yilimath.github.io/files/Birational/Moishezon/Merged.pdf}{\emph{Moishezon Spaces and Moishezon Morphisms}}.
+        Short-course notes, Enshi, 2025.
+  \item \href{https://yilimath.github.io/files/Birational/MetricMethod/HPSIitaka.pdf}{\emph{Hacon--Popa--Schnell's Reading Note}}.
+        Reading notes on the Iitaka conjecture for bases of maximal Albanese dimension.
 \end{itemize}
+
+% =====================================================================
+\section{Teaching}
+% =====================================================================
+
+\entry{Short course lecturer, \emph{A Tale of Three Fibrations}}{July 2026}
+\begin{itemize}
+  \item Summer School on Complex Geometry, Enshi. I taught the Iitaka fibration,
+        the Albanese map, and the MRC fibration.
+\end{itemize}
+
+\medskip
+\entry{Short course lecturer, Moishezon spaces and Moishezon morphisms}{July 2025}
+\vspace{-0.3em}
+\begin{itemize}
+  \item Five lectures at the Tianyuan Mathematical Center, Hubei Minzu University;
+        lecture notes written and made publicly available.
+\end{itemize}
+
+\medskip
+\entry{Teaching Assistant, Complex Analysis and Complex Geometry}{Spring 2025}
+\vspace{-0.3em}
+\begin{itemize}
+  \item Wuhan University. Instructor: Professor Huijun Fan.
+\end{itemize}
+
+\medskip
+\entry{Teaching Assistant, Complex Geometry}{2024}
+\vspace{-0.3em}
+\begin{itemize}
+  \item Wuhan University. Instructor: Professor Sheng Rao.
+\end{itemize}
+
+\medskip
+\entry{Organizer, Complex Algebraic Geometry Reading Seminar}{2025 -- present}
+\vspace{-0.3em}
+\begin{itemize}
+  \item Wuhan University. A weekly research seminar on the K\"ahler minimal model
+        program and analytic methods in birational geometry.
+\end{itemize}
+
+% =====================================================================
 \section{Talks}
 % =====================================================================
 \begin{itemize}
-  \item \href{https://yilimath.github.io/files/Conference/20261108slide.pdf}{\emph{Rational curves in the K\"ahler MMP and a K\"ahler criterion}}.
+  \item \href{https://yilimath.github.io/talks/2026-Complex-Geometry-Youth-Forum/}{\emph{Rational curves in the K\"ahler MMP and a K\"ahler criterion}}.
         Complex Geometry Youth Forum, East China Normal University, Shanghai, November 8, 2026.
-  \item \href{https://yilimath.github.io/files/Conference/20260524slide.pdf}{\emph{The K\"ahler minimal model program and its applications to deformation
+  \item \href{https://yilimath.github.io/talks/2026-Conference-AGCG/}{\emph{The K\"ahler minimal model program and its applications to deformation
         problems}}. Conference on Algebraic Geometry and Complex Geometry,
         Wuhan University, May 2026.
 \end{itemize}
@@ -155,13 +192,13 @@ Moishezon morphisms and the Iitaka conjecture for bases of maximal Albanese dime
 \section{Conferences and Visits}
 % =====================================================================
 \begin{itemize}
-  \item Academic visit to National Taiwan University, Taipei, July 2026.
-  \item Academy of Mathematics and Systems Science, Beijing --- research visit,
+  \item Research visit to National Taiwan University, Taipei, July 2026.
+  \item Research visit to Academy of Mathematics and Systems Science, Beijing,
         January 2026.
-  \item Algebraic Geometry Workshop, Wuhan University, September 2025.
-  \item \emph{Families of K\"ahler Spaces}, CIRM, Marseille, April 2025.
-  \item International Congress of Chinese Mathematicians (ICCM), Shanghai, January 2025.
-  \item Summer School on Deformation Theory, Chinese Academy of Sciences, Beijing,
+  \item Attended Algebraic Geometry Workshop, Wuhan University, September 2025.
+  \item Attended \emph{Families of K\"ahler Spaces}, CIRM, Marseille, April 2025.
+  \item Attended International Congress of Chinese Mathematicians (ICCM), Shanghai, January 2025.
+  \item Attended Summer School on Deformation Theory, Chinese Academy of Sciences, Beijing,
         Summer 2023.
 \end{itemize}
 
@@ -173,14 +210,7 @@ Moishezon morphisms and the Iitaka conjecture for bases of maximal Albanese dime
         Huazhong University of Science and Technology, 2022.
   \item First Prize (Hubei Province), Chinese Mathematics Competition for College
         Students, 2016.
-  \item Third Prize (Hubei Province), China Collegiate Programming Contest, 2017.
 \end{itemize}
 
 % =====================================================================
-\section{Languages and Skills}
-% =====================================================================
-\noindent
-Chinese (native); English (research reading, writing and lecturing).
-\LaTeX; Python, C\texttt{++}.
-
 \end{document}

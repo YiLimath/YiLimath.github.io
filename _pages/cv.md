@@ -33,17 +33,10 @@ Final-year PhD candidate at Wuhan University, working in birational geometry.
     </div>
   </div>
   <div class="cv-timeline__item">
-    <div class="cv-timeline__year">2019–2022</div>
+    <div class="cv-timeline__year">2015–2022</div>
     <div class="cv-timeline__body">
-      <strong>M.Eng. in Artificial Intelligence and Automation</strong><br>
-      Huazhong University of Science and Technology
-    </div>
-  </div>
-  <div class="cv-timeline__item">
-    <div class="cv-timeline__year">2015–2019</div>
-    <div class="cv-timeline__body">
-      <strong>B.Eng. in Artificial Intelligence and Automation</strong><br>
-      Science and Engineering Interdisciplinary Innovation Experimental Class, Huazhong University of Science and Technology
+      <strong>M.Eng. and B.Eng. in Artificial Intelligence and Automation</strong><br>
+      Huazhong University of Science and Technology. Ranked in the top ten of the major.
     </div>
   </div>
 </div>
@@ -54,9 +47,9 @@ Final-year PhD candidate at Wuhan University, working in birational geometry.
 
 ## Research Interests
 
-- The Kähler minimal model program and deformation theory
-- Kähler Calabi–Yau varieties and varieties with nef anticanonical divisors
-- Boundedness and moduli in birational geometry
+- The Kähler minimal model program and its applications to deformation problems
+- Boundedness and moduli aspects of birational geometry
+- Rational curves on Kähler varieties
 
 </section>
 
