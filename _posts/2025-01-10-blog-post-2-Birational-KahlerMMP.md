@@ -29,44 +29,32 @@ The notes are intended for readers familiar with complex manifolds and Kähler g
 
 [Note-0 An Overview of the Kähler Minimal Model Program](/files/Birational/KahlerMMP/Overview.pdf) · [Video](https://www.youtube.com/watch?v=JhD0l1nEHX8&t=25s)
 
-[Note-1 Currents and Lelong Numbers](/files/Birational/KahlerMMP/LeLongNumber.pdf)
-
 [Note-2 Positivity and Cones](/files/Birational/KahlerMMP/Positivities.pdf)
-
-[Note-4 Boucksom’s Divisorial Zariski Decomposition](/files/Birational/KahlerMMP/BoucksomZariskiDecomp.pdf)
-
-[Note-5 Generalized Kähler Pairs](/files/Birational/KahlerMMP/GeneralizedPairs.pdf)
-
-[Note-6 Analytic BCHM for Projective Morphisms](/files/Birational/KahlerMMP/AnalyticBCHM.pdf) — concise theorem and proof strategy.
-
-[Note-7 Rational Curves on Compact Kähler Manifolds](/files/Birational/KahlerMMP/Rationalcurve.pdf)
 
 [Note-8 Cone Theorem for the Kähler MMP](/files/Birational/KahlerMMP/ConeTheorem.pdf)
 
-[Note-9 Analytic Contractions and Their Extension](/files/Birational/KahlerMMP/Contractions.pdf)
-
-[Note-10 Projectivity and Kählerness Criteria](/files/Birational/KahlerMMP/ProjKahlerCriteria.pdf)
-
-[Note-14 Canonical Bundle Formulas and Subadjunction](/files/Birational/KahlerMMP/CanonicalBundleFormula.pdf)
-
-[Note-17 The Kähler Threefold and Fourfold MMP](/files/Birational/KahlerMMP/Kahler4foldMMP.pdf)
-
-[Note-20 Uniruled Kähler Manifolds and the MRC Fibration](/files/Birational/KahlerMMP/UniruledKahler.pdf)
-
-[Supplement A: Tools from Kähler Geometry to Projective Morphisms](/files/Birational/KahlerMMP/Toolkits.pdf)
-
-[Supplement B: BDPP and the Positivity-to-Curves Principle](/files/Birational/KahlerMMP/BDPPBase.pdf)
-
-One particularly striking result is [Wenhao Ou’s characterization of uniruled compact Kähler manifolds](https://arxiv.org/abs/2501.18088). Even when the manifold is nonprojective, failure of pseudo-effectivity of its canonical bundle is enough to produce a rational curve through a general point. I discuss the idea of the proof in [Note 7, §2](/files/Birational/KahlerMMP/Rationalcurve.pdf#page=2).
+One particularly striking result is [Wenhao Ou’s characterization of uniruled compact Kähler manifolds](https://arxiv.org/abs/2501.18088). Even when the manifold is nonprojective, failure of pseudo-effectivity of its canonical bundle is enough to produce a rational curve through a general point.
 
 ### In progress
 
+- Note-1 Currents and Lelong Numbers
 - Note-3 Transcendental Volume Function
+- Note-4 Boucksom’s Divisorial Zariski Decomposition
+- Note-5 Generalized Kähler Pairs
+- Note-6 Analytic BCHM for Projective Morphisms
+- Note-7 Rational Curves on Compact Kähler Manifolds
+- Note-9 Analytic Contractions and Their Extension
+- Note-10 Projectivity and Kählerness Criteria
 - Note-11 Transcendental Base Point Freeness
 - Note-12 Existence of Minimal Models
 - Note-13 Finite Generation in the Kähler Setting
+- Note-14 Canonical Bundle Formulas and Subadjunction
 - Note-15 Abundance for Kähler Threefolds
 - Note-16 Applications of the Kähler MMP (planned chapter)
+- Note-17 The Kähler Threefold and Fourfold MMP
 - Note-18 Termination Problems
 - Note-19 Preservation of the Kähler Condition
+- Note-20 Uniruled Kähler Manifolds and the MRC Fibration
+- Supplement A: Tools from Kähler Geometry to Projective Morphisms
+- Supplement B: BDPP and the Positivity-to-Curves Principle
 - Lecture notes: *Ou’s Proof of the BDPP Theorem for Compact Kähler Manifolds*
