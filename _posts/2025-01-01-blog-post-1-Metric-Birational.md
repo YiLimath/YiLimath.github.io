@@ -15,8 +15,6 @@ In this series of notes, we summarize the metric methods that have become standa
 ---
 ## Part I. Singular Metrics, Currents, and Multiplier Ideals
 
-Positivity in this theory is carried by singular Hermitian metrics and the closed positive currents they define. The order here is: define the objects, prove the vanishing theorem, then establish the two approximation results that let one replace an arbitrary metric by a manageable one.
-
 Note-I.1 Singular Hermitian Metrics, Closed Positive Currents, and Lelong Numbers *(in preparation)*
 
 Note-I.2 Multiplier Ideal Sheaves and Nadel Vanishing *(in preparation)*
@@ -41,7 +39,7 @@ Note-II.2 The Optimal Constant: Błocki, Guan–Zhou, and Berndtsson–Lempert *
 ---
 ## Part III. Bergman Kernel, Narasimhan–Simha, and Hodge Metrics
 
-Part II produces sections. To produce a metric one needs a construction that is canonical in the family, and there are three standard ones. The first uses the $L^2$ norm on canonical forms, and the second uses the $L^{2/m}$ integral on $m$-canonical forms; the third comes from Hodge theory and is the one whose positivity was understood first.
+Part II produces sections. To produce a metric one needs a construction that is canonical in the family, and there are three standard ones. The first uses the <span markdown="0">&#92;(L&#94;2&#92;)</span> norm on canonical forms, and the second uses the <span markdown="0">&#92;(L&#94;{2/m}&#92;)</span> integral on <span markdown="0">&#92;(m&#92;)</span>-canonical forms; the third comes from Hodge theory and is the one whose positivity was understood first.
 
 Note-III.1 The Bergman Kernel Metric and Berndtsson's Positivity Theorem *(in preparation)*
 
@@ -67,7 +65,7 @@ Note-IV.3 Demailly–Hacon–Păun's Proof of the DLT Extension Theorem *(in pre
 ---
 ## Part V. Positivity of Direct Images
 
-The same extension theorem, applied fibrewise, puts a singular Hermitian metric on $f_* \omega_{X/Y}^{\otimes m}$ with semipositive curvature. We fix the vocabulary for what that means first, then give the two constructions, then the application to the Iitaka conjecture.
+The same extension theorem, applied fibrewise, puts a singular Hermitian metric on <span markdown="0">&#92;(f&#95;&#42; &#92;omega&#95;{X/Y}&#94;{&#92;otimes m}&#92;)</span> with semipositive curvature. We fix the vocabulary for what that means first, then give the two constructions, then the application to the Iitaka conjecture.
 
 Note-V.1 Positivity Notions for Torsion-Free Sheaves and Singular Hermitian Vector Bundles *(in preparation)*
 
@@ -81,7 +79,7 @@ Note-V.4 The Iitaka Conjecture: Subadditivity of Kodaira Dimension *(in preparat
 ---
 ## Part VI. Metric Methods in the Canonical Bundle Formula
 
-For an lc-trivial fibration $f\colon (X,B)\to Y$, the canonical bundle formula expresses $K_X+B$ as the pullback, up to $\mathbb{Q}$-linear equivalence, of $K_Y+B_Y+M_Y$. Here $B_Y$ is the discriminant divisor and $M_Y$ is the moduli part. The metric approach uses the positivity of direct images from Part V to study $M_Y$.
+For an lc-trivial fibration <span markdown="0">&#92;(f&#92;colon (X,B)&#92;to Y&#92;)</span>, the canonical bundle formula expresses <span markdown="0">&#92;(K&#95;X+B&#92;)</span> as the pullback, up to <span markdown="0">&#92;(&#92;mathbb{Q}&#92;)</span>-linear equivalence, of <span markdown="0">&#92;(K&#95;Y+B&#95;Y+M&#95;Y&#92;)</span>. Here <span markdown="0">&#92;(B&#95;Y&#92;)</span> is the discriminant divisor and <span markdown="0">&#92;(M&#95;Y&#92;)</span> is the moduli part. The metric approach uses the positivity of direct images from Part V to study <span markdown="0">&#92;(M&#95;Y&#92;)</span>.
 
 Note-VI.1 Hacon–Păun's Metric Method for the Canonical Bundle Formula *(in preparation)*
 
@@ -95,7 +93,7 @@ The algebraic development of the canonical bundle formula, subadjunction, and in
 ---
 ## Part VII. Effective Birationality and Boundedness
 
-Now the estimates are used quantitatively. For smooth projective varieties of general type in fixed dimension, there is a uniform multiple of $K_X$ whose linear system defines a birational map. Together with an upper bound on the canonical volume, this gives birational boundedness.
+Now the estimates are used quantitatively. For smooth projective varieties of general type in fixed dimension, there is a uniform multiple of <span markdown="0">&#92;(K&#95;X&#92;)</span> whose linear system defines a birational map. Together with an upper bound on the canonical volume, this gives birational boundedness.
 
 Note-VII.1 Cutting Log Canonical Centers and the Theorem of Angehrn and Siu *(in preparation)*
 
@@ -111,9 +109,9 @@ Note-VII.5 Birational Boundedness for Varieties of General Type *(in preparation
 ---
 ## Part VIII. Non-vanishing, Abundance, and Finite Generation
 
-Non-vanishing and abundance remain open in general. For smooth projective varieties, finite generation of the canonical ring is known. A difficulty in non-vanishing is to produce a section of $mK_X$ when there is no divisor available to extend from. We set up the numerical framework, then take non-vanishing, abundance, and finite generation in that order, since each is used in the next.
+Non-vanishing and abundance remain open in general. For smooth projective varieties, finite generation of the canonical ring is known. A difficulty in non-vanishing is to produce a section of <span markdown="0">&#92;(mK&#95;X&#92;)</span> when there is no divisor available to extend from. We set up the numerical framework, then take non-vanishing, abundance, and finite generation in that order, since each is used in the next.
 
-Note-VIII.1 Numerical Dimension, Nakayama's $\sigma$-Decomposition, and the Shape of the Abundance Conjecture *(in preparation)*
+Note-VIII.1 Numerical Dimension, Nakayama's <span markdown="0">&#92;(&#92;sigma&#92;)</span>-Decomposition, and the Shape of the Abundance Conjecture *(in preparation)*
 
 Note-VIII.2 Siu and Păun's Analytic Approach to Shokurov's Non-vanishing *(in preparation)*
 

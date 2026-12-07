@@ -47,7 +47,7 @@ Final-year PhD candidate at Wuhan University, working in birational geometry.
 
 ## Research Interests
 
-- The Kähler minimal model program and its applications to deformation problems
+- The Kähler minimal model program and its applications
 - Boundedness and moduli aspects of birational geometry
 - Rational curves on Kähler varieties
 

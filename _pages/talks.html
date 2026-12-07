@@ -11,17 +11,7 @@ author_profile: true
 
 {% endif %}
 
-<h2>Talks and short courses</h2>
-{% for post in site.talks reversed %}
-  {% if post.type == "Talk" or post.type == "Short course" %}{% include archive-single-talk.html %}{% endif %}
-{% endfor %}
-
-<h2>Research visits</h2>
-{% for post in site.talks reversed %}
-  {% if post.type == "Visit" %}{% include archive-single-talk.html %}{% endif %}
-{% endfor %}
-
-<h2>Conferences and summer schools</h2>
-{% for post in site.talks reversed %}
-  {% unless post.type == "Talk" or post.type == "Short course" or post.type == "Visit" %}{% include archive-single-talk.html %}{% endunless %}
+{% assign entries = site.talks | sort: "date" | reverse %}
+{% for post in entries %}
+  {% include archive-single-talk.html %}
 {% endfor %}
