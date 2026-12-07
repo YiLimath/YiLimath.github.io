@@ -11,6 +11,6 @@ I am a final-year PhD candidate at Wuhan University, supervised by [Sheng Rao](h
 
 My research interests lie in **birational geometry**, especially the **Kähler minimal model program** and its applications to deformation problems.
 
-I use this website to collect [my notes on the Kähler minimal model program](/posts/2026/04/Kahler-MMP/) and other research notes.
+I maintain this website to keep track of the topics I study and, most importantly, to document my discoveries along my research journey.
 
 [Publications](/publications/) · [CV (PDF)](/files/CV.pdf)
