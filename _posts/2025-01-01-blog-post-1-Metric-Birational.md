@@ -73,7 +73,7 @@ Note-V.1 Positivity Notions for Torsion-Free Sheaves and Singular Hermitian Vect
 
 Note-V.2 Păun–Takayama's Construction of Singular Hermitian Metrics on Direct Images of Relative (Pluri)canonical Sheaves *(in preparation)*
 
-[Note-V.3 Hacon–Popa–Schnell's Construction of Singular Hermitian Metrics on Direct Images of Relative (Pluri)canonical Sheaves](https://yilimath.github.io/files/Birational/MetricMethod/HPSIitaka.pdf) [upd 10.24]
+[Note-V.3 The Iitaka Conjecture When the Base Has Maximal Albanese Dimension](https://yilimath.github.io/files/Birational/MetricMethod/HPSIitaka.pdf) [upd 10.24]
 
 Note-V.4 The Iitaka Conjecture: Subadditivity of Kodaira Dimension *(in preparation)*
 
