@@ -10,7 +10,7 @@ redirect_from:
 {% include base_path %}
 {% capture written_year %}'None'{% endcapture %}
 {% for post in site.posts %}
-  {% if post.hide_from_notes_archive %}{% continue %}{% endif %}
+  {% if post.archive_section == "other_essays" %}{% continue %}{% endif %}
   {% capture year %}{{ post.date | date: '%Y' }}{% endcapture %}
   {% if year != written_year %}
     <h2 id="{{ year | slugify }}" class="archive__subtitle">{{ year }}</h2>
@@ -18,3 +18,9 @@ redirect_from:
   {% endif %}
   {% include archive-single.html %}
 {% endfor %}
+
+{% assign essays = site.posts | where: "archive_section", "other_essays" %}
+{% if essays.size > 0 %}
+  <h2 class="archive__subtitle">Other essays</h2>
+  {% for post in essays %}{% include archive-single.html %}{% endfor %}
+{% endif %}
