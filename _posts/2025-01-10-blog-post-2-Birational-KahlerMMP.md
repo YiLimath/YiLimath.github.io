@@ -17,7 +17,7 @@ The aim of these notes is to introduce the minimal model program for Kähler var
 
 My PhD Thesis: [The Kähler Minimal Model Program and Its Applications to Deformation Problems](/files/Thesis/Yi-Li-PhD-thesis-English.pdf) *(in preparation)*
 
-My PhD Thesis (Chinese version): 凯勒极小模型纲领及其在变形理论中的应用 *(in preparation)*
+My PhD Thesis (Chinese version): [凯勒极小模型纲领及其在变形理论中的应用](/files/Thesis/Yi-Li-PhD-thesis-Chinese.pdf) *(in preparation)*
 
 ---
 
