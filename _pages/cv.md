@@ -36,7 +36,7 @@ Final-year PhD candidate at Wuhan University, working in birational geometry.
     <div class="cv-timeline__year">2015–2022</div>
     <div class="cv-timeline__body">
       <strong>M.Eng. and B.Eng. in Artificial Intelligence and Automation</strong><br>
-      Huazhong University of Science and Technology. Ranked in the top ten of the major.
+      Huazhong University of Science and Technology.
     </div>
   </div>
 </div>
