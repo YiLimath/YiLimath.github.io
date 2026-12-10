@@ -23,7 +23,7 @@ Note-I.3 The Dictionary with Divisorial Singularities: klt, lc, and Log Canonica
 
 Note-I.4 Demailly Regularization and Approximation by Analytic Singularities *(in preparation)*
 
-Note-I.5 Metrics with Minimal Singularities and Equisingular Approximations *(in preparation)*
+Note-I.5 Metrics with Minimal Singularities*(in preparation)*
 
 
 ---

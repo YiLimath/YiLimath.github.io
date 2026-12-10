@@ -49,5 +49,4 @@ The notes are intended for readers familiar with complex manifolds and Kähler g
 - Note-19 Preservation of the Kähler Condition *(in progress)*
 - Note-20 Uniruled Kähler Manifolds and the MRC Fibration *(in progress)*
 - Supplement A: Tools from Kähler Geometry to Projective Morphisms *(in progress)*
-- Supplement B: BDPP and the Positivity-to-Curves Principle *(in progress)*
-- Lecture notes: [*Ou’s Proof of the BDPP Theorem for Compact Kähler Manifolds*](/files/Birational/KahlerMMP/BDPPKahler.pdf) *(in progress)*
+- Supplement B: [*Ou’s Proof of the BDPP Theorem for Compact Kähler Manifolds*](/files/Birational/KahlerMMP/BDPPKahler.pdf) *(in progress)*
