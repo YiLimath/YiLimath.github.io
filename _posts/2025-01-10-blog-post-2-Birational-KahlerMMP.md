@@ -30,7 +30,7 @@ These are my reading notes. Some chapters give proof sketches and refer to the o
 - [Note-1 Positive Currents and Lelong Numbers](/files/Birational/KahlerMMP/LeLongNumber.pdf)
 - [Note-2 Positivity and Cones](/files/Birational/KahlerMMP/Positivities.pdf)
 - [Note-3 Transcendental Volume Function](/files/Birational/KahlerMMP/Volume.pdf) *(in progress)*
-- Note-4 Boucksom’s Divisorial Zariski Decomposition *(in progress)*
+- [Note-4 Boucksom’s Divisorial Zariski Decomposition](/files/Birational/KahlerMMP/BoucksomZariskiDecomp.pdf)
 - [Note-5 Generalized Kähler Pairs](/files/Birational/KahlerMMP/GeneralizedPairs.pdf)
 - Note-6 Analytic BCHM for Projective Morphisms *(in progress)*
 - Note-7 Rational Curves on Compact Kähler Manifolds *(in progress)*
