@@ -36,7 +36,7 @@ These are my reading notes. Some chapters give proof sketches and refer to the o
 - Note-7 Rational Curves on Compact Kähler Manifolds *(in progress)*
 - [Note-8 Cone Theorem for the Kähler MMP](/files/Birational/KahlerMMP/ConeTheorem.pdf)
 - Note-9 Analytic Contractions and Their Extension *(in progress)*
-- Note-10 Projectivity and Kählerness Criteria *(in progress)*
+- [Note-10 Projectivity and Kählerness Criteria](/files/Birational/KahlerMMP/ProjectivityCriteria.pdf)
 - Note-11 Transcendental Base Point Freeness *(in progress)*
 - Note-12 Existence of Minimal Models *(in progress)*
 - Note-13 Finite Generation in the Kähler Setting *(in progress)*
