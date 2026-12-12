@@ -25,7 +25,6 @@ My PhD Thesis (Chinese version): [凯勒极小模型纲领及其在变形理论�
 
 These are my reading notes. Some chapters give proof sketches and refer to the original papers for the full arguments. Corrections are welcome.
 
-The notes are intended for readers familiar with complex manifolds and Kähler geometry, divisors and singularities of pairs, and the cone, contraction, and base-point-free theorems in the projective MMP.
 
 - [Note-0 An Overview of the Kähler Minimal Model Program](/files/Birational/KahlerMMP/Overview.pdf) · [Video](https://www.youtube.com/watch?v=JhD0l1nEHX8&t=25s)
 - Note-1 Currents and Lelong Numbers *(in progress)*
