@@ -33,7 +33,7 @@ These are my reading notes. Some chapters give proof sketches and refer to the o
 - [Note-4 Boucksom’s Divisorial Zariski Decomposition](/files/Birational/KahlerMMP/BoucksomZariskiDecomp.pdf)
 - [Note-5 Generalized Kähler Pairs](/files/Birational/KahlerMMP/GeneralizedPairs.pdf)
 - Note-6 Analytic BCHM for Projective Morphisms *(in progress)*
-- Note-7 Rational Curves on Compact Kähler Manifolds *(in progress)*
+- [Note-7 Rational Curves on Compact Kähler Manifolds](/files/Birational/KahlerMMP/RationalCurves.pdf) *(in progress)*
 - [Note-8 Cone Theorem for the Kähler MMP](/files/Birational/KahlerMMP/ConeTheorem.pdf)
 - [Note-9 Analytic Contractions and Their Extension](/files/Birational/KahlerMMP/AnalyticContractions.pdf)
 - [Note-10 Projectivity and Kählerness Criteria](/files/Birational/KahlerMMP/ProjectivityCriteria.pdf)
