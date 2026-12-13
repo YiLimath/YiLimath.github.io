@@ -9,7 +9,9 @@ classes: agent-system-hub
 full_page_reading: true
 ---
 
-Can we help a language model do better mathematics, rather than simply ask it to think for longer?
+The value of a reasoning system lies in the mathematics it enables us to do.
+
+A good system should help us prove what we could not prove before, or arrive at the same result with substantially less effort.
 
 These notes explore the design of reasoning systems through mathematical examples, small experiments, and references to the literature. The emphasis is on simple ideas, precise statements, and evidence rather than complicated architectures.
 
