@@ -7,8 +7,9 @@ tags:
   - Birational Geometry
 ---
 
-In this part of the notes, we focus on the properties of moduli spaces. The guiding philosophy behind moduli theory is that  
-> A moduli problem asks how geometric objects vary in families and when two such objects are isomorphic. In birational geometry, one of the central themes is that the geometry of a variety is largely governed by the curves and divisors it contains.
+The guiding philosophy of moduli theory is that geometric objects can be studied through the spaces that parametrize them. Once such a moduli space is constructed, it becomes a geometric object in its own right, whose geometry we may study from a birational perspective.
+
+> In birational geometry, *one of the central themes is that the geometry of a variety is largely governed by the curves and divisors it contains.*
 
 
 
