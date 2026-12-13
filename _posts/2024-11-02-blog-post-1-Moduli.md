@@ -16,11 +16,11 @@ The guiding philosophy of moduli theory is that geometric objects can be studied
 ---
 ## Part A. Basic Concepts in Moduli Theory
 
-[Note-A.1: A Brief Introduction to Stacks](https://yilimath.github.io/files/Moduli/Stack.pdf) [upd 10.1]
+[Note-A.1: A Brief Introduction to Stacks](https://yilimath.github.io/files/Moduli/Stack.pdf) [upd 12.13]
 
-[Note-A.2: A Brief Introduction to Artin Stacks and Deligne–Mumford Stacks](https://yilimath.github.io/files/Moduli/DMStack.pdf) [upd 10.1]
+[Note-A.2: A Brief Introduction to Artin Stacks and Deligne–Mumford Stacks](https://yilimath.github.io/files/Moduli/DMStack.pdf) [upd 12.13]
 
-[Note-A.3: A Brief Introduction to Algebraic Spaces](https://yilimath.github.io/files/Moduli/AlgSpace.pdf) [upd 10.1]
+[Note-A.3: A Brief Introduction to Algebraic Spaces](https://yilimath.github.io/files/Moduli/AlgSpace.pdf) [upd 12.13]
 
 
 
