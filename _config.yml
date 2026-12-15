@@ -248,6 +248,20 @@ defaults:
     values:
       layout: single
       author_profile: true
+  # Direct links still work; archive-single.html skips hidden pages.
+  - scope:
+      path: "_pages/agent-system"
+      type: pages
+    values:
+      hidden: true
+      sitemap: false
+  - scope:
+      path: "_pages/agent-system/2025-01-10-blog-post-2-AI-DesignPattern.md"
+      type: pages
+    values:
+      read_time: true
+      comments: true
+      share: true
   # _teaching
   - scope:
       path: ""
