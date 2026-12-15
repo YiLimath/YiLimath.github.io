@@ -1,0 +1,50 @@
+/* Loaded only on the essay and its two worked chapters. */
+#main.reading-mode > article.page:is(.agent-system-hub,.agent-system-page) {
+  float: none; max-width: 48rem; margin-inline: auto; padding-inline: 0;
+}
+#main.reading-mode .page__content > :is(p,li,ul,ol,details,blockquote) {overflow-wrap: anywhere;}
+#main.reading-mode .page__content > h2 {margin-top: 2em; letter-spacing: -.018em}
+#main.reading-mode .page__content :is(h2,h3) {scroll-margin-top: 5.25rem}
+#main.reading-mode .page__content > table {font-variant-numeric: tabular-nums; font-size: .88em}
+#main.reading-mode .page__content > table th {white-space: nowrap}
+#main.reading-mode .page__content > p > a {text-decoration: underline; text-underline-offset: .15em}
+#main.reading-mode .page__content > p > a:hover {color: #00635a}
+#main.reading-mode .page__content > pre {max-width: 100%; overflow: auto}
+#main.reading-mode .page__content .highlight {max-width: 100%; overflow-x: auto}
+#main.reading-mode .page__content mjx-container[display="true"] {padding: .45em 0}
+#curve-lab {
+  --ink: #183649; --sea: #08635e;
+  background: #f6f9fa; color: var(--ink); padding: clamp(1rem,3.2vw,1.65rem);
+  border: 1px solid #c6d8dc; border-top: 4px solid var(--sea); border-radius: 5px;
+  font: .87em/1.55 system-ui, sans-serif; margin: 1.65rem 0 1rem; max-width: 100%;
+}
+#curve-lab .cl-fields {display:grid; grid-template-columns: repeat(3,1fr); gap:.8rem; margin-bottom:.7rem}
+#curve-lab label {font: 600 .96em/1.4 system-ui,sans-serif; margin:0; color:var(--ink); min-width:0}
+#curve-lab :is(input,select,button) {margin:.35em 0 0; height:auto; min-height:2.7em; font:inherit; border-radius:4px; padding:.4em .55em}
+#curve-lab :is(input,select) {background:white; color:var(--ink); width:100%; box-sizing:border-box; border:1px solid #91aab5}
+#curve-lab :is(button,select,summary) {cursor:pointer}
+#curve-lab button {color:white; background:var(--sea); border:0; font-weight:600; padding-inline:1em; margin-top:1rem}
+#curve-lab button:hover {background:#004944}
+#curve-lab button:disabled {opacity:.65}
+#curve-lab [hidden] {display:none}
+#curve-lab :focus-visible {outline:3px solid #ad5413; outline-offset:3px}
+#curve-lab #cl-output p {margin:.65rem 0 0; font:inherit}
+#curve-lab #cl-output p:first-child {margin-top:1.2rem; padding-top:1rem; border-top:1px solid #c6d8dc}
+#curve-lab #cl-output strong {color:var(--sea)}
+#curve-lab summary,#curve-lab a {font:600 .96em/1.4 system-ui,sans-serif; color:#185577}
+#curve-lab a {margin-left:1em; display:inline-block}
+#curve-lab details {margin:1rem 0 0}
+#curve-lab .cl-scroll {overflow-x:auto}
+#curve-lab table {display:table; width:100%; background:white; margin:.7rem 0; font-size:.9em}
+#curve-lab :is(td,th) {text-align:center; color:var(--ink); padding:.28rem .4rem}
+#curve-lab .cl-mark {background:#caebe4; font-weight:bold}
+#curve-lab tbody tr:last-child {font-weight:700; border-top:2px solid #9eb7bf}
+#curve-lab pre {max-height:16rem; overflow:auto; font-size:.88em; margin-bottom:0; white-space:pre}
+@media(max-width:620px){
+  #main.reading-mode {padding-inline:1.05rem}
+  #curve-lab .cl-fields {gap:.45rem}
+  #curve-lab :is(input,select) {font-size:16px}
+  #curve-lab a {margin:.7rem 0 0; display:block}
+  #curve-lab label {font-size:.91em}
+}
+@media print {#curve-lab :is(button,details,a,.cl-fields,label) {display:none}}
