@@ -104,7 +104,7 @@ The kernel of its conditions then contains a nonzero form. Choose all factors fo
 
 **Lower bound.** Work in the affine chart $Z=1$. A homogeneous form of degree $d$ becomes a polynomial of total degree at most $d$, and homogenizing reverses the operation. Use the monomials $x^i y^j$ with $i+j\leq d$ as columns.
 
-At a point $(a,b)$, expand $(a+u)^i(b+v)^j$. For each pair $h,k$ with $h+k<m$, one row takes the coefficient of $u^h v^k$. Its entry is zero when $h>i$ or $k>j$. Otherwise it is
+At a point $(a,b)$, expand $(a+u)^i(b+v)^j$. For each pair $h,k$ with $h+k\lt m$, one row takes the coefficient of $u^h v^k$. Its entry is zero when $h\gt i$ or $k\gt j$. Otherwise it is
 
 $$
 \binom{i}{h}\binom{j}{k}a^{i-h}b^{j-k}.
@@ -192,17 +192,17 @@ Now $p$ is projective birational between normal varieties, $D$ is Cartier and $-
 
 This is the decisive direction. Since $E_q\geq E_p$, every curve contracted by $p$ is contracted by $q$. **Inclusion suffices for descent.** Equality was needed for the inverse in the [original proof](/posts/2026/08/agent-system/birational-proof-workshop/).
 
-Write $p=p'\circ b$, where $b\colon W\to W'$ is the last point blowup in the construction of $W$ from $X$. Its exceptional curve goes to a point under $q$. By [Stacks, Tag 0C5J](https://stacks.math.columbia.edu/tag/0C5J) there is a unique $q'$ making the right triangle commute.
+Write $p=p^{\prime}\circ b$, where $b\colon W\to W^{\prime}$ is the last point blowup in the construction of $W$ from $X$. Its exceptional curve goes to a point under $q$. By [Stacks, Tag 0C5J](https://stacks.math.columbia.edu/tag/0C5J) there is a unique $q^{\prime}$ making the right triangle commute.
 
 $$
 \begin{array}{ccccc}
  && W && \\
  & {}^{p}\swarrow & \downarrow{\scriptstyle b} & \searrow^{q} & \\
- X & \xleftarrow{\ p'\ } & W' & \xrightarrow{\ q'\ } & Y
+ X & \xleftarrow{\ p^{\prime}\ } & W^{\prime} & \xrightarrow{\ q^{\prime}\ } & Y
 \end{array}
 $$
 
-If $p'$ contracts a curve, its strict transform on $W$ is contracted by $p$, hence by $q$. The transform maps onto the original curve, so $q'$ contracts it. We can repeat this argument until no blowups remain. This gives $a$ with $q=a\circ p$. On the common dense open set it induces the given $\phi$. Separatedness of $Y$ and integrality of $X$ give uniqueness.
+If $p^{\prime}$ contracts a curve, its strict transform on $W$ is contracted by $p$, hence by $q$. The transform maps onto the original curve, so $q^{\prime}$ contracts it. We can repeat this argument until no blowups remain. This gives $a$ with $q=a\circ p$. On the common dense open set it induces the given $\phi$. Separatedness of $Y$ and integrality of $X$ give uniqueness.
 
 **What changed in memory?** When nefness of $K_X$ was removed, the reverse inequality lost its justification. The first inequality and the descent remained valid. The blowdown refuted the proposed isomorphism, while the one-way morphism became a proved replacement theorem. Record both conclusions with their hypotheses.
 

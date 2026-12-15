@@ -25,6 +25,9 @@
 #curve-lab :is(button,select,summary) {cursor:pointer}
 #curve-lab button {color:white; background:var(--sea); border:0; font-weight:600; padding-inline:1em; margin-top:1rem}
 #curve-lab button:hover {background:#004944}
+#curve-lab button[type=button] {background:#385467}
+#curve-lab textarea {width:100%; box-sizing:border-box; min-height:5rem; margin-top:.4rem; font: .95em/1.55 monospace; color:var(--ink); background:#fff; padding:.6rem; border:1px solid #91aab5; border-radius:4px}
+#curve-lab label:has(textarea) {display:block; margin-top:1rem}
 #curve-lab button:disabled {opacity:.65}
 #curve-lab [hidden] {display:none}
 #curve-lab :focus-visible {outline:3px solid #ad5413; outline-offset:3px}

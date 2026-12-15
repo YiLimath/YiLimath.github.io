@@ -21,7 +21,7 @@ Consider seven general points in the complex projective plane. We want a curve t
 
 Counting coefficients guarantees degree 43. The answer is **42**. The same idea that saves one degree also explains the shape of every curve attaining the minimum.
 
-[Run the search](#run-the-search) · [Build the system](/posts/2026/12/Agent-System/build/) · [See the proof for every order](/posts/2026/12/Agent-System/seven-points/) · [Browse the series](#further-reading)
+[Run the search](#run-the-search) · [Build the system](/posts/2026/12/Agent-System/build/) · [Search for a birational model in Python](/posts/2026/12/Agent-System/cremona/) · [Browse the series](#further-reading)
 
 ## Why a count can mislead us
 
@@ -110,6 +110,14 @@ At $m=16$ the only solution up to scale is the square of the product of the seve
 
 The useful output of the third search was a family of curves we could use in a proof. A score based only on solved instances would have missed it.
 
+## Can the agent find a better model?
+
+Imagine asking for order one million. Building a new matrix at each order is impractical. Instead we can ask the solver to find a sequence of birational transformations. The benefit of changing the question this way is that a short answer can certify an inequality for infinitely many curves.
+
+The [second experiment](/posts/2026/12/Agent-System/cremona/) searches for plane models by quadratic Cremona transformations. For seven points it returns five triples of centers. Pulling a line back through those five steps proves the lower bound for every order. Eight small dimension counts then prove the matching upper bound.
+
+The Python search gives formulas for five through eight general points. At nine, an invariant shows that even an unlimited search using this particular rule would fall short. A smooth cubic gives a different proof. [Run the code or edit a proposed sequence](/posts/2026/12/Agent-System/cremona/#replay-a-proposed-proof) to see where the two approaches part company.
+
 ## What I would give a research agent
 
 I would start with one solver, a place to keep its arguments, and tools that can challenge particular claims. Here is the division of work.
@@ -127,6 +135,18 @@ I would start with one solver, a place to keep its arguments, and tools that can
 Take the [uniqueness proof for smooth minimal surfaces](/posts/2026/08/agent-system/birational-proof-workshop/). It shows that a birational map between smooth projective surfaces with nef canonical divisors is an isomorphism. Drop nefness on the source. Blowing up a point now disproves the conclusion.
 
 An agent that stops at the counterexample misses a useful theorem. The surviving half of the proof still shows that the given map extends to a **morphism**. The question to ask is which direction of the comparison gives precisely the curves needed for descent. [Follow the argument on the common resolution](/posts/2026/12/Agent-System/build/#descent).
+
+## What current research agents teach us
+
+How should we scale this up when many steps depend on one another and no short numerical check settles the proof? Two recent preprints give particularly instructive examples.
+
+**Keep a record of why a claim is available.** In [Liu et al., *Danus*, Sections 2 and 3.2](https://arxiv.org/html/2607.06447v2), the authors describe an investigation of the global index conjecture for threefold foliations. They report 784 facts accepted by their verifier. Only 77 lay on the chains of dependencies supporting the final theorem. A human expert suggested the foliated minimal model program when the search stalled on algebraically integrable cases.
+
+For my system I would keep both records. A reader reconstructing the proof needs the supporting arguments. A solver looking for a different proof may need the discarded attempts and the reason each failed. I would also record the human suggestion at the step it changed. The authors' counts are from one case, and their verifier is a model that reviews arguments.
+
+**Ask what the checker actually establishes.** [Ju et al., *Automated Conjecture Resolution with Formal Verification*, Sections 3 and 4](https://arxiv.org/html/2604.03789v2) describe Rethlas searching for an informal proof of Anderson's commutative algebra problem and Archon formalizing it in Lean. Their appendix traces the correspondence between the arguments. For the Cremona experiment the analogous audit exposes a gap in coverage. The program checks the transformations and counts. A reader still has to check why each transformation preserves nefness for general points.
+
+These are reports by the systems' authors. I have not reproduced their runs. One useful test for a new research agent is to hide the smooth-cubic argument, give it the nine-point obstruction and inspect whether it changes method, proves the missing implication and credits any hints. Once this example is public, use a fresh problem for a blind evaluation.
 
 ### What evidence would change the design?
 
