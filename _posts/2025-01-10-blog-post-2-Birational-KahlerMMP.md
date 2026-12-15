@@ -28,7 +28,6 @@ These are my reading notes. Some chapters give proof sketches and refer to the o
 
 - [Note-0 An Overview of the Kähler Minimal Model Program](/files/Birational/KahlerMMP/Overview.pdf) · [Video](https://www.youtube.com/watch?v=JhD0l1nEHX8&t=25s)
 - [Note-1 Positive Currents and Lelong Numbers](/files/Birational/KahlerMMP/LeLongNumber.pdf)
-  - [Supplement to Note-1 · The Complex Monge–Ampère Operator](/files/Birational/KahlerMMP/MongeAmpere.pdf)
 - [Note-2 Positivity and Cones](/files/Birational/KahlerMMP/Positivities.pdf)
 - [Note-3 Transcendental Volume Function](/files/Birational/KahlerMMP/Volume.pdf) *(in progress)*
 - [Note-4 Boucksom’s Divisorial Zariski Decomposition](/files/Birational/KahlerMMP/BoucksomZariskiDecomp.pdf)
@@ -50,3 +49,4 @@ These are my reading notes. Some chapters give proof sketches and refer to the o
 - Note-20 Uniruled Kähler Manifolds and the MRC Fibration *(in progress)*
 - Supplement A: Tools from Kähler Geometry to Projective Morphisms *(in progress)*
 - Supplement B: [*Ou’s Proof of the BDPP Theorem for Compact Kähler Manifolds*](/files/Birational/KahlerMMP/BDPPKahler.pdf) *(in progress)*
+- [Supplement to Note-1 · The Complex Monge–Ampère Operator](/files/Birational/KahlerMMP/MongeAmpere.pdf)
