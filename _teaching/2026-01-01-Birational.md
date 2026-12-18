@@ -4,7 +4,7 @@ collection: teaching
 type: "Lecturer"
 venue: "Online lecture course (Bilibili)"
 date: 2026-01-01
-location: "Wuhan, China"
+location: "Wuhan"
 permalink: /teaching/2026-Spring-Birational-Geometry
 ---
 
