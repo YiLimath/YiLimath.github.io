@@ -3,7 +3,7 @@ title: 'Fibrations and Foliations in Algebraic Geometry'
 date: 2026-07-03
 last_updated: "December 2026"
 series_order: 2
-series_status: "5 note PDFs + merged short-course notes"
+series_status: "4 note PDFs + merged short-course notes"
 summary: "Canonical fibrations (Iitaka, Albanese, MRC), short-course lecture notes, and structure theorems for projective and Kähler varieties with nef anticanonical bundle."
 permalink: /posts/2026/07/Fibration-in-Birational-Geometry/
 tags:
@@ -18,7 +18,7 @@ Fibrations are among the most effective tools in the classification of complex a
 
 This part builds on Claire Voisin's [*Fibrations in Algebraic Geometry and Applications*](https://smf.emath.fr/publications/fibrations-en-geometrie-algebrique-et-applications), supplemented with further applications in birational geometry.
 
-- [Note I.0: A General Framework for Fibrations](/files/Birational/Fibration/Framework.pdf)
+- Note I.0: A General Framework for Fibrations *(in preparation)*
 - [Note I.1: Iitaka Fibrations with Applications](/files/Birational/Fibration/Iitaka.pdf)
 - [Note I.2: Albanese Map with Applications](/files/Birational/Fibration/Albanese.pdf)
 - [Note I.3: MRC Fibrations with Applications](/files/Birational/Fibration/MRC.pdf)
