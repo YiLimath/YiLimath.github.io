@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="600" viewBox="0 0 1280 600" role="img" aria-labelledby="title desc">
+<title id="title">Hybrid Informal-Formal Lean 4 Verification Workflow</title>
+<desc id="desc">Two-layer workflow keeping high-level geometry informal while locking and checking supporting lemmas in Lean 4.</desc>
+<defs><marker id="arr-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#23364d"/></marker><marker id="arr-ink-rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#23364d"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#3985c6"/></marker><marker id="arr-blue-rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#3985c6"/></marker><marker id="arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#219487"/></marker><marker id="arr-teal-rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#219487"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7863b6"/></marker><marker id="arr-purple-rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#7863b6"/></marker><marker id="arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#d98c2b"/></marker><marker id="arr-amber-rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#d98c2b"/></marker><marker id="arr-coral" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c65b5b"/></marker><marker id="arr-coral-rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#c65b5b"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/></marker><marker id="arr-muted-rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#64748b"/></marker></defs>
+<rect width="1280" height="600" fill="#f7f9fc"/>
+<text x="44.0" y="48.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#17283c">Hybrid Informal-Formal Lean 4 Verification Workflow</text>
+<text x="44.0" y="74.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6b7c">Formalize where Mathlib shines (lattice bounds, combinatorics) and keep high-level geometry informal</text>
+<rect x="44.0" y="108.0" width="1192.0" height="134.0" rx="12" fill="#f3f8fe" stroke="#3985c6" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="60.0" y="130.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#5b6b7c">INFORMAL MATHEMATICAL LAYER  (BIRATIONAL GEOMETRY · HUMAN-GUIDED)</text>
+<rect x="76.0" y="148.0" width="340.0" height="74.0" rx="9" fill="#e6f1fb" stroke="#3985c6" stroke-width="2.2"/>
+<text x="246.0" y="172.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#17283c">Proof Skeleton (Posts 2–6)</text>
+<text x="246.0" y="191.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">common resolution W, minimal choice,</text>
+<text x="246.0" y="206.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">negativity / (-1)-curve contradiction</text>
+<rect x="470.0" y="148.0" width="340.0" height="74.0" rx="9" fill="#f0ebfb" stroke="#7863b6" stroke-width="2.2"/>
+<text x="640.0" y="172.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#17283c">Extract Self-Contained Lemma</text>
+<text x="640.0" y="191.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">e.g. Bl_r P^2 lattice inequality</text>
+<text x="640.0" y="206.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">a^2 - sum b_i^2 = -1, -3a + sum b_i = -1</text>
+<rect x="864.0" y="148.0" width="340.0" height="74.0" rx="9" fill="#e9f5f1" stroke="#219487" stroke-width="2.2"/>
+<text x="1034.0" y="172.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#17283c">Admit to Ledger (Post 8)</text>
+<text x="1034.0" y="191.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">status = &#x27;formalized&#x27;</text>
+<text x="1034.0" y="206.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">pinned lean-toolchain + manifest</text>
+<path d="M 416.0,185.0 L 470.0,185.0" fill="none" stroke="#3985c6" stroke-width="2.2" marker-end="url(#arr-blue)" stroke-linejoin="round"/>
+<rect x="44.0" y="276.0" width="1192.0" height="290.0" rx="12" fill="#f3fbf8" stroke="#219487" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="60.0" y="298.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#5b6b7c">FORMAL LEAN 4 KERNEL LOOP  (EX07_LEAN_LOOP.PY · LIVE.LEAN-LANG.ORG / LEAN REPL)</text>
+<rect x="76.0" y="336.0" width="198.0" height="114.0" rx="9" fill="#fff4e8" stroke="#d98c2b" stroke-width="2.2"/>
+<text x="175.0" y="372.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#17283c">Locked Statement</text>
+<text x="175.0" y="390.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">human reviews types!</text>
+<text x="175.0" y="406.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">watch: Nat sub trunc,</text>
+<text x="175.0" y="421.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">div/0=0, Int vs Real</text>
+<rect x="314.0" y="336.0" width="210.0" height="114.0" rx="9" fill="#f0ebfb" stroke="#7863b6" stroke-width="2.2"/>
+<text x="419.0" y="372.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#17283c">Prover + Retrieval</text>
+<text x="419.0" y="390.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">LLM / Goedel / Kimina</text>
+<text x="419.0" y="406.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">LeanSearch (NL)</text>
+<text x="419.0" y="421.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">Loogle (by type)</text>
+<rect x="564.0" y="336.0" width="206.0" height="114.0" rx="9" fill="#e6f1fb" stroke="#3985c6" stroke-width="2.2"/>
+<text x="667.0" y="372.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#17283c">Static Guards</text>
+<text x="667.0" y="390.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">header byte-unchanged</text>
+<text x="667.0" y="406.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">no sorry / admit</text>
+<text x="667.0" y="421.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">no new axiom decl</text>
+<rect x="810.0" y="336.0" width="204.0" height="114.0" rx="9" fill="#e9f5f1" stroke="#219487" stroke-width="2.2"/>
+<text x="912.0" y="372.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#17283c">Lean 4 Kernel</text>
+<text x="912.0" y="390.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">lake env lean file.lean</text>
+<text x="912.0" y="406.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">or pickled REPL env</text>
+<text x="912.0" y="421.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">no `uses sorry` warn</text>
+<rect x="1054.0" y="336.0" width="150.0" height="114.0" rx="9" fill="#e9f5f1" stroke="#219487" stroke-width="2.2"/>
+<text x="1129.0" y="372.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#17283c">#print axioms</text>
+<text x="1129.0" y="390.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">allow ONLY:</text>
+<text x="1129.0" y="406.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">propext, Quot.sound</text>
+<text x="1129.0" y="421.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">Classical.choice</text>
+<path d="M 640.0,222.0 L 175.0,336.0" fill="none" stroke="#d98c2b" stroke-width="2.2" marker-end="url(#arr-amber)" stroke-linejoin="round"/>
+<text x="366.0" y="266.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#d98c2b">autoformalize + human review</text>
+<path d="M 274.0,393.0 L 314.0,393.0" fill="none" stroke="#d98c2b" stroke-width="2.2" marker-end="url(#arr-amber)" stroke-linejoin="round"/>
+<path d="M 524.0,393.0 L 564.0,393.0" fill="none" stroke="#7863b6" stroke-width="2.2" marker-end="url(#arr-purple)" stroke-linejoin="round"/>
+<path d="M 770.0,393.0 L 810.0,393.0" fill="none" stroke="#3985c6" stroke-width="2.2" marker-end="url(#arr-blue)" stroke-linejoin="round"/>
+<path d="M 1014.0,393.0 L 1054.0,393.0" fill="none" stroke="#219487" stroke-width="2.2" marker-end="url(#arr-teal)" stroke-linejoin="round"/>
+<path d="M 1129.0,336.0 L 1129.0,222.0" fill="none" stroke="#219487" stroke-width="2.2" marker-end="url(#arr-teal)" stroke-linejoin="round"/>
+<text x="1136.0" y="266.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#219487">accepted</text>
+<path d="M 912.0,450.0 L 912.0,514.0 L 419.0,514.0 L 419.0,450.0" fill="none" stroke="#c65b5b" stroke-width="2.2" marker-end="url(#arr-coral)" stroke-linejoin="round"/>
+<text x="665.0" y="536.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#c65b5b">compiler error / goal state / non-standard axiom feedback -&gt; retry (up to max rounds)</text>
+<path d="M 667.0,450.0 L 667.0,514.0" fill="none" stroke="#c65b5b" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#arr-coral)" stroke-linejoin="round"/>
+</svg>

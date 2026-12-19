@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="620" viewBox="0 0 1280 620" role="img" aria-labelledby="title desc">
+<title id="title">System Anatomy and the Verification Strength Spectrum</title>
+<desc id="desc">Left: CoALA cognitive cycle and workflow-to-agent spectrum. Right: ranking of mathematical verifiers by trust.</desc>
+<defs><marker id="arr-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#23364d"/></marker><marker id="arr-ink-rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#23364d"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#3985c6"/></marker><marker id="arr-blue-rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#3985c6"/></marker><marker id="arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#219487"/></marker><marker id="arr-teal-rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#219487"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7863b6"/></marker><marker id="arr-purple-rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#7863b6"/></marker><marker id="arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#d98c2b"/></marker><marker id="arr-amber-rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#d98c2b"/></marker><marker id="arr-coral" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c65b5b"/></marker><marker id="arr-coral-rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#c65b5b"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/></marker><marker id="arr-muted-rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#64748b"/></marker></defs>
+<rect width="1280" height="620" fill="#f7f9fc"/>
+<text x="44.0" y="48.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#17283c">System Anatomy and the Verification Strength Spectrum</text>
+<text x="44.0" y="74.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6b7c">Two foundations: modular agent anatomy (left) and what each verifier can actually guarantee (right)</text>
+<rect x="40.0" y="102.0" width="590.0" height="480.0" rx="12" fill="#f6f9fd" stroke="#3985c6" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="56.0" y="124.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#5b6b7c">COALA DECISION CYCLE &amp; CONTROL SPECTRUM</text>
+<rect x="74.0" y="146.0" width="224.0" height="126.0" rx="9" fill="#e9f5f1" stroke="#219487" stroke-width="2.2"/>
+<text x="186.0" y="180.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#17283c">Modular Memory</text>
+<text x="186.0" y="199.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#405268">• Working (current prompt)</text>
+<text x="186.0" y="215.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#405268">• Semantic (facts, papers)</text>
+<text x="186.0" y="231.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#405268">• Episodic (dead ends, logs)</text>
+<text x="186.0" y="247.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#405268">• Procedural (prompts, scripts)</text>
+<rect x="366.0" y="146.0" width="228.0" height="126.0" rx="9" fill="#f0ebfb" stroke="#7863b6" stroke-width="2.2"/>
+<text x="480.0" y="180.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#17283c">Action Space</text>
+<text x="480.0" y="199.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#405268">Internal: draft, critique,</text>
+<text x="480.0" y="215.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#405268">  decompose, formalize</text>
+<text x="480.0" y="231.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#405268">External: SymPy, Lean,</text>
+<text x="480.0" y="247.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#405268">  arXiv / zbMATH / Stacks</text>
+<rect x="176.0" y="326.0" width="312.0" height="102.0" rx="9" fill="#e6f1fb" stroke="#3985c6" stroke-width="2.2"/>
+<text x="332.0" y="356.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#17283c">Decision Cycle</text>
+<text x="332.0" y="375.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#405268">Propose candidate actions -&gt;</text>
+<text x="332.0" y="391.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#405268">Evaluate against state &amp; budget -&gt;</text>
+<text x="332.0" y="407.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#405268">Select &amp; execute -&gt; Update memory</text>
+<path d="M 298.0,209.0 L 366.0,209.0" fill="none" stroke="#23364d" stroke-width="2.2" marker-start="url(#arr-ink-rev)" marker-end="url(#arr-ink)" stroke-linejoin="round"/>
+<path d="M 186.0,272.0 L 250.0,326.0" fill="none" stroke="#219487" stroke-width="2.2" marker-start="url(#arr-teal-rev)" marker-end="url(#arr-teal)" stroke-linejoin="round"/>
+<text x="196.0" y="308.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#219487">read/write</text>
+<path d="M 480.0,272.0 L 416.0,326.0" fill="none" stroke="#7863b6" stroke-width="2.2" marker-start="url(#arr-purple-rev)" marker-end="url(#arr-purple)" stroke-linejoin="round"/>
+<text x="468.0" y="308.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#7863b6">execute</text>
+<text x="335.0" y="466.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#17283c">Control Spectrum (Anthropic, Dec 2024): start on the left</text>
+<rect x="74.0" y="484.0" width="152.0" height="68.0" rx="9" fill="#eef2f6" stroke="#64748b" stroke-width="2.2"/>
+<text x="150.0" y="513.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#17283c">Single Prompt</text>
+<text x="150.0" y="530.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400" fill="#405268">1 call, no state</text>
+<rect x="256.0" y="484.0" width="158.0" height="68.0" rx="9" fill="#e6f1fb" stroke="#3985c6" stroke-width="2.2"/>
+<text x="335.0" y="513.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#17283c">Fixed Workflow</text>
+<text x="335.0" y="530.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400" fill="#405268">code directs LLMs</text>
+<rect x="444.0" y="484.0" width="150.0" height="68.0" rx="9" fill="#f0ebfb" stroke="#7863b6" stroke-width="2.2"/>
+<text x="519.0" y="513.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#17283c">Agent Loop</text>
+<text x="519.0" y="530.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400" fill="#405268">LLM directs tools</text>
+<path d="M 226.0,518.0 L 256.0,518.0" fill="none" stroke="#64748b" stroke-width="2.2" marker-end="url(#arr-muted)" stroke-linejoin="round"/>
+<path d="M 414.0,518.0 L 444.0,518.0" fill="none" stroke="#64748b" stroke-width="2.2" marker-end="url(#arr-muted)" stroke-linejoin="round"/>
+<text x="150.0" y="569.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#5b6b7c">low cost, rigid</text>
+<text x="519.0" y="569.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#5b6b7c">flexible, higher risk</text>
+<rect x="660.0" y="102.0" width="580.0" height="480.0" rx="12" fill="#f5fbf9" stroke="#219487" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="676.0" y="124.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#5b6b7c">VERIFICATION STRENGTH SPECTRUM  (HIGHEST TO LOWEST TRUST)</text>
+<rect x="716.0" y="146.0" width="496.0" height="68.0" rx="9" fill="#e9f5f1" stroke="#219487" stroke-width="2.2"/>
+<text x="964.0" y="175.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#17283c">1. Lean 4 Kernel</text>
+<text x="964.0" y="194.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">No false positives (watch statement lock!)  |  AlphaProof, Aristotle, Seed-Prover</text>
+<rect x="716.0" y="232.0" width="496.0" height="68.0" rx="9" fill="#e9f5f1" stroke="#219487" stroke-width="2.2"/>
+<text x="964.0" y="261.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#17283c">2. Exact Program / CAS</text>
+<text x="964.0" y="280.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">Cannot be talked into a higher score  |  FunSearch, AlphaEvolve, SymPy</text>
+<rect x="716.0" y="318.0" width="496.0" height="68.0" rx="9" fill="#e6f1fb" stroke="#3985c6" stroke-width="2.2"/>
+<text x="964.0" y="347.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#17283c">3. DB &amp; Locator Lookup</text>
+<text x="964.0" y="366.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">Proves paper exists; check hypotheses next  |  arXiv, Crossref, zbMATH, Stacks</text>
+<rect x="716.0" y="404.0" width="496.0" height="68.0" rx="9" fill="#fff4e8" stroke="#d98c2b" stroke-width="2.2"/>
+<text x="964.0" y="433.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#17283c">4. Multi-Pass LLM Referee</text>
+<text x="964.0" y="452.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">Filters bluffs; never certifies truth alone  |  Huang-Yang, DeepSeekMath-V2, Aletheia</text>
+<rect x="716.0" y="490.0" width="496.0" height="68.0" rx="9" fill="#fdeeee" stroke="#c65b5b" stroke-width="2.2"/>
+<text x="964.0" y="519.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#17283c">5. Majority Vote</text>
+<text x="964.0" y="538.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">Boosts pass@1; plateaus &amp; shares biases  |  Self-consistency (answer-only)</text>
+<path d="M 688.0,160.0 L 688.0,548.0" fill="none" stroke="#23364d" stroke-width="2.4" marker-end="url(#arr-ink)" stroke-linejoin="round"/>
+<text x="688.0" y="146.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#219487">Stronger</text>
+<text x="688.0" y="568.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#c65b5b">Weaker</text>
+</svg>

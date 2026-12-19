@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="580" viewBox="0 0 1280 580" role="img" aria-labelledby="title desc">
+<title id="title">Representation Change and Preserving the Return Implication</title>
+<desc id="desc">Commutative diagram showing forward reduction to an auxiliary space and the mandatory return obligation back to the target.</desc>
+<defs><marker id="arr-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#23364d"/></marker><marker id="arr-ink-rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#23364d"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#3985c6"/></marker><marker id="arr-blue-rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#3985c6"/></marker><marker id="arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#219487"/></marker><marker id="arr-teal-rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#219487"/></marker><marker id="arr-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7863b6"/></marker><marker id="arr-purple-rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#7863b6"/></marker><marker id="arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#d98c2b"/></marker><marker id="arr-amber-rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#d98c2b"/></marker><marker id="arr-coral" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c65b5b"/></marker><marker id="arr-coral-rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#c65b5b"/></marker><marker id="arr-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/></marker><marker id="arr-muted-rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#64748b"/></marker></defs>
+<rect width="1280" height="580" fill="#f7f9fc"/>
+<text x="44.0" y="48.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#17283c">Representation Change and Preserving the Return Implication</text>
+<text x="44.0" y="74.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6b7c">Solving the reduced problem is only half the proof — the return arrow must stay an open obligation</text>
+<rect x="44.0" y="118.0" width="410.0" height="336.0" rx="12" fill="#f3f8fe" stroke="#3985c6" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="60.0" y="140.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#5b6b7c">ORIGINAL MATHEMATICAL SPACE</text>
+<rect x="74.0" y="166.0" width="350.0" height="110.0" rx="9" fill="#e6f1fb" stroke="#3985c6" stroke-width="2.2"/>
+<text x="249.0" y="200.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#17283c">Original Target (Surfaces)</text>
+<text x="249.0" y="219.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#405268">phi : X ---&gt; Y birational, K_X &amp; K_Y nef</text>
+<text x="249.0" y="235.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#405268">Goal: phi extends to an isomorphism</text>
+<text x="249.0" y="251.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#405268">X ~= Y  (not merely abstractly!)</text>
+<rect x="74.0" y="306.0" width="350.0" height="112.0" rx="9" fill="#e6f1fb" stroke="#3985c6" stroke-width="2.2"/>
+<text x="249.0" y="341.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#17283c">Original Target (Del Pezzo Curves)</text>
+<text x="249.0" y="360.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#405268">X_r = Bl_r P^2  (r points)</text>
+<text x="249.0" y="376.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#405268">Goal: actual irreducible (-1)-curves</text>
+<text x="249.0" y="392.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#405268">on X_r (not just numerical classes)</text>
+<rect x="826.0" y="118.0" width="410.0" height="336.0" rx="12" fill="#f3fbf8" stroke="#219487" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="842.0" y="140.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#5b6b7c">REDUCED / COMPUTATIONAL SPACE</text>
+<rect x="856.0" y="166.0" width="350.0" height="110.0" rx="9" fill="#e9f5f1" stroke="#219487" stroke-width="2.2"/>
+<text x="1031.0" y="200.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#17283c">Common Resolution W</text>
+<text x="1031.0" y="219.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#405268">p: W -&gt; X,  q: W -&gt; Y  (q = phi o p)</text>
+<text x="1031.0" y="235.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#405268">K_W = p*K_X + E_p = q*K_Y + E_q</text>
+<text x="1031.0" y="251.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#405268">Negativity lemma =&gt;  E_p = E_q</text>
+<rect x="856.0" y="306.0" width="350.0" height="112.0" rx="9" fill="#e9f5f1" stroke="#219487" stroke-width="2.2"/>
+<text x="1031.0" y="341.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#17283c">Picard Lattice  Pic(X_r) ~= Z^{1,r}</text>
+<text x="1031.0" y="360.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#405268">C = aH - sum b_i E_i</text>
+<text x="1031.0" y="376.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#405268">a^2 - sum b_i^2 = -1,  -3a + sum b_i = -1</text>
+<text x="1031.0" y="392.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#405268">Python / SymPy exact enumeration</text>
+<path d="M 454.0,210.0 L 826.0,210.0" fill="none" stroke="#3985c6" stroke-width="2.8" marker-end="url(#arr-blue)" stroke-linejoin="round"/>
+<text x="640.0" y="194.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#3985c6">Forward reduction: resolve indeterminacy (Stacks 0C5H)</text>
+<path d="M 454.0,352.0 L 826.0,352.0" fill="none" stroke="#3985c6" stroke-width="2.8" marker-end="url(#arr-blue)" stroke-linejoin="round"/>
+<text x="640.0" y="336.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#3985c6">Forward reduction: take numerical class [C] in Pic(X_r)</text>
+<rect x="44.0" y="476.0" width="1192.0" height="84.0" rx="12" fill="#fff6f6" stroke="#c65b5b" stroke-width="2"/>
+<text x="60.0" y="498.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#5b6b7c">RETURN OBLIGATION — THE STEP LLMS MOST OFTEN SKIP BEHIND &#x27;HENCE&#x27; OR &#x27;CLEARLY&#x27;</text>
+<rect x="74.0" y="508.0" width="326.0" height="38.0" rx="9" fill="#fff4e8" stroke="#d98c2b" stroke-width="2.2"/>
+<text x="237.0" y="522.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#17283c">1. Positivity (Stacks 0C5R)</text>
+<text x="237.0" y="539.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#405268">all exc. coeff. &gt; 0 =&gt; same curves</text>
+<rect x="444.0" y="508.0" width="344.0" height="38.0" rx="9" fill="#fdeeee" stroke="#c65b5b" stroke-width="2.2"/>
+<text x="616.0" y="522.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#17283c">2. Descent (Stacks 0C5J)</text>
+<text x="616.0" y="539.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#405268">factor q through p &amp; p through q</text>
+<rect x="832.0" y="508.0" width="374.0" height="38.0" rx="9" fill="#fdeeee" stroke="#c65b5b" stroke-width="2.2"/>
+<text x="1019.0" y="522.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#17283c">3. Effectiveness (for Pic(X_r))</text>
+<text x="1019.0" y="539.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#405268">general position; fails if 3 collinear</text>
+<path d="M 1031.0,418.0 L 1031.0,476.0" fill="none" stroke="#c65b5b" stroke-width="2.5" marker-end="url(#arr-coral)" stroke-linejoin="round"/>
+<path d="M 400.0,527.0 L 444.0,527.0" fill="none" stroke="#c65b5b" stroke-width="2.2" marker-end="url(#arr-coral)" stroke-linejoin="round"/>
+<path d="M 249.0,476.0 L 249.0,454.0" fill="none" stroke="#c65b5b" stroke-width="2.5" marker-end="url(#arr-coral)" stroke-linejoin="round"/>
+<text x="640.0" y="286.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#c65b5b">Equality on W != Isomorphism X ~= Y</text>
+</svg>
