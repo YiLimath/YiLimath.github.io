@@ -15,34 +15,32 @@ Adjunction theory relates the geometry—and in particular the singularities—o
 
 ---
 
-## Available Notes
+## Part I. Canonical Bundle Formula
 
-- **Canonical Bundle Formula:** [Kawamata's Canonical Bundle Formula](/files/Birational/CanonicalBundleFormula/KawaCanonicalBundle.pdf)
-- **Subadjunction:** [Hacon–McKernan–Xu's Subadjunction-Type Theorem](/files/Birational/CanonicalBundleFormula/HMXAdjunction.pdf)
+- [1. Kawamata's Canonical Bundle Formula](/files/Birational/CanonicalBundleFormula/KawaCanonicalBundle.pdf)
+- 2. Ambro's Canonical Bundle Formula *(in preparation)*
+- 3. Fujino–Mori Canonical Bundle Formula *(in preparation)*
+- 4. Generalized Canonical Bundle Formula of Birkar–Zhang *(in preparation)*
+- 5. Canonical Bundle Formula for Generalized Kähler Pairs *(in preparation)*
+- 6. An o-minimal Approach to the b-semiampleness Conjecture *(in preparation)*
 
-<details class="notes-roadmap" markdown="1">
-<summary>Planned chapters</summary>
+---
 
-### Part I. Canonical Bundle Formula
+## Part II. Subadjunction Theorems
 
-- Ambro's Canonical Bundle Formula *(in preparation)*
-- Fujino–Mori Canonical Bundle Formula *(in preparation)*
-- Generalized Canonical Bundle Formula of Birkar–Zhang *(in preparation)*
-- Canonical Bundle Formula for Generalized Kähler Pairs *(in preparation)*
-- An o-minimal Approach to the b-semiampleness Conjecture *(in preparation)*
+- 1. Adjunction Formulas *(in preparation)*
+- 2. Restriction of Divisors and the Shokurov Difference Divisor *(in preparation)*
+- 3. Kawamata's Subadjunction Formula *(in preparation)*
+- [4. Hacon–McKernan–Xu's Subadjunction-Type Theorem](/files/Birational/CanonicalBundleFormula/HMXAdjunction.pdf)
 
-### Part II. Subadjunction Theorems
+---
 
-- Adjunction Formulas *(in preparation)*
-- Restriction of Divisors and the Shokurov Difference Divisor *(in preparation)*
-- Kawamata's Subadjunction Formula *(in preparation)*
+## Part III. Inversion of Adjunction
 
-### Part III. Inversion of Adjunction
+- 1. Inversion of Adjunction *(in preparation)*
 
-- Inversion of Adjunction *(in preparation)*
+---
 
-### Part IV. Applications
+## Part IV. Applications
 
-- Applications of the Canonical Bundle Formula to Finite Generation Problems *(in preparation)*
-
-</details>
+- 1. Applications of the Canonical Bundle Formula to Finite Generation Problems *(in preparation)*

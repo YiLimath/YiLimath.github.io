@@ -25,6 +25,25 @@ This part builds on Claire Voisin's [*Fibrations in Algebraic Geometry and Appli
 
 I taught Notes I.1–I.3 in my short course [*A Tale of Three Fibrations*](/talks/2026-Summer-School/). The [combined lecture notes (PDF)](/files/Birational/Fibration/merged.pdf) are also available.
 
+- Note I.4: Nef Reduction with Applications *(in preparation)*
+- Note I.5: Algebraic Reduction with Applications *(in preparation)*
+
+---
+
+## Part II. Fibrations from the Minimal Model Program
+
+- Note II.1: Fano-Type Morphisms as Outputs of the MMP *(in preparation)*
+- Note II.2: Fano Fibrations (Mori Fiber Spaces) *(in preparation)*
+- Note II.3: Calabi–Yau Fibrations *(in preparation)*
+- Note II.4: Canonical Bundle Formulas *(in preparation)*
+
+---
+
+## Part III. Foliations in Algebraic Geometry
+
+- Note III.1: Campana–Păun's Algebraic Criterion for Foliations and Cao–Păun's Generalization *(in preparation)*
+- Note III.2: Algebraically Integrable Foliations: From Foliations to Fibrations *(in preparation)*
+
 ---
 
 ## Part IV. Positivity of Direct Images
@@ -33,33 +52,7 @@ For the direct-image positivity theorems used in Part VI below, see [Part V of m
 
 ---
 
-## Part VI. Structure Theorems for Projective and Kähler Varieties with Nef Anti-canonical Bundle
-
-This part summarizes classification results for projective and Kähler varieties with nef anti-canonical bundle—bringing together the MRC and Albanese fibrations (Part I), positivity of direct images (Part IV), splitting of the tangent sheaf, and the Beauville–Bogomolov–Yau decomposition (Part V). Main references: [DPS 94](https://eref.uni-bayreuth.de/id/eprint/59615/), [DPS 01](https://arxiv.org/abs/math/0006205), [CCM21](https://content.algebraicgeometry.nl/2021-4/2021-4-013.pdf), [Wang22](https://link.springer.com/article/10.1007/s00208-021-02275-7), [Matsumura–Wu](https://link.springer.com/article/10.1007/s00208-024-02934-5), [Matsumura–Wang](https://ems.press/journals/jems/articles/14299169), and [MWWZ25](https://arxiv.org/pdf/2506.23218).
-
-- [Note VI.0: Overview of Varieties with Nef Anti-canonical Bundle](/files/Birational/Fibration/OverviewNefAnticanonical.pdf)
-
-<details class="notes-roadmap" markdown="1">
-<summary>Planned chapters (Parts I, II, III, V, and VI)</summary>
-
-### Part I (remaining topics)
-
-- Note I.4: Nef Reduction with Applications *(in preparation)*
-- Note I.5: Algebraic Reduction with Applications *(in preparation)*
-
-### Part II. Fibrations from the Minimal Model Program
-
-- Note II.1: Fano-Type Morphisms as Outputs of the MMP *(in preparation)*
-- Note II.2: Fano Fibrations (Mori Fiber Spaces) *(in preparation)*
-- Note II.3: Calabi–Yau Fibrations *(in preparation)*
-- Note II.4: Canonical Bundle Formulas *(in preparation)*
-
-### Part III. Foliations in Algebraic Geometry
-
-- Note III.1: Campana–Păun's Algebraic Criterion for Foliations and Cao–Păun's Generalization *(in preparation)*
-- Note III.2: Algebraically Integrable Foliations: From Foliations to Fibrations *(in preparation)*
-
-### Part V. Beauville–Bogomolov–Yau Decomposition
+## Part V. Beauville–Bogomolov–Yau Decomposition
 
 Following Henri Guenancia's survey [*Beauville–Bogomolov decomposition for klt varieties*](https://arxiv.org/abs/2509.10053):
 
@@ -69,8 +62,13 @@ Following Henri Guenancia's survey [*Beauville–Bogomolov decomposition for klt
 - Note V.4: Algebraic Approximation for Kähler Calabi–Yau Manifolds *(in preparation)*
 - Note V.5: Proof of the Beauville–Bogomolov–Yau Decomposition (Kähler klt Pair) *(in preparation)*
 
-### Part VI (remaining topics)
+---
 
+## Part VI. Structure Theorems for Projective and Kähler Varieties with Nef Anti-canonical Bundle
+
+This part summarizes classification results for projective and Kähler varieties with nef anti-canonical bundle—bringing together the MRC and Albanese fibrations (Part I), positivity of direct images (Part IV), splitting of the tangent sheaf, and the Beauville–Bogomolov–Yau decomposition (Part V). Main references: [DPS 94](https://eref.uni-bayreuth.de/id/eprint/59615/), [DPS 01](https://arxiv.org/abs/math/0006205), [CCM21](https://content.algebraicgeometry.nl/2021-4/2021-4-013.pdf), [Wang22](https://link.springer.com/article/10.1007/s00208-021-02275-7), [Matsumura–Wu](https://link.springer.com/article/10.1007/s00208-024-02934-5), [Matsumura–Wang](https://ems.press/journals/jems/articles/14299169), and [MWWZ25](https://arxiv.org/pdf/2506.23218).
+
+- [Note VI.0: Overview of Varieties with Nef Anti-canonical Bundle](/files/Birational/Fibration/OverviewNefAnticanonical.pdf)
 - Note VI.1: Numerical Flatness Criteria *(in preparation)*
 - Note VI.2: Positivity of Direct Images *(in preparation)*
 - Note VI.3: Birational Geometry of the MRC and Albanese Fibrations *(in preparation)*
@@ -79,5 +77,3 @@ Following Henri Guenancia's survey [*Beauville–Bogomolov decomposition for klt
 - Note VI.6: Structure Theorem for klt Projective Varieties with Nef Anti-canonical Bundle *(in preparation)*
 - Note VI.7: Structure Theorem for klt Kähler Varieties with Nef Anti-canonical Bundle *(in preparation)*
 - Note VI.8: On the Hacon–McKernan Question *(in preparation)*
-
-</details>

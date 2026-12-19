@@ -23,25 +23,19 @@ This series collects my PhD thesis materials and ongoing reading notes on the mi
 
 ---
 
-## Part II. Available Reading Notes
+## Part II. Reading Notes on the Kähler Minimal Model Program
 
 - [Note 0: An Overview of the Kähler Minimal Model Program](/files/Birational/KahlerMMP/Overview.pdf) · [Video](https://www.youtube.com/watch?v=JhD0l1nEHX8&t=25s)
 - [Note 1: Positive Currents and Lelong Numbers](/files/Birational/KahlerMMP/LeLongNumber.pdf)
-- [Supplement to Note 1: The Complex Monge–Ampère Operator](/files/Birational/KahlerMMP/MongeAmpere.pdf)
 - [Note 2: Positivity and Cones](/files/Birational/KahlerMMP/Positivities.pdf)
 - [Note 3: Transcendental Volume Function](/files/Birational/KahlerMMP/Volume.pdf) *(in progress)*
 - [Note 4: Boucksom’s Divisorial Zariski Decomposition](/files/Birational/KahlerMMP/BoucksomZariskiDecomp.pdf)
 - [Note 5: Generalized Kähler Pairs](/files/Birational/KahlerMMP/GeneralizedPairs.pdf)
+- Note 6: Analytic BCHM for Projective Morphisms *(in progress)*
 - [Note 7: Rational Curves on Compact Kähler Manifolds](/files/Birational/KahlerMMP/RationalCurves.pdf) *(in progress)*
 - [Note 8: Cone Theorem for the Kähler MMP](/files/Birational/KahlerMMP/ConeTheorem.pdf)
 - [Note 9: Analytic Contractions and Their Extension](/files/Birational/KahlerMMP/AnalyticContractions.pdf)
 - [Note 10: Projectivity and Kählerness Criteria](/files/Birational/KahlerMMP/ProjectivityCriteria.pdf)
-- [Supplement B: Ou’s Proof of the BDPP Theorem for Compact Kähler Manifolds](/files/Birational/KahlerMMP/BDPPKahler.pdf) *(in progress)*
-
-<details class="notes-roadmap" markdown="1">
-<summary>Planned and in-progress chapters (12 topics)</summary>
-
-- Note 6: Analytic BCHM for Projective Morphisms *(in progress)*
 - Note 11: Transcendental Base Point Freeness *(in progress)*
 - Note 12: Existence of Minimal Models *(in progress)*
 - Note 13: Finite Generation in the Kähler Setting *(in progress)*
@@ -53,5 +47,5 @@ This series collects my PhD thesis materials and ongoing reading notes on the mi
 - Note 19: Preservation of the Kähler Condition *(in progress)*
 - Note 20: Uniruled Kähler Manifolds and the MRC Fibration *(in progress)*
 - Supplement A: Tools from Kähler Geometry to Projective Morphisms *(in progress)*
-
-</details>
+- [Supplement B: Ou’s Proof of the BDPP Theorem for Compact Kähler Manifolds](/files/Birational/KahlerMMP/BDPPKahler.pdf) *(in progress)*
+- [Supplement to Note 1: The Complex Monge–Ampère Operator](/files/Birational/KahlerMMP/MongeAmpere.pdf)

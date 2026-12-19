@@ -23,10 +23,9 @@ These three introductory notes establish the basic geometric objects—stacks, A
 - [Note A.2: A Brief Introduction to Artin Stacks and Deligne–Mumford Stacks](/files/Moduli/DMStack.pdf)
 - [Note A.3: A Brief Introduction to Algebraic Spaces](/files/Moduli/AlgSpace.pdf)
 
-<details class="notes-roadmap" markdown="1">
-<summary>Planned topics (Parts B–L)</summary>
+---
 
-### Part B. Geometry of Moduli
+## Part B. Geometry of Moduli
 
 - Dimension and Tangent Space of Moduli *(in preparation)*
 - Boundedness of Moduli Spaces *(in preparation)*
@@ -36,11 +35,15 @@ These three introductory notes establish the basic geometric objects—stacks, A
 - K-stability of Moduli Spaces *(in preparation)*
 - On Automorphism Groups *(in preparation)*
 
-### Part C. Singularities of Moduli
+---
+
+## Part C. Singularities of Moduli
 
 - Singularities on Moduli Spaces *(in preparation)*
 
-### Part D. Moduli of Curves and Surfaces
+---
+
+## Part D. Moduli of Curves and Surfaces
 
 - Construction of Teichmüller Space and Teichmüller's Theorem *(in preparation)*
 - Moduli Space of Smooth Curves and Stable Curves *(in preparation)*
@@ -48,7 +51,9 @@ These three introductory notes establish the basic geometric objects—stacks, A
 - Moduli Spaces for Surfaces in $\mathbb{P}^3$ *(in preparation)*
 - Semi-stable Reduction *(in preparation)*
 
-### Part E. Hodge Theory and Moduli
+---
+
+## Part E. Hodge Theory and Moduli
 
 - Gauss–Manin Connection, Griffiths Transversality, and Griffiths' Curvature Formula *(in preparation)*
 - Local Torelli and Global Torelli *(in preparation)*
@@ -57,13 +62,17 @@ These three introductory notes establish the basic geometric objects—stacks, A
 - Moduli Space of Principally Polarized Abelian Varieties *(in preparation)*
 - Calabi–Yau Moduli and Hyperbolicity *(in preparation)*
 
-### Part G. Moduli Techniques in Birational Geometry and Deformation Problems
+---
+
+## Part G. Moduli Techniques in Birational Geometry and Deformation Problems
 
 - Hilbert Scheme Techniques in Birational Geometry *(in preparation)*
 - Applications of Chow Varieties in Boundedness Problems *(in preparation)*
 - Applications of Douady Spaces and Barlet Cycle Spaces in Analytic Deformation Problems *(in preparation)*
 
-### Part H. KSBA Moduli
+---
+
+## Part H. KSBA Moduli
 
 - Relative Canonical Sheaf and Kollár's Package Theorem *(in preparation)*
 - Stable Families, Locally Stable Families, and KSBA Morphisms *(in preparation)*
@@ -72,7 +81,9 @@ These three introductory notes establish the basic geometric objects—stacks, A
 - Families of Divisors, Flatness Conditions, and Mumford Divisors *(in preparation)*
 - Moduli of Stable Varieties *(in preparation)*
 
-### Further planned themes (Parts F, I–L)
+---
+
+## Further Planned Themes (Parts F, I–L)
 
 - Theory of Hilbert Schemes and Chow Schemes *(planned)*
 - K-moduli of Fano Varieties *(planned)*
@@ -80,5 +91,3 @@ These three introductory notes establish the basic geometric objects—stacks, A
 - Shafarevich Conjecture and Deformation Rigidity *(planned)*
 - A Brief Introduction to D-modules *(in preparation)*
 - A Brief Introduction to Fourier–Mukai Transforms *(in preparation)*
-
-</details>
