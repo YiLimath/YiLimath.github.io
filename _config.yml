@@ -155,9 +155,6 @@ include:
   - files
 exclude:
   - files/Birational/Fibration/Framework.pdf
-  - files/math-reasoning-lab
-  - files/math-reasoning-lab.zip
-  - _pages/agent-system/teaching-materials.md
   - _pages/archive-layout-with-content.md
   - _pages/category-archive.html
   - _pages/collection-archive.html
@@ -167,8 +164,6 @@ exclude:
   - _pages/portfolio.html
   - _pages/talkmap.html
   - _pages/terms.md
-  - files/reasoning-course
-  - files/reasoning-course.zip
   - "*.bak"
   - "*.orig"
   - "*~"
@@ -265,13 +260,6 @@ defaults:
     values:
       hidden: true
       sitemap: false
-  - scope:
-      path: "_pages/agent-system/2025-01-10-blog-post-2-AI-DesignPattern.md"
-      type: pages
-    values:
-      read_time: true
-      comments: true
-      share: true
   # _teaching
   - scope:
       path: ""
