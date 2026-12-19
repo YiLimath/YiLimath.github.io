@@ -644,3 +644,235 @@
     text-decoration: underline;
   }
 }
+
+/*
+   Notes index and roadmaps
+   ==========================================================================
+*/
+
+.notes-index__intro {
+  max-width: 44em;
+  margin-bottom: 1.5em;
+  color: mix(#fff, $text-color, 15%);
+}
+
+.note-series-list {
+  margin-top: 1.25em;
+  margin-bottom: 2em;
+}
+
+.note-series-entry {
+  padding: 1.05em 0 1.25em;
+  border-top: 1px solid $border-color;
+
+  &:last-child {
+    border-bottom: 1px solid $border-color;
+  }
+}
+
+.note-series-entry__title {
+  margin: 0;
+  font-size: $type-size-4;
+  line-height: 1.35;
+
+  a {
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.note-series-entry__meta {
+  margin: 0.3em 0 0;
+  font-size: $type-size-6;
+  color: mix(#fff, $text-color, 35%);
+
+  span + span:before {
+    content: "\00b7";
+    padding: 0 0.45em;
+  }
+}
+
+.note-series-entry__summary {
+  max-width: 46em;
+  margin-top: 0.65em;
+  font-size: $type-size-6;
+  color: mix(#fff, $text-color, 12%);
+
+  p {
+    margin: 0;
+  }
+}
+
+.notes-roadmap {
+  margin: 1.75em 0;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  background: #fff;
+
+  summary {
+    padding: 0.75em 1em;
+    cursor: pointer;
+    font-size: $type-size-6;
+    font-weight: bold;
+    color: $primary-color;
+    line-height: 1.4;
+
+    &:hover {
+      background: $code-background-color;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $link-color;
+      outline-offset: -2px;
+    }
+  }
+
+  &[open] summary {
+    border-bottom: 1px solid $border-color;
+  }
+
+  > h2,
+  > h3,
+  > p,
+  > ul,
+  > ol {
+    margin-left: 1.15em;
+    margin-right: 1.15em;
+    font-size: $type-size-6;
+  }
+
+  > h2,
+  > h3 {
+    margin-top: 1.1em;
+    margin-bottom: 0.4em;
+    font-size: $type-size-5;
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+
+  > ul,
+  > ol {
+    padding-left: 1.35em;
+    margin-bottom: 1em;
+  }
+
+  > p {
+    margin-top: 0.8em;
+    margin-bottom: 0.8em;
+  }
+
+  li {
+    margin-bottom: 0.35em;
+  }
+}
+
+@media print {
+  .notes-roadmap > :not(summary) {
+    display: block !important;
+  }
+}
+
+/*
+   Talks
+   ==========================================================================
+*/
+
+.talks-list {
+  margin-top: 1.25em;
+}
+
+.talk-entry {
+  padding: 0.95em 0 1.1em;
+  border-top: 1px solid $border-color;
+
+  &:last-child {
+    border-bottom: 1px solid $border-color;
+  }
+}
+
+.talk-entry__title {
+  margin: 0;
+  font-size: $type-size-4;
+  line-height: 1.35;
+
+  a {
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.talk-entry__meta {
+  margin: 0.3em 0 0;
+  font-size: $type-size-6;
+  color: mix(#fff, $text-color, 35%);
+
+  span + span:before {
+    content: "\00b7";
+    padding: 0 0.45em;
+  }
+}
+
+.talk-entry__venue {
+  margin: 0.25em 0 0;
+  font-size: $type-size-6;
+  color: mix(#fff, $text-color, 18%);
+}
+
+.talk-entry__excerpt {
+  max-width: 46em;
+  margin-top: 0.6em;
+  font-size: $type-size-6;
+  color: mix(#fff, $text-color, 12%);
+
+  p {
+    margin: 0;
+  }
+}
+
+/*
+   Teaching
+   ==========================================================================
+*/
+
+.teaching-page {
+  margin-top: 1em;
+}
+
+.teaching-group {
+  margin-bottom: 2em;
+
+  h2 {
+    margin: 0 0 0.7em;
+    padding-bottom: 0.35em;
+    font-size: $type-size-4;
+    border-bottom: 1px solid $border-color;
+  }
+
+  ul {
+    margin: 0;
+    padding-left: 1.25em;
+  }
+
+  li {
+    margin-bottom: 0.55em;
+  }
+}
+
+/*
+   Global MathJax display overflow
+   ==========================================================================
+*/
+
+mjx-container[display="true"] {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 0.2em;
+}

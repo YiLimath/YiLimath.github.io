@@ -58,7 +58,8 @@ Final-year PhD candidate at Wuhan University, working in birational geometry.
 ## Publications
 
 <div class="cv-entry-list">
-{% for post in site.publications reversed %}
+{% assign sorted_pubs = site.publications | sort: "date" | reverse %}
+{% for post in sorted_pubs %}
   {% include archive-single-cv.html %}
 {% endfor %}
 </div>
@@ -70,7 +71,8 @@ Final-year PhD candidate at Wuhan University, working in birational geometry.
 ## Talks, visits, and conferences
 
 <div class="cv-entry-list">
-{% for post in site.talks reversed %}
+{% assign sorted_talks = site.talks | sort: "date" | reverse %}
+{% for post in sorted_talks %}
   {% include archive-single-talk-cv.html %}
 {% endfor %}
 </div>
@@ -82,7 +84,8 @@ Final-year PhD candidate at Wuhan University, working in birational geometry.
 ## Teaching
 
 <div class="cv-entry-list">
-{% for post in site.teaching reversed %}
+{% assign sorted_teaching = site.teaching | sort: "date" | reverse %}
+{% for post in sorted_teaching %}
   {% include archive-single-cv.html %}
 {% endfor %}
 </div>

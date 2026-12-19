@@ -11,7 +11,9 @@ author_profile: true
 
 {% endif %}
 
+<div class="talks-list">
 {% assign entries = site.talks | sort: "date" | reverse %}
 {% for post in entries %}
   {% include archive-single-talk.html %}
 {% endfor %}
+</div>

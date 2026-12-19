@@ -1,23 +1,58 @@
 ---
 layout: archive
 permalink: /year-archive/
-title: "Notes and essays"
+title: "Notes"
 author_profile: true
 redirect_from:
   - /wordpress/blog-posts/
 ---
 
 {% include base_path %}
-{% capture written_year %}'None'{% endcapture %}
-{% for post in site.posts %}
-  {% if post.archive_section == "other_essays" %}{% continue %}{% endif %}
-  {% capture year %}{{ post.date | date: '%Y' }}{% endcapture %}
-  {% if year != written_year %}
-    <h2 id="{{ year | slugify }}" class="archive__subtitle">{{ year }}</h2>
-    {% capture written_year %}{{ year }}{% endcapture %}
-  {% endif %}
-  {% include archive-single.html %}
+
+<p class="notes-index__intro">Ongoing expository and reading note series in birational and complex analytic geometry. Corrections and comments are welcome.</p>
+
+{% assign ordered_notes = site.posts | where_exp: "post", "post.series_order != nil" | sort: "series_order" %}
+<div class="note-series-list">
+{% for post in ordered_notes %}
+  {% unless post.hidden or post.archive_section == "other_essays" %}
+  <article class="note-series-entry" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2 class="note-series-entry__title" itemprop="headline">
+      <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ post.title | markdownify | remove: "<p>" | remove: "</p>" }}</a>
+    </h2>
+    {% if post.series_status or post.last_updated %}
+    <p class="note-series-entry__meta">
+      {% if post.series_status %}<span>{{ post.series_status }}</span>{% endif %}
+      {% if post.last_updated %}<span>Updated {{ post.last_updated }}</span>{% endif %}
+    </p>
+    {% endif %}
+    {% if post.summary %}
+    <div class="note-series-entry__summary" itemprop="description">{{ post.summary | markdownify }}</div>
+    {% elsif post.excerpt %}
+    <div class="note-series-entry__summary" itemprop="description">{{ post.excerpt | markdownify }}</div>
+    {% endif %}
+  </article>
+  {% endunless %}
 {% endfor %}
+</div>
+
+{% assign hodge_course = site.teaching | where: "type", "Course notes" | first %}
+{% if hodge_course %}
+<h2 class="archive__subtitle">Course notes</h2>
+<div class="note-series-list">
+  <article class="note-series-entry" itemscope itemtype="http://schema.org/CreativeWork">
+    <h2 class="note-series-entry__title" itemprop="headline">
+      <a href="{{ hodge_course.url | relative_url }}" rel="permalink">{{ hodge_course.title }}</a>
+    </h2>
+    <p class="note-series-entry__meta">
+      <span>6 lecture PDFs + merged notes</span>
+      <span>Spring 2026</span>
+    </p>
+    <div class="note-series-entry__summary" itemprop="description">
+      <p>Notes taken from Professor Kang Zuo's course on Hodge theory at Wuhan University.</p>
+    </div>
+  </article>
+</div>
+{% endif %}
 
 {% assign essays = site.posts | where: "archive_section", "other_essays" %}
 {% if essays.size > 0 %}
