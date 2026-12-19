@@ -1,4 +1,4 @@
-"""Exercise 7 - a tiny FunSearch: evolve a heuristic, keep only what the evaluator likes.
+"""Exercise 3c - a tiny FunSearch: evolve a heuristic, keep only what the evaluator likes.
 
 Problem (as in Romera-Paredes et al., Nature 2023): find large cap sets in F_3^n,
 i.e. sets with no three distinct points on a line (a + b + c = 0 mod 3).
@@ -8,13 +8,13 @@ order whenever that keeps the set a cap.  The evaluator - not the model - scores
 each program by the size of the cap it produces.
 
 Known maxima: n=4 -> 20, n=5 -> 45, n=6 -> 112.  Greedy with a constant
-priority gets noticeably less.  Watch whether evolution closes the gap.
+priority gets noticeably less (8, 16, 32, 64 for n = 3, 4, 5, 6).
 
 This keeps FunSearch's core ideas (program database, best-shot prompting with
 the top programs, sandboxed evaluation) and drops the rest (islands,
 clustering, distributed samplers).  For a full open implementation see OpenEvolve.
 
-    python ex07_mini_evolve.py --n 5 --iterations 30
+    python ex03_mini_evolve.py --n 5 --iterations 30
 """
 
 from __future__ import annotations

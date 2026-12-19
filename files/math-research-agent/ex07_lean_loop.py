@@ -1,4 +1,4 @@
-"""Exercise 6 - an LLM proposes Lean proofs; the Lean kernel decides.
+"""Exercise 7c - an LLM proposes Lean proofs; the Lean kernel decides.
 
 Input: a .lean file containing ONE theorem whose proof is `sorry`, e.g.
 
@@ -20,7 +20,7 @@ Setup (once):  install elan, then
     lake +leanprover-community/mathlib4:lean-toolchain new myproj math
     cd myproj && lake exe cache get
 Run:
-    python ex06_lean_loop.py statement.lean --project path/to/myproj --rounds 6
+    python ex07_lean_loop.py statement.lean --project path/to/myproj --rounds 6
 """
 
 from __future__ import annotations

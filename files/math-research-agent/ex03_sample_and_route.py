@@ -1,17 +1,23 @@
-"""Exercise 2 - repeated sampling, majority voting, and pass@k.
+"""Exercise 3b - repeated sampling, pass@k, and confidence-based model routing.
 
 Samples N independent solutions to a problem with a checkable final answer,
 then reports
   * the answer distribution (self-consistency, Wang et al. 2022),
-  * the majority answer and whether it is correct,
+  * the majority answer and agreement fraction,
   * the unbiased pass@k estimate (Chen et al. 2021) for several k.
 
+Also includes a minimal confidence-based router (`route_and_solve`, inspired by
+RouteLLM, Ong et al. 2024): sample on a cheaper/default provider first, and
+escalate to a stronger provider only when majority agreement falls below a
+threshold.
+
 The default problem (counting (-1)-curves on a del Pezzo surface of degree 1)
-has a ground truth computed exactly below, so the script also shows the
+has a ground truth computed exactly below (126), so the script also shows the
 difference between "the model agrees with itself" and "the model is right".
 
-    python ex02_sample_and_vote.py --n 16
-    python ex02_sample_and_vote.py --n 16 --problem my_problem.txt --truth 42
+    python ex03_sample_and_route.py --n 16
+    python ex03_sample_and_route.py --n 8 --route --strong-provider anthropic --strong-model claude-opus-5-5
+    python ex03_sample_and_route.py --n 16 --problem my_problem.txt --truth 42
 """
 
 from __future__ import annotations
@@ -80,12 +86,53 @@ def pass_at_k(n: int, c: int, k: int) -> float:
     return 1.0 - comb(n - c, k) / comb(n, k)
 
 
-def sample(problem: str, n: int, workers: int = 4) -> list[str | None]:
+def sample(
+    problem: str,
+    n: int,
+    workers: int = 4,
+    *,
+    provider: str | None = None,
+    model: str | None = None,
+) -> list[str | None]:
     def one(_):
-        return normalise(extract_tag(complete(problem, SYSTEM), "answer"))
+        reply = complete(problem, SYSTEM, provider=provider, model=model)
+        return normalise(extract_tag(reply, "answer"))
 
     with ThreadPoolExecutor(workers) as pool:
         return list(pool.map(one, range(n)))
+
+
+def route_and_solve(
+    problem: str,
+    *,
+    n_cheap: int = 8,
+    n_strong: int = 8,
+    threshold: float = 0.75,
+    cheap_provider: str | None = None,
+    cheap_model: str | None = None,
+    strong_provider: str | None = None,
+    strong_model: str | None = None,
+    workers: int = 4,
+) -> dict:
+    """Sample on a cheap model first; escalate only when agreement < threshold."""
+    cheap_answers = sample(problem, n_cheap, workers=workers, provider=cheap_provider, model=cheap_model)
+    counts = Counter(cheap_answers)
+    majority, votes = counts.most_common(1)[0]
+    agreement = votes / len(cheap_answers)
+    if agreement >= threshold and majority is not None:
+        return {"escalated": False, "answers": cheap_answers, "majority": majority, "agreement": agreement}
+
+    strong_answers = sample(problem, n_strong, workers=workers, provider=strong_provider, model=strong_model)
+    strong_counts = Counter(strong_answers)
+    s_maj, s_votes = strong_counts.most_common(1)[0]
+    return {
+        "escalated": True,
+        "cheap_answers": cheap_answers,
+        "cheap_agreement": agreement,
+        "answers": strong_answers,
+        "majority": s_maj,
+        "agreement": s_votes / len(strong_answers),
+    }
 
 
 def report(answers: list[str | None], truth: str | None) -> dict:
@@ -109,16 +156,37 @@ def report(answers: list[str | None], truth: str | None) -> dict:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--n", type=int, default=16, help="number of samples")
+    ap.add_argument("--n", type=int, default=16, help="number of samples (or cheap samples when routing)")
     ap.add_argument("--problem", help="text file with the problem statement")
     ap.add_argument("--truth", help="known answer, if any")
+    ap.add_argument("--route", action="store_true", help="escalate to strong model if agreement < threshold")
+    ap.add_argument("--threshold", type=float, default=0.75)
+    ap.add_argument("--cheap-provider")
+    ap.add_argument("--cheap-model")
+    ap.add_argument("--strong-provider")
+    ap.add_argument("--strong-model")
     args = ap.parse_args()
 
     if args.problem:
         problem, truth = open(args.problem, encoding="utf-8-sig").read(), args.truth
     else:
         problem, truth = DEFAULT_PROBLEM, str(brute_force_truth())
-    report(sample(problem, args.n), truth)
+
+    if args.route:
+        res = route_and_solve(
+            problem,
+            n_cheap=args.n,
+            n_strong=args.n,
+            threshold=args.threshold,
+            cheap_provider=args.cheap_provider,
+            cheap_model=args.cheap_model,
+            strong_provider=args.strong_provider,
+            strong_model=args.strong_model,
+        )
+        print(f"Escalated to strong model: {res['escalated']}")
+        report(res["answers"], truth)
+    else:
+        report(sample(problem, args.n, provider=args.cheap_provider, model=args.cheap_model), truth)
 
 
 if __name__ == "__main__":
