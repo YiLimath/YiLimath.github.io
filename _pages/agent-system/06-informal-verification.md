@@ -1,5 +1,6 @@
 ---
-title: "6. Informal Verification and Critique"
+title: "Part 6: Informal Verification and Critique"
+last_updated: 2026-12-24
 permalink: /posts/2026/12/agent-system/checking-informal-proofs/
 redirect_from:
   - /posts/2026/08/agent-system/verification-gate/
@@ -53,10 +54,10 @@ The naive version of verification is *"Are you sure? Review your answer and fix 
 
 ### Probabilistic intuition for $K$ consecutive passes
 
-Suppose a referee misses a real flaw with probability $p$ on any single independent run. Requiring $K$ consecutive passes drives the slip-through probability down exponentially to $p^K$ (if $p = 0.3$, then $K = 5$ gives $0.3^5 \approx 0.0024$ for independent errors).
+Suppose a referee misses a real flaw with probability $p$ on any single independent run. Under an **optimistic i.i.d. lower bound**, requiring $K$ consecutive passes drives the slip-through probability down to $p^K$ (if $p = 0.3$, then $K = 5$ gives $0.3^5 \approx 0.0024$).
 
 **Two caveats matter in practice:**
-1. *Errors are correlated, not independent.* A shared blind spot across the same model family defeats repetition. Using a **different model family** for the referee cuts that correlation cheaply.
+1. *Errors are strongly correlated, not independent.* Repeated calls to the same model family on the same draft share blind spots—a persuasive bluff can pass 5/5 times, collapsing the $p^K$ bound. Decorrelate runs with a **different model family**, fresh context, and adversarial prompt framing.
 2. *False alarms compound too.* If a pedantic referee flags a valid step with probability $q$ per run, the probability a *correct* proof survives $K$ consecutive runs is $(1-q)^K$ (at $q = 0.2$, $0.8^5 \approx 0.33$!). That is why Huang & Yang added optional Step 4 (*bug-report review*) and let the solver rebut false alarms explicitly rather than blindly rewriting good arguments.
 
 Human experts remain the final reference point—even on Aletheia's FirstProof evaluation ([arXiv:2602.21201](https://arxiv.org/abs/2602.21201)), experts disagreed on Problem 8. An LLM referee *filters* bad drafts; it does not *certify* correctness.
@@ -107,10 +108,10 @@ End with exactly one line: VERDICT: PASS (no GAP, no ERROR) or VERDICT: FAIL.
 | # | Claim | Status | Gate action |
 |---|---|---|---|
 | 1 | Smooth common resolution $p: W \to X, q: W \to Y$ exists | OK | **keep** (`Stacks 0C5H`) |
-| 2 | $K_W = p^*K_X + E_p = q^*K_Y + E_q$, full exceptional supports | GAP | open obligation: `0C5R` + blowup induction |
+| 2 | $K_W = p^{\ast}K_X + E_p = q^{\ast}K_Y + E_q$, full exceptional supports | GAP | open obligation: `0C5R` + blowup induction |
 | 3 | $E_p = E_q$ | GAP | open obligation: two signed negativity steps |
 | 4 | $p$ and $q$ contract the same curves | OK given 2–3 | **keep conditional** on 2–3 |
-| 5 | Hence $X \cong Y$ | **GAP (critical)** | open bounded `descend` obligation (`0C5J`) |
+| 5 | Hence $X \cong Y$ | **GAP (critical)** | open bounded descent obligation (`type: "descend"`, `0C5J`) |
 
 You keep what worked and turn the failure into one sharply bounded task.
 

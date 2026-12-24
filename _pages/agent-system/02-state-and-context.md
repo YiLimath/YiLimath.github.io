@@ -1,5 +1,6 @@
 ---
-title: "2. State and Context Representation"
+title: "Part 2: State and Context Representation"
+last_updated: 2026-12-24
 permalink: /posts/2026/12/agent-system/state-and-context/
 redirect_from:
   - /posts/2026/08/agent-system/context-engineering/
@@ -22,7 +23,7 @@ State representation is the first real engineering decision in a mathematical re
 
 Two empirical findings explain why long chats degrade on multi-step proofs:
 
-* **Lost in the Middle.** Liu et al. ([*TACL* 12, 2024](https://arxiv.org/abs/2307.03172)) tested multi-document QA across 20- and 30-document contexts. When the relevant fact sat in the middle of the context, GPT-3.5-Turbo accuracy dropped by **more than 20%**—falling *below* its **56.1%** closed-book baseline with zero documents. Adding more documents beyond 20 yielded only **~1.5%** marginal gain for GPT-3.5-Turbo and **~1%** for Claude-1.3.
+* **Lost in the Middle (historical baseline).** Liu et al. ([*TACL* 12, 2024](https://arxiv.org/abs/2307.03172)) tested multi-document QA across 20- and 30-document contexts. When the relevant fact sat in the middle of the context, GPT-3.5-Turbo accuracy dropped by **more than 20%**—falling *below* its **56.1%** closed-book baseline with zero documents. Adding more documents beyond 20 yielded only **~1.5%** marginal gain for GPT-3.5-Turbo and **~1%** for Claude-1.3. Newer long-context models soften the curve, but attention dilution over long traces persists.
 * **Context as a finite attention budget.** Anthropic's [*Effective context engineering for AI agents*](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) (Sep 2025) frames this as *context rot*: as token count grows, pairwise attention dilutes and recall degrades. Their remedies are compaction, structured file-based note-taking outside the prompt window, and isolating sub-tasks so that a worker consuming tens of thousands of tokens internally returns a **1,000–2,000 token** distilled result.
 
 In mathematics, context rot shows up as **target drift**—a failure far subtler than forgetting a phone number:
@@ -35,7 +36,7 @@ None of these produce syntax errors or obvious nonsense. You catch them only by 
 
 ## 2. The four components of mathematical state and the epistemic status machine
 
-Do not start with a graph database. Start with a small, human-readable JSON card (easily tracked in Git) containing four compartments:
+Do not start with a graph database. Start with a small, human-readable JSON card (easily tracked in Git) containing four compartments (with explicit `assumptions` locked inside the Target Card and drawn as a separate box in Figure 2 for visual clarity):
 
 1. **Locked Target Card.** The exact theorem written once, plus explicit `assumptions` (field, characteristic, regularity, projectivity, fixed maps) and `quantifiers`. Store a SHA-256 fingerprint (`target_sha256`) computed from the original problem text so no agent step can silently rewrite the statement.
 2. **Typed Facts.** Every intermediate statement carries an ID (`F1`, `F2`, ...), its `source`, its `depends_on` list (for cascading withdrawal in [post 8](/posts/2026/12/agent-system/memory-and-recovery/)), and a strict epistemic `status`:
@@ -86,11 +87,11 @@ Here is the minimal-surface uniqueness theorem turned into a validated state car
 
 ```json
 {
-  "target": "Let X and Y be smooth projective surfaces over an algebraically closed field of characteristic zero, with K_X and K_Y nef. Given a birational map phi: X --> Y, prove that phi extends to an isomorphism.",
+  "target": "Let X and Y be smooth projective surfaces over an algebraically closed field, with K_X and K_Y nef. Given a birational map phi: X --> Y, prove that phi extends to an isomorphism.",
   "target_sha256": "<sha256 of whitespace-normalized target>",
   "assumptions": [
     "X, Y are integral smooth projective surfaces",
-    "base field k is algebraically closed of characteristic zero",
+    "base field k is algebraically closed (characteristic zero is not required here)",
     "K_X and K_Y are nef",
     "phi: X --> Y is a fixed birational map (required isomorphism must extend phi)"
   ],

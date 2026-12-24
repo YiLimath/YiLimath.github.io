@@ -1,7 +1,7 @@
 ---
 title: 'Designing Reasoning Systems for Mathematical Research'
 date: 2026-12-01
-last_updated: 2026-12-20
+last_updated: 2026-12-24
 permalink: /posts/2026/12/Agent-System/
 tags:
   - Agent System
@@ -35,9 +35,24 @@ Each ingredient solves a specific failure mode identified in the literature—ju
 
 ## How the nine ingredients work together
 
-Consider our running birational-geometry theorem: *given smooth projective surfaces $X, Y$ over an algebraically closed field of characteristic zero with $K_X, K_Y$ nef, every birational map $\phi: X \dashrightarrow Y$ extends to an isomorphism.* A bare LLM prompt often returns a fluent sketch: take a common resolution $W$, apply negativity lemma to get $E_p = E_q$, and declare "hence $X \cong Y$."
+Consider our running birational-geometry theorem: *given smooth projective surfaces $X, Y$ over an algebraically closed field with $K_X, K_Y$ nef, every birational map $\phi: X \dashrightarrow Y$ extends to an isomorphism.* A bare LLM prompt often returns a fluent sketch: take a common resolution $W$, apply negativity lemma to get $E_p = E_q$, and declare "hence $X \cong Y$."
 
 In a complete system, the **target card** locks the fixed map $\phi$ and hypotheses so the model cannot substitute a weaker claim; the **planner** compares the negativity lemma route against the minimal-resolution $(-1)$-curve route; **literature retrieval** pulls exact statements and hypotheses for Stacks tags `0C5H`, `0C5R`, and `0C5J`; the **referee** preserves valid steps while exposing "hence" as a bounded descent obligation; **Lean 4** checks the supporting lattice inequalities underneath blowups; **dependency memory** logs the stalled route in `dead_ends` and tracks `depends_on` edges for safe rollback; **human gates** approve the locked target and final proof; and a **private evaluation** verifies whether the whole setup beats a compute-matched standalone model. Post 10 walks through that entire trace step by step—including the dimension-3 flop stress test where the theorem fails.
+
+## Failure-mode to deterministic-guard index
+
+When diagnosing a broken mathematical reasoning loop, start from the failure mode rather than adding more agents:
+
+| Disaster / failure mode | Root cause | Deterministic guard | Post |
+|---|---|---|---|
+| **Target drift & context rot** | Hypotheses or quantifiers mutate across long chat turns | Locked JSON Target Card + `target_sha256` + compacted working prompt | [2](/posts/2026/12/agent-system/state-and-context/) |
+| **Auxiliary-space bluff ("hence")** | Result proved on $W$ or in $\mathrm{Pic}(X)$ without descending back | 4-tuple reduction record with explicit `return_obligation` | [4](/posts/2026/12/agent-system/computation-and-reductions/) |
+| **Fabricated / misapplied citation or false novelty** | Model recalls unverified titles, drops hypotheses, or rediscovers prior work | Mechanical API lookup + verbatim quote + hypothesis table + novelty audit | [5](/posts/2026/12/agent-system/literature/) |
+| **Correlated-judge bluffing** | Same-family judge rubber-stamps its own fluent errors across retries | Fresh cross-family referee + `CRITICAL`/`GAP` tags + $K$-pass streak | [6](/posts/2026/12/agent-system/checking-informal-proofs/) |
+| **Silent mis-formalization** | Lean kernel proves a weaker or vacuous statement (`ℕ` sub, `0/0=0`, edited header) | Byte-unchanged header lock + human type review + `#print axioms` whitelist | [7](/posts/2026/12/agent-system/lean/) |
+| **Poisoned-KB cascade & split-brain state** | Agent-derived lemma later fails while downstream facts stay `verified` | Two-tier provenance quarantine + explicit `depends_on` DAG + cascading BFS `withdraw` | [8](/posts/2026/12/agent-system/memory-and-recovery/) |
+| **Multi-agent sequential regression** | Free-form chatter amplifies errors on tightly coupled proof steps | Single agent on sequential chains; typed JSON handoffs + 4 human gates | [9](/posts/2026/12/agent-system/coordination/) |
+| **Benchmark mirage & train/eval leakage** | Saturated public scores or unequal compute hide real regressions | Private held-out set + compute-matched baseline + paired bootstrap CI | [10](/posts/2026/12/agent-system/evaluation-and-case-study/) |
 
 ## Contents
 
@@ -75,10 +90,10 @@ In a complete system, the **target card** locks the fixed map $\phi$ and hypothe
 
 **Mathematical AI landmarks**
 
-* Romera-Paredes et al., [Mathematical discoveries from program search with large language models (FunSearch)](https://doi.org/10.1038/s41586-023-06924-6), *Nature* 625 (2023).
+* Romera-Paredes et al., [Mathematical discoveries from program search with large language models (FunSearch)](https://doi.org/10.1038/s41586-023-06924-6), *Nature* 625 (2024; online Dec 2023).
 * Petrov et al., [Proof or Bluff? Evaluating LLMs on 2025 USA Math Olympiad](https://arxiv.org/abs/2503.21934) (2025).
 * Huang & Yang, [Winning Gold at IMO 2025 with a Model-Agnostic Verification-and-Refinement Pipeline](https://arxiv.org/abs/2507.15855) (2025).
-* Hubert et al., [Olympiad-level formal mathematical reasoning with reinforcement learning (AlphaProof)](https://doi.org/10.1038/s41586-025-09833-y), *Nature* 651 (2025).
+* Hubert et al., [Olympiad-level formal mathematical reasoning with reinforcement learning (AlphaProof)](https://doi.org/10.1038/s41586-025-09833-y), *Nature* 651 (2026; online Nov 2025).
 * Georgiev, Gómez-Serrano, Tao & Wagner, [Mathematical exploration and discovery at scale](https://arxiv.org/abs/2511.02864) (2025).
 * Feng et al., [Towards Autonomous Mathematics Research (Aletheia)](https://arxiv.org/abs/2602.10177) (2026).
 * T. Tao's crowdsourced list of [general resources on AI and mathematics](https://terrytao.wordpress.com/2026/09/10/crowdsourcing-a-list-of-general-resources-on-ai-and-mathematics/) (2026).

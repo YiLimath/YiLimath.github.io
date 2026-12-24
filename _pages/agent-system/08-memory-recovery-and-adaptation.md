@@ -1,5 +1,6 @@
 ---
-title: "8. Memory, Recovery, and Adaptation"
+title: "Part 8: Memory, Recovery, and Adaptation"
+last_updated: 2026-12-24
 permalink: /posts/2026/12/agent-system/memory-and-recovery/
 redirect_from:
   - /posts/2026/08/agent-system/memory-management/
@@ -71,6 +72,8 @@ Suppose `F1` (*"smooth common resolution $W$ exists"*) supports `F2` (*"$E_p = E
 4. Leave independent facts (`F4`) untouched as `verified`.
 
 Also watch for **cycles**: if a worker ever creates a circular argument (`F2` depends on `F3` and `F3` depends on `F2`), reject the write immediately rather than admitting it.
+
+**Provenance quarantine invariant (preventing poisoned-KB cascades).** Never merge *agent-derived informal lemmas* (`status: "verified"`) into the same trust tier as *verified external literature* or *Lean-checked theorems* (`status: "formalized"`). Tag every fact with an explicit provenance tier (`literature_verified`, `kernel_checked`, `human_admitted`, or `agent_informal_passed`) so that a single slipped informal lemma cannot silently masquerade as ground truth across future autonomous sessions.
 
 ## 5. Adaptation from failure and stopping budgets
 

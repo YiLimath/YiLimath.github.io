@@ -1,5 +1,6 @@
 ---
-title: "4. Computation and Representation Change"
+title: "Part 4: Computation and Representation Change"
+last_updated: 2026-12-24
 permalink: /posts/2026/12/agent-system/computation-and-reductions/
 redirect_from:
   - /posts/2026/12/agent-system/computation/
@@ -77,9 +78,9 @@ return_obligation  : positivity of E_p, E_q + equal contracted curves + descent 
 
 ### Worked return implication (minimal surfaces, Route A)
 
-Suppose two signed negativity applications have already given $p^*K_X = q^*K_Y$, hence $E_p = E_q$ on $W$. Why does that force $X \cong Y$ extending $\phi$?
+Suppose two signed negativity applications have already given $p^{\ast}K_X = q^{\ast}K_Y$, hence $E_p = E_q$ on $W$. Why does that force $X \cong Y$ extending $\phi$?
 
-1. **Positivity on full exceptional supports.** By [Stacks 0C5R](https://stacks.math.columbia.edu/tag/0C5R), $p: W \to X$ factors as a sequence of closed-point blowups $W = W_m \xrightarrow{\pi_m} W_{m-1} \to \dots \xrightarrow{\pi_1} W_0 = X$. For one point blowup $\pi_i$, the canonical formula gives $K_{W_i} = \pi_i^* K_{W_{i-1}} + E_i$ (coefficient $1 > 0$). By induction on $m$, every previously created exceptional curve pulls back effectively, and the new exceptional curve enters with coefficient $+1$; therefore $E_p$ is effective and **$\operatorname{Supp}(E_p) = \operatorname{Exc}(p)$** (no exceptional curve can accidentally receive coefficient $0$). By the same argument, $\operatorname{Supp}(E_q) = \operatorname{Exc}(q)$.
+1. **Positivity on full exceptional supports.** By [Stacks 0C5R](https://stacks.math.columbia.edu/tag/0C5R), $p: W \to X$ factors as a sequence of closed-point blowups $W = W_m \xrightarrow{\pi_m} W_{m-1} \to \dots \xrightarrow{\pi_1} W_0 = X$. For one point blowup $\pi_i$, the canonical formula gives $K_{W_i} = \pi_i^{\ast} K_{W_{i-1}} + E_i$ (coefficient $1 > 0$). By induction on $m$, every previously created exceptional curve pulls back effectively, and the new exceptional curve enters with coefficient $+1$; therefore $E_p$ is effective and **$\operatorname{Supp}(E_p) = \operatorname{Exc}(p)$** (no exceptional curve can accidentally receive coefficient $0$). By the same argument, $\operatorname{Supp}(E_q) = \operatorname{Exc}(q)$.
 2. **Equal contracted curves.** Since $E_p = E_q$, we get $\operatorname{Exc}(p) = \operatorname{Exc}(q)$.
 3. **One-step descent and induction on $\rho(W) - \rho(X)$.** If $p$ is not an isomorphism, its last blowup $\pi_m: W \to W_{m-1}$ contracts a $(-1)$-curve $C \subset \operatorname{Exc}(p) = \operatorname{Exc}(q)$. Thus $q(C)$ is a point. By [Stacks 0C5J](https://stacks.math.columbia.edu/tag/0C5J), $q$ factors uniquely through $\pi_m$ as $q = q_{m-1} \circ \pi_m$, where $q_{m-1}: W_{m-1} \to Y$ is again a proper birational morphism between smooth projective surfaces. Repeating $m$ times factors $q$ through $p$, yielding a birational morphism $f: X \to Y$ extending $\phi$.
 4. **Symmetry & inverse identities.** Factoring $p$ through $q$ yields $g: Y \to X$ extending $\phi^{-1}$. Since $g \circ f = \mathrm{id}_X$ and $f \circ g = \mathrm{id}_Y$ on dense open sets and $X, Y$ are separated, they are identities everywhere—so $f$ is an isomorphism extending $\phi$.

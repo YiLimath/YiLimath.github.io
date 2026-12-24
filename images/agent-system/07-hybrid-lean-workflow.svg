@@ -21,7 +21,7 @@
 <text x="1034.0" y="206.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">pinned lean-toolchain + manifest</text>
 <path d="M 416.0,185.0 L 470.0,185.0" fill="none" stroke="#3985c6" stroke-width="2.2" marker-end="url(#arr-blue)" stroke-linejoin="round"/>
 <rect x="44.0" y="276.0" width="1192.0" height="290.0" rx="12" fill="#f3fbf8" stroke="#219487" stroke-width="2" stroke-dasharray="8 6"/>
-<text x="60.0" y="298.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#5b6b7c">FORMAL LEAN 4 KERNEL LOOP  (EX07_LEAN_LOOP.PY · LIVE.LEAN-LANG.ORG / LEAN REPL)</text>
+<text x="205.0" y="298.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#5b6b7c">FORMAL LEAN 4 KERNEL LOOP  (EX07_LEAN_LOOP.PY · LIVE.LEAN-LANG.ORG / LEAN REPL)</text>
 <rect x="76.0" y="336.0" width="198.0" height="114.0" rx="9" fill="#fff4e8" stroke="#d98c2b" stroke-width="2.2"/>
 <text x="175.0" y="372.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#17283c">Locked Statement</text>
 <text x="175.0" y="390.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">human reviews types!</text>
@@ -47,8 +47,8 @@
 <text x="1129.0" y="390.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">allow ONLY:</text>
 <text x="1129.0" y="406.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">propext, Quot.sound</text>
 <text x="1129.0" y="421.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">Classical.choice</text>
-<path d="M 640.0,222.0 L 175.0,336.0" fill="none" stroke="#d98c2b" stroke-width="2.2" marker-end="url(#arr-amber)" stroke-linejoin="round"/>
-<text x="366.0" y="266.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#d98c2b">autoformalize + human review</text>
+<path d="M 640.0,222.0 L 640.0,258.0 L 175.0,258.0 L 175.0,336.0" fill="none" stroke="#d98c2b" stroke-width="2.2" marker-end="url(#arr-amber)" stroke-linejoin="round"/>
+<text x="408.0" y="251.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#d98c2b">autoformalize + human review</text>
 <path d="M 274.0,393.0 L 314.0,393.0" fill="none" stroke="#d98c2b" stroke-width="2.2" marker-end="url(#arr-amber)" stroke-linejoin="round"/>
 <path d="M 524.0,393.0 L 564.0,393.0" fill="none" stroke="#7863b6" stroke-width="2.2" marker-end="url(#arr-purple)" stroke-linejoin="round"/>
 <path d="M 770.0,393.0 L 810.0,393.0" fill="none" stroke="#3985c6" stroke-width="2.2" marker-end="url(#arr-blue)" stroke-linejoin="round"/>

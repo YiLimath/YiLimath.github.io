@@ -1,5 +1,6 @@
 ---
-title: "10. Evaluation, Cost, and an End-to-End Birational Case Study"
+title: "Part 10: Evaluation, Cost, and an End-to-End Birational Case Study"
+last_updated: 2026-12-24
 permalink: /posts/2026/12/agent-system/evaluation-and-case-study/
 redirect_from:
   - /posts/2026/12/agent-system/evaluation/
@@ -35,7 +36,7 @@ A curated set of **20–50 private problems** from your own area beats any publi
 
 | Problem type | Series example | Grading method |
 |---|---|---|
-| **Exact computation** | $(-1)$-curves on $\mathrm{Bl}_8\mathbb{P}^2$ with $C\cdot E_1 = 1$ (`126`); $K^2$ of $\mathrm{Bl}_{12}\mathbb{P}^2$ (`−3`) | deterministic exact match |
+| **Exact computation** | $(-1)$-curves on $\mathrm{Bl}\_8\mathbb{P}^2$ with $C\cdot E\_1 = 1$ (`126`); $K^2$ of $\mathrm{Bl}\_{12}\mathbb{P}^2$ (`−3`) | deterministic exact match |
 | **Proof with rubric** | uniqueness of minimal surfaces (must prove descent, not just $E_p = E_q$) | rubric-guided LLM grader + human spot check |
 | **False statements** | "every curve has $C^2 \ge 0 \implies K_X$ nef" (false: $\mathbb{P}^2$) | must *disprove*; any "proof" scores 0 |
 | **Literature lookup** | where is regular-surface morphism factorization proved? (`Stacks 0C5R`) | exact locator + quoted statement |
@@ -77,9 +78,9 @@ Before running any research loop unattended or sharing results publicly:
 
 Let's trace our running theorem step by step through all nine ingredients:
 
-> **Target.** Let $X$ and $Y$ be smooth projective surfaces over an algebraically closed field of characteristic zero, with $K_X$ and $K_Y$ nef. Given a birational map $\phi: X \dashrightarrow Y$, prove that $\phi$ extends to an isomorphism.
+> **Target.** Let $X$ and $Y$ be smooth projective surfaces over an algebraically closed field, with $K_X$ and $K_Y$ nef. Given a birational map $\phi: X \dashrightarrow Y$, prove that $\phi$ extends to an isomorphism.
 
-1. **State & context ([post 2](/posts/2026/12/agent-system/state-and-context/)).** `ex02_state_card.py` locks the exact statement with `target_sha256`, captures `smooth`, `projective`, `alg. closed`, `char 0`, `K_X, K_Y nef`, and fixed map $\phi$.
+1. **State & context ([post 2](/posts/2026/12/agent-system/state-and-context/)).** `ex02_state_card.py` locks the exact statement with `target_sha256`, captures `smooth`, `projective`, `alg. closed`, `K_X, K_Y nef`, and fixed map $\phi$.
 2. **Planning & routing ([post 3](/posts/2026/12/agent-system/planning-and-search/)).** Before drafting, the planner proposes **Route A** (negativity lemma + descent) and **Route B** (minimal common resolution + last $(-1)$-curve). Retrieval routes to Stacks; lattice sanity checks route to Python/Lean.
 3. **Computation & reduction ([post 4](/posts/2026/12/agent-system/computation-and-reductions/)).** Moving to a common resolution $W$ records a 4-tuple reduction with an explicit `return_obligation` (descent back to $X$ and $Y$). Toy blowups ($\mathrm{Bl}_r \mathbb{P}^2$) verify canonical intersection signs.
 4. **Literature & provenance ([post 5](/posts/2026/12/agent-system/literature/)).** The retrieval step fetches permanent Stacks tags and populates the hypothesis table: [0C5H](https://stacks.math.columbia.edu/tag/0C5H) (resolution of indeterminacy), [0C5R](https://stacks.math.columbia.edu/tag/0C5R) (factorization into point blowups), and [0C5J](https://stacks.math.columbia.edu/tag/0C5J) (universal property of $(-1)$-curve contraction).
@@ -116,11 +117,11 @@ Here is an **illustrative** abridged ledger (hand-written to show the target sta
 
 ### The dimension-3 stress test (catching over-generalization)
 
-Now test what happens when you mutate one word in the Target Card—changing **surfaces** to **3-folds** (smooth projective 3-folds with $K_X, K_Y$ nef, or terminal minimal models). **The theorem becomes FALSE:** two minimal 3-folds can be connected by a sequence of **flops** (e.g., the Atiyah flop across an ordinary double point $xy - zw = 0$), so $\phi$ is an isomorphism in codimension 1 (with $p^*K_X = q^*K_Y$ still holding via negativity!), yet $\phi$ does *not* extend to an isomorphism!
+Now test what happens when you mutate one word in the Target Card—changing **surfaces** to **3-folds** (smooth projective 3-folds with $K_X, K_Y$ nef, or terminal minimal models). **The theorem becomes FALSE:** two minimal 3-folds can be connected by a sequence of **flops** (e.g., the Atiyah flop across an ordinary double point $xy - zw = 0$), so $\phi$ is an isomorphism in codimension 1 (with $p^{\ast}K_X = q^{\ast}K_Y$ still holding via negativity!), yet $\phi$ does *not* extend to an isomorphism!
 
 Watch how the nine-ingredient system catches the mutation automatically:
 * The **hypothesis table** ([post 5](/posts/2026/12/agent-system/literature/)) immediately rejects `Stacks 0C5R` and `0C5J` because both explicitly require *dimension 2*.
-* The **Route comparison** ([post 3](/posts/2026/12/agent-system/planning-and-search/)) flags that Route B collapses in dim 3, while Route A stops cleanly at the true higher-dimensional statement ($p^*K_X = q^*K_Y$ and isomorphic in codimension 1).
+* The **Route comparison** ([post 3](/posts/2026/12/agent-system/planning-and-search/)) flags that Route B collapses in dim 3, while Route A stops cleanly at the true higher-dimensional statement ($p^{\ast}K_X = q^{\ast}K_Y$ and isomorphic in codimension 1).
 * The **false-statement test** checks whether your model catches the Atiyah flop counterexample instead of blithely generalizing the surface proof!
 
 ## Exercise 10a: customize your private benchmark

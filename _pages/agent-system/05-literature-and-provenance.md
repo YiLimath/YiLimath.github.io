@@ -1,5 +1,6 @@
 ---
-title: "5. Literature Retrieval and Provenance"
+title: "Part 5: Literature Retrieval and Provenance"
+last_updated: 2026-12-24
 permalink: /posts/2026/12/agent-system/literature/
 redirect_from:
   - /posts/2026/08/agent-system/knowledge-retrieval/
@@ -29,7 +30,7 @@ Research depends on knowing what is already proved. LLMs have read an enormous f
 The empirical evidence makes these risks impossible to ignore:
 
 * **Fabrication rates.** Walters & Wilder, [*Scientific Reports* 13 (2023)](https://doi.org/10.1038/s41598-023-41032-5), audited citations in ChatGPT-generated literature reviews: **55%** of GPT-3.5's and **18%** of GPT-4's citations were completely fabricated. Even among *real* citations, **43%** (GPT-3.5) and **24%** (GPT-4) contained substantive errors. Newer models with web search improve sharply, but "better" is not zero—one invented lemma breaks an entire paper.
-* **False novelty.** In the Erdős case study accompanying DeepMind's Aletheia ([arXiv:2601.22401](https://arxiv.org/abs/2601.22401)), **8 of the 13** "open" problems resolved were solved *by finding existing proofs in the literature*. The October 2025 GPT-5 episode ([post 1](/posts/2026/12/agent-system/foundations/)) was the same phenomenon announced publicly. The authors' phrase *"subconscious plagiarism"* captures the danger: a model can reproduce an argument absorbed during training without remembering where it came from.
+* **False novelty.** In the Erdős case study accompanying DeepMind's Aletheia ([arXiv:2601.22401](https://arxiv.org/abs/2601.22401)), **8 of the 13** "open" problems resolved were solved *by finding existing proofs in the literature*. The October 2025 GPT-5 episode ([post 1](/posts/2026/12/agent-system/foundations/)) was the same phenomenon announced publicly. The authors' phrase *"subconscious plagiarism"* (training-data memorization / unattributed literature rediscovery) captures the danger: a model can reproduce an argument absorbed during training without remembering where it came from.
 
 ## 2. Retrieval API cookbook for mathematics
 
@@ -62,7 +63,7 @@ Real live output from testing [`example_refs.json`](/files/math-research-agent/e
 [ VERIFIED] Existence of minimal models for varieties of log general type
              best: Crossref: Existence of minimal models for varieties of log general type (2009) https://doi.org/10.1090/s0894-0347-09-00649-3
 [ VERIFIED] Winning Gold at IMO 2025 with a Model-Agnostic Verification-and-Refinement Pipeline
-             best: arXiv: Winning Gold at IMO 2025 with a Model-Agnostic ... (2025) http://arxiv.org/abs/2507.15855v4
+             best: arXiv: Winning Gold at IMO 2025 with a Model-Agnostic ... (2025) https://arxiv.org/abs/2507.15855v4
 [NOT FOUND] Minimal models of surfaces via neural flips
              best: Crossref: Flips, flops, minimal models, etc. (1990) https://doi.org/10.4310/sdg.1990.v1.n1.a3
              - title differs (0.44)
@@ -81,13 +82,13 @@ Mechanical lookup only proves the paper *exists*. The subtler failure is citing 
 |---|---|---|---|
 | common resolution $W$ | Stacks [Tag 0C5H](https://stacks.math.columbia.edu/tag/0C5H): rational map from regular 2-dim Noetherian $X$ to proper $Y$ is resolved by a sequence of closed-point blowups | $X$ Noetherian, regular, dim 2; $Y$ proper over $S$ | ✓ (smooth projective surfaces) |
 | $p$ factors into point blowups | Stacks [Tag 0C5R](https://stacks.math.columbia.edu/tag/0C5R): proper birational morphism between integral Noetherian schemes regular of dimension 2 is a sequence of blowups in closed points | both integral, Noetherian, regular, dim 2; proper birational | ✓ |
-| $q$ descends past $(-1)$-curve | Stacks [Tag 0C5J](https://stacks.math.columbia.edu/tag/0C5J): if contraction $X \to X'$ of an exceptional curve $E$ of the first kind exists, every morphism mapping $E$ to a point factors uniquely through $X'$ | $E$ exceptional of the first kind; contraction exists | ✓ (Castelnuovo) |
+| $q$ descends past $(-1)$-curve | Stacks [Tag 0C5J](https://stacks.math.columbia.edu/tag/0C5J): if contraction $X \to X'$ of an exceptional curve $E$ of the first kind exists, every morphism mapping $E$ to a point factors uniquely through $X'$ | $E$ exceptional of the first kind; contraction exists | ✓ (contraction $\pi_m$ already exists from `0C5R`; in general, Castelnuovo) |
 
 ### Algebraic geometry hypothesis checklist
 
 Whenever an LLM cites a theorem in algebraic or birational geometry, check these six recurring trapdoors:
 
-1. **Base field & characteristic:** algebraically closed vs. arbitrary? char $0$ vs. char $p > 0$? (Kodaira vanishing, Bertini, and generic smoothness can fail in char $p$.)
+1. **Base field & characteristic:** algebraically closed vs. arbitrary? char $0$ vs. char $p > 0$? (Kodaira vanishing, Bertini, and generic smoothness can fail in char $p$, whereas surface minimal-model uniqueness via `0C5H`/`0C5R`/`0C5J` holds in arbitrary characteristic.)
 2. **Dimension:** surfaces (dim 2) vs. 3-folds vs. arbitrary $n$? (Factorization `0C5R` and uniqueness of minimal models hold for surfaces and fail for 3-folds.)
 3. **Singularities:** smooth/regular vs. normal, terminal, canonical, klt, lc, or $\mathbb{Q}$-factorial?
 4. **Compactness & positivity:** proper vs. projective vs. quasi-projective? ample vs. nef vs. big vs. semiample vs. pseudo-effective?
@@ -129,7 +130,7 @@ python ex05_check_citations.py example_refs.json
 python ex05_check_citations.py --from-text draft.md
 ```
 
-The extractor copies references *verbatim* without silently fixing them, so invented authors or wrong titles remain visible for the database lookup to flag. Inspect every `MISMATCH` carefully: year drift of $\pm 1$ is usually benign; mismatched first author or low title similarity usually means a fabricated or conflated reference.
+The extractor copies references *verbatim* without silently fixing them, so invented authors or wrong titles remain visible for the database lookup to flag. Inspect every `[NOT FOUND]` or `MISMATCH` carefully: year drift of $\pm 1$ is usually benign; mismatched first author or low title similarity usually means a fabricated or conflated reference.
 
 ## Exercise 5c: novelty check against a known non-famous lemma
 

@@ -42,9 +42,9 @@
 <text x="746.0" y="432.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">Unrelated cubic-surface</text>
 <text x="746.0" y="447.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#405268">lemma — stays untouched!</text>
 <path d="M 858.0,224.0 L 942.0,224.0" fill="none" stroke="#c65b5b" stroke-width="2.6" stroke-dasharray="6 4" marker-end="url(#arr-coral)" stroke-linejoin="round"/>
-<text x="900.0" y="212.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400" fill="#c65b5b">depends_on</text>
+<text x="900.0" y="212.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#c65b5b">invalidates</text>
 <path d="M 1072.0,270.0 L 1072.0,336.0" fill="none" stroke="#c65b5b" stroke-width="2.6" stroke-dasharray="6 4" marker-end="url(#arr-coral)" stroke-linejoin="round"/>
-<text x="1080.0" y="306.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400" fill="#c65b5b">depends_on</text>
+<text x="1080.0" y="306.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#c65b5b">invalidates (rev. depends_on)</text>
 <rect x="626.0" y="496.0" width="580.0" height="62.0" rx="9" fill="#eef2f6" stroke="#64748b" stroke-width="2.2"/>
 <text x="916.0" y="514.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#17283c">Operational Recovery Guarantees</text>
 <text x="916.0" y="532.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400" fill="#405268">save ledger after every round  |  exponential backoff retries  |  subprocess timeouts</text>

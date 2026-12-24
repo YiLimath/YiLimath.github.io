@@ -1,5 +1,6 @@
 ---
-title: "7. Formal Verification with Lean 4 and Mathlib"
+title: "Part 7: Formal Verification with Lean 4 and Mathlib"
+last_updated: 2026-12-24
 permalink: /posts/2026/12/agent-system/lean/
 redirect_from:
   - /posts/2026/08/agent-system/lean-formalization/
@@ -20,7 +21,7 @@ A Lean proof accepted by the kernel is correct—with one crucial caveat: it pro
 | Generation | Representative systems | Core mechanism | Headline results |
 |---|---|---|---|
 | **1. Tactic tree search** | [GPT-f](https://arxiv.org/abs/2009.03393) (2020), [HTPS](https://arxiv.org/abs/2205.11491) (2022), [LeanDojo / ReProver](https://arxiv.org/abs/2306.15626) (2023), [Lean Copilot](https://arxiv.org/abs/2404.12534) (2024) | expand proof tree one tactic at a time, retrieve Mathlib premises | Metamath 56.2% $\to$ 82.6%; ReProver 51.2% random split; Lean Copilot automates 74.2% of steps (aesop: 40.1%) |
-| **2. Whole-proof & RL from kernel** | [DeepSeek-Prover V1–V2](https://arxiv.org/abs/2504.21801) (2024–25), [Kimina-Prover](https://arxiv.org/abs/2504.11354) (2025), [Goedel-Prover-V2](https://arxiv.org/abs/2508.03613) (2025), [AlphaProof](https://doi.org/10.1038/s41586-025-09833-y) (*Nature* 2025) | synthetic data, RL on Lean feedback, subgoal decomposition, test-time RL | miniF2F 46.3% $\to$ 63.5% $\to$ **88.9%** (V2); Goedel-V2 8B **84.6%**; AlphaProof IMO 2024 3/5 non-geometry problems |
+| **2. Whole-proof & RL from kernel** | [DeepSeek-Prover V1–V2](https://arxiv.org/abs/2504.21801) (2024–25), [Kimina-Prover](https://arxiv.org/abs/2504.11354) (2025), [Goedel-Prover-V2](https://arxiv.org/abs/2508.03613) (2025), [AlphaProof](https://doi.org/10.1038/s41586-025-09833-y) (*Nature* 651, 2026; online Nov 2025) | synthetic data, RL on Lean feedback, subgoal decomposition, test-time RL | miniF2F 46.3% $\to$ 63.5% $\to$ **88.9%** (V2); Goedel-V2 8B **84.6%**; AlphaProof IMO 2024 3/5 non-geometry problems |
 | **3. Sketch-driven agentic provers** | [Draft-Sketch-Prove](https://arxiv.org/abs/2210.12283) (2022), [Seed-Prover](https://arxiv.org/abs/2507.23726) & [1.5](https://arxiv.org/abs/2512.17260) (2025), [Aristotle](https://arxiv.org/abs/2510.01346) (2025), [Hilbert](https://arxiv.org/abs/2509.22819) (2025) | informal proof $\to$ formal lemma decomposition $\to$ iterative Lean repair + geometry solvers | miniF2F **99.2%** (Hilbert); IMO 2025 formal gold-equivalent (Seed-Prover, Aristotle); Putnam 2025 **11/12** in 9 h (Seed-Prover 1.5) |
 
 By late 2026, [PutnamBench](https://trishullab.github.io/PutnamBench/leaderboard.html) (672 Lean formalizations) is saturated: several systems claim **672/672** on the leaderboard, and the open-weights [Goedel-Prover-V3](https://princeton-pli.github.io/Goedel-Prover-V3/) reports **665/672** at pass@4. Meanwhile, [FormalMATH](https://arxiv.org/abs/2505.02735) (5,560 Lean 4 problems) reminds us that broader undergraduate and research-adjacent statements remain harder (16.5% at release).

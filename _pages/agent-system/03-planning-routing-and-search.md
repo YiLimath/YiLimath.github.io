@@ -1,5 +1,6 @@
 ---
-title: "3. Planning, Routing, and Search"
+title: "Part 3: Planning, Routing, and Search"
+last_updated: 2026-12-24
 permalink: /posts/2026/12/agent-system/planning-and-search/
 redirect_from:
   - /posts/2026/12/agent-system/generate-verify-refine/
@@ -29,11 +30,11 @@ In research mathematics, decomposition is rarely linear; the real leverage lies 
 
 | Dimension | Route A: Negativity + descent | Route B: Minimal common resolution + $(-1)$-curve |
 |---|---|---|
-| **Core idea** | Any common resolution $W$; compare $K_W = p^*K_X + E_p = q^*K_Y + E_q$; get $E_p = E_q$; show equal contracted curves; descend | Choose $W$ *minimal*; take last $(-1)$-curve $C$ of $p$; show $q(C)$ is a curve via `0C5J`; contradict $-1 = K_W \cdot C \ge 0$ |
+| **Core idea** | Any common resolution $W$; compare $K_W = p^{\ast}K_X + E_p = q^{\ast}K_Y + E_q$; get $E_p = E_q$; show equal contracted curves; descend | Choose $W$ *minimal*; take last $(-1)$-curve $C$ of $p$; show $q(C)$ is a curve via `0C5J`; contradict $-1 = K_W \cdot C \ge 0$ |
 | **Imported theorems** | `0C5H`, `0C5R`, blowup formula, **negativity lemma** (twice), `0C5J`, inverse identity | `0C5H`, `0C5R`, `0C5J`, adjunction ($K_W \cdot C = -1$), projection formula |
 | **LLM failure risk** | High: models routinely stop at $E_p = E_q$ and skip positivity & descent, or flip signs in negativity | Lower: shorter chain, direct contradiction from $K_W \cdot C = -1$ |
 | **Length & modularity** | 5 linked lemmas | 3 short lemmas (`F1`, `F2`, `F3`) |
-| **Generalizes to dim $\ge 3$?** | Partially (gives $p^*K_X = q^*K_Y$ and crepant birational equivalence, *not* isomorphism!) | No (requires smooth surface point-blowup factorization) |
+| **Generalizes to dim $\ge 3$?** | Partially (gives $p^{\ast}K_X = q^{\ast}K_Y$ and crepant birational equivalence, *not* isomorphism!) | No (requires smooth surface point-blowup factorization) |
 
 Route B is faster and cleaner for surfaces; Route A explains *what survives* in higher dimensions (two minimal models are isomorphic in codimension 1 and have the same canonical pullback, even when flops prevent an isomorphism). A good planner keeps both options visible instead of blindly elaborating the first sketch it writes.
 
@@ -53,8 +54,8 @@ In math, a zero-training version works remarkably well: **agreement-based escala
 
 A single call draws one sample from the model's distribution. Two numbers distinguish *finding* an answer from *knowing* you found it:
 
-* **pass@1** — probability a single sample is correct.
-* **coverage (pass@k)** — probability *at least one* of $k$ independent samples is correct.
+* **pass@1 (selected accuracy)** — probability a single sample (or the single sample chosen by your verifier/voter) is correct.
+* **oracle coverage (pass@k)** — probability *at least one* of $k$ independent samples is correct, assuming an exact oracle picks it. Never confuse generator coverage (`pass@k`) with end-to-end verified solve rate.
 
 Given $n \ge k$ samples with $c$ correct, the unbiased estimator (Chen et al., [arXiv:2107.03374](https://arxiv.org/abs/2107.03374)) is
 
@@ -82,7 +83,7 @@ In mathematics, tree search is strongest when the *environment* scores each node
 When a research question asks for an extremal object or explicit construction, do not ask the LLM to output the object point by point. **Evolve a short program that constructs it**, scored by an exact evaluator:
 
 * **Why programs beat raw objects.** A 15-line scoring function can generate a cap set of 512 vectors in $\mathbb{F}_3^8$ and often generalizes cleanly to higher dimensions. Mathematicians can also *read* the symmetry or weight condition directly out of the code.
-* **FunSearch.** Romera-Paredes et al. ([*Nature* 625, 2023](https://doi.org/10.1038/s41586-023-06924-6); [code](https://github.com/google-deepmind/funsearch)) runs a fixed greedy skeleton against an LLM-evolved `priority(v)`. Its public config defaults to **10 islands**, **2 best-shot programs per prompt**, **15 samplers / 140 evaluators**, and resetting the weakest islands every 4 hours to preserve diversity. It discovered a cap set of size **512** in $\mathbb{F}_3^8$ (previous best: 496), raised the cap-set capacity bound from 2.2180 to 2.2202, and beat first-fit/best-fit bin-packing heuristics.
+* **FunSearch.** Romera-Paredes et al. ([*Nature* 625, 2024](https://doi.org/10.1038/s41586-023-06924-6); online Dec 2023; [code](https://github.com/google-deepmind/funsearch)) runs a fixed greedy skeleton against an LLM-evolved `priority(v)`. Its public config defaults to **10 islands**, **2 best-shot programs per prompt**, **15 samplers / 140 evaluators**, and resetting the weakest islands every 4 hours to preserve diversity. It discovered a cap set of size **512** in $\mathbb{F}_3^8$ (previous best: 496), raised the cap-set capacity bound from 2.2180 to 2.2202, and beat first-fit/best-fit bin-packing heuristics.
 * **AlphaEvolve.** Novikov et al. ([arXiv:2506.13131](https://arxiv.org/abs/2506.13131)) generalized to whole codebases with diff-based edits: **48** scalar multiplications for $4\times 4$ complex matrix multiplication (first improvement over Strassen in this setting in 56 years), kissing number **593** in dimension 11 (up from 592), and on 50+ open problems matching SOTA in **~75%** and improving in **~20%**. Georgiev, Gómez-Serrano, Tao & Wagner ([arXiv:2511.02864](https://arxiv.org/abs/2511.02864)) applied it to **67 problems** across analysis, combinatorics, geometry, and number theory, turning several finite discoveries into all-$n$ formulas proved with Deep Think and AlphaProof.
 * **Open tools.** [OpenEvolve](https://github.com/algorithmicsuperintelligence/openevolve) (`pip install openevolve`) implements MAP-Elites + islands over any OpenAI-compatible API. [ShinkaEvolve](https://arxiv.org/abs/2509.19349) adds novelty rejection sampling and bandit LLM selection, hitting SOTA circle packing in **150 samples**.
 
@@ -100,7 +101,7 @@ Geometric constructions suited to evolutionary search:
 
 ## 6. Worked derivation: counting $(-1)$-curves on $\mathrm{Bl}_8 \mathbb{P}^2$
 
-Let $X = \mathrm{Bl}_8 \mathbb{P}^2$ be the blowup of $\mathbb{P}^2$ at 8 points in general position (a del Pezzo surface of degree $K_X^2 = 1$), with basis $H, E_1, \dots, E_8$, $H^2 = 1$, $E_i^2 = -1$, and $K_X = -3H + \sum_{i=1}^8 E_i$. Write $C = aH - \sum_{i=1}^8 b_i E_i$. A $(-1)$-curve satisfies $C^2 = -1$ and $K_X \cdot C = -1$:
+Let $X = \mathrm{Bl}\_8 \mathbb{P}^2$ be the blowup of $\mathbb{P}^2$ at 8 points in general position (a del Pezzo surface of degree $K\_X^2 = 1$), with basis $H, E\_1, \dots, E\_8$, $H^2 = 1$, $E\_i^2 = -1$, and $K\_X = -3H + \sum\_{i=1}^8 E\_i$. Write $C = aH - \sum\_{i=1}^8 b\_i E\_i$. A $(-1)$-curve satisfies $C^2 = -1$ and $K\_X \cdot C = -1$:
 
 $$
 a^2 - \sum_{i=1}^8 b_i^2 = -1, \qquad -3a + \sum_{i=1}^8 b_i = -1.

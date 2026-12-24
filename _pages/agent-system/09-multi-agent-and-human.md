@@ -1,5 +1,6 @@
 ---
-title: "9. Multi-Agent and Human-in-the-Loop Coordination"
+title: "Part 9: Multi-Agent and Human-in-the-Loop Coordination"
+last_updated: 2026-12-24
 permalink: /posts/2026/12/agent-system/coordination/
 redirect_from:
   - /posts/2026/12/agent-system/research-agent/
@@ -25,20 +26,20 @@ It is tempting to draw a slide with six named personas ("Strategist", "Algebrais
 
 * **Multiagent debate.** Du et al. ([*ICML* 2024](https://arxiv.org/abs/2305.14325)) ran 3 agents for 2 rounds of critique. Versus a single agent, accuracy rose on Arithmetic (**67.0% $\to$ 81.8%**), Grade School Math (**77.0% $\to$ 85.0%**), Biographies (**66.0% $\to$ 73.8%**), and MMLU (**63.9% $\to$ 71.1%**), plus Chess Move Validity (**29.3% $\to$ 45.2%**).
 * **Parallel research synthesis.** Anthropic's [*How we built our multi-agent research system*](https://www.anthropic.com/research/multi-agent-research-system) (Jun 2025) paired a Claude Opus 4 lead agent with parallel Sonnet 4 subagents. It beat single-agent Opus 4 by **90.2%** on Anthropic's internal research eval. Crucially, on BrowseComp, three factors explained **95%** of variance, with **token usage alone explaining 80%**—single agents burned **~4×** and multi-agent systems **~15×** more tokens than normal chat. Parallel subagents earned their cost because isolated contexts let the system spend more tokens cleanly without context rot.
-* **Hypothesis tournaments.** Google's [AI co-scientist](https://arxiv.org/abs/2502.18864) (*Nature* 2026) used specialized agents to generate, critique, rank (via tournament), and evolve hypotheses, improving quality with test-time compute (with AML drug-repurposing candidates validated in vitro).
+* **Hypothesis tournaments.** Google's [AI co-scientist](https://arxiv.org/abs/2502.18864) (Gottweis et al., arXiv 2025) used specialized agents to generate, critique, rank (via tournament), and evolve hypotheses, improving quality with test-time compute (with AML drug-repurposing candidates validated in vitro).
 * **Narrow-role research agents.** DeepMind's [Aletheia](https://arxiv.org/abs/2602.10177) (2026) kept roles crisp (generate, verify, revise, plus tools), reaching 6/10 on FirstProof by majority expert assessment and autonomous solutions to several open Erdős problems.
 
 ### Where collaboration hurts
 
 * **Scaling laws of collaboration.** Kim et al., [*Capable language models can outgrow the benefits of collaboration*](https://doi.org/10.1038/s42256-026-01268-y) (*Nature Machine Intelligence* 8, 2026; [arXiv:2512.08296](https://arxiv.org/abs/2512.08296)), evaluated **260 configurations** across 6 benchmarks, 5 canonical architectures (single, independent, centralized, decentralized, hybrid), and 3 LLM families. Relative performance versus a single agent swung from **+80.8%** on decomposable financial reasoning down to **−70.0%** on sequential planning. Their predictive scaling model identified the best architecture on **87%** of held-out configurations.
-* **Failure taxonomy (MAST).** Cemri et al., [*Why Do Multi-Agent LLM Systems Fail?*](https://arxiv.org/abs/2503.13657) (2025), annotated **1,642 traces** across 7 open-source multi-agent frameworks, observing **41% to 86.7%** failure rates. From 150 traces ($\kappa = 0.88$), they identified **14 failure modes** across three categories: *system design issues*, *inter-agent misalignment*, and *task verification*.
+* **Failure taxonomy (MAST).** Cemri et al., [*Why Do Multi-Agent LLM Systems Fail?*](https://arxiv.org/abs/2503.13657) (2025), annotated **1,642 traces** across 7 open-source multi-agent frameworks, observing **41% to 86.7%** failure rates. From 150 traces ($\kappa = 0.88$), they identified **14 failure modes** in arXiv v1 (expanded to 16 in the revised OpenReview version) across three categories: *system design issues*, *inter-agent misalignment*, and *task verification*.
 
 ## 2. Mapping MAST's failure categories to mathematical bugs
 
 | MAST category | Concrete bug in a math system | Structural fix |
 |---|---|---|
 | **System design issues** | Ambiguous role boundaries: Planner starts writing half-proofs; Worker silently invents a new theorem target; no termination cap | Strict JSON schema per role, SHA-256 locked target (`ex02_state_card.py`), hard round & failure budgets (`ex08_memory_ledger.py`) |
-| **Inter-agent misalignment** | Sign convention mismatch ($K_W = p^*K_X + E_p$ vs. $-E_p$); Worker ignores Referee's specific `[GAP]`; subagents overwrite shared notes | Explicit `context` conventions passed to every call; typed handoff packets; only the orchestrator writes to the ledger |
+| **Inter-agent misalignment** | Sign convention mismatch ($K_W = p^{\ast}K_X + E_p$ vs. $-E_p$); Worker ignores Referee's specific `[GAP]`; subagents overwrite shared notes | Explicit `context` conventions passed to every call; typed handoff packets; only the orchestrator writes to the ledger |
 | **Task verification** | Same model family shares blind spots; Referee grades a paraphrased target; premature "all done!" before assembly step | Separate fresh cross-provider Referee (`--referee-provider`); pass locked `target` verbatim; require final assembly check |
 
 Notice how none of these bugs are fixed by adding a *seventh* agent or writing "please collaborate carefully" in the prompt. They are fixed by deterministic **contracts and isolation**.
